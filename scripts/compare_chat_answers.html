@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Saved chat · Answer comparisons</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f5f1;color:#182e32;font:16px/1.52 system-ui,sans-serif}main{width:min(1160px,94%);margin:2.5rem auto 6rem}
+h1{font:normal clamp(34px,5vw,54px)/1.15 Georgia,serif;margin:.5rem 0 1rem}h2{font-size:1.23rem;line-height:1.42;margin:1rem 0}
+p{margin:.65rem 0}a,summary{color:#00655c;text-underline-offset:3px}summary{cursor:pointer;font-weight:600}
+.intro{max-width:82ch}details{padding:.65rem 0}table{font-size:.91rem;text-align:left;border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:.48rem;border-bottom:1px solid #cfd9d6}th{color:#486064}.scroll{overflow:auto}td:nth-child(n+3){white-space:nowrap}
+nav{position:sticky;top:0;margin:1rem 0;padding:1rem 0;background:#f5f5f1;border-block:1px solid #bbc9c6;display:grid;gap:12px;grid-template-columns:1.6fr 1fr 1.2fr auto;align-items:end;z-index:5}label{font-size:.85rem;font-weight:600;min-width:0}
+select,input,button{font:normal .94rem system-ui;padding:11px 10px;border:1px solid #b9c8c3;border-radius:6px;background:white;color:#15343b;width:100%;margin-top:5px;min-height:44px}
+button{background:#19434a;color:white;cursor:pointer}button:hover{background:#265961}
+article{scroll-margin-top:125px;background:white;border:1px solid #d5ddda;border-radius:12px;padding:1.45rem;margin:1rem 0;overflow-wrap:anywhere}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.grid section{min-width:0;border-top:3px solid #a0acb8;padding-top:10px}.grid section+section{border-color:#147467}
+header,.row{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:.86rem}header span,.row span{margin-left:auto;font-weight:600}
+.row{color:#526669}.row span{border-radius:6px;background:#edf2f2;padding:4px 11px}
+[data-grade=Gain] .row span{background:#e0f5e6;color:#176448}[data-grade=Loss] .row span{background:#ffebe1;color:#963a18}
+.response{padding:.2rem 0;font:1.08rem/1.55 Georgia,serif}small,aside{color:#465e65;font-size:.87rem}aside{margin-top:.35rem}
+article details{font-size:.87rem;padding-bottom:0}#counter{font-variant-numeric:tabular-nums;font-weight:650}
+@media(max-width:760px){.grid{grid-template-columns:1fr}nav{grid-template-columns:1fr 1fr;position:static}article{padding:1rem;scroll-margin-top:12px}nav label:first-child{grid-column:1/-1}button{grid-column:1/-1}table{font-size:.8rem}}
+@media print{nav{display:none}article{break-inside:avoid}main{width:100%}}
+</style></head><body><main>
+<b>HEALTHCARE AGENT &nbsp; / &nbsp; SAVED CHAT</b>
+<h1>Before and after, question by question</h1>
+<p class="intro">The left column shows the earlier answer and the right shows the tested change. Each pair uses the same question. The evaluations contain mistakes and are unsuitable for medical decisions.</p>
+<details id="overview"><summary>Scores and links for every test</summary>
+<p>Fresh questions were new to that comparison. Replays reuse earlier questions. Controls ask for findings the available papers cannot establish. Each row uses its own saved grading rules. The builds do not form an uninterrupted sequence.</p>
+<div class="scroll"><table><thead><tr><th>Test</th><th>Set</th><th>Complete answers</th><th>Controls passed</th></tr></thead><tbody><!--summary--></tbody></table></div></details>
+<nav aria-label="Filter answer pairs">
+<label>Test<select id="test"><!--options--><option value="all">All tests, including replays</option></select></label>
+<label>Show<select id="filter"><option value="all">All pairs</option><option value="changed">Text changed</option><option>Gain</option><option>Loss</option><option>Edited</option><option>Same</option><option>Incomplete</option><option>Control</option><option>Answerable</option><option value="miss">Still missed</option></select></label>
+<label>Search<input type="search" id="search" placeholder="Question, ID or passage"></label>
+<button id="clear">Clear filters</button></nav>
+<div id="counter" role="status"></div>
+<small>Gain and loss reflect recorded error flags where available, then pass status and findings covered. Edited means the answer changed at the same grade. Incomplete means a run failed on at least one side. Those failures still count in the totals.</small>
+<div id="pairs" style="scroll-margin-top:125px"><!--cards--></div>
+<noscript>Enable JavaScript to filter these answers. The score table above works without it.</noscript>
+</main>
+<script>
+const byId=id=>document.getElementById(id), test=byId('test'), mode=byId('filter'), search=byId('search');
+const cards=Array.from(document.querySelectorAll('article'));
+const words=cards.map(c=>c.textContent.toLowerCase());
+function show(){
+ let count=0,total=0,needle=search.value.trim().toLowerCase(),f=mode.value;
+ cards.forEach((c,i)=>{
+  const d=c.dataset,inTest=test.value==='all'||d.test===test.value;
+  const match=f==='all'||f===d.grade||f===d.group||(f==='changed'&&d.changed==='1')||(f==='miss'&&d.pass==='0');
+  c.hidden=!(inTest&&match&&words[i].includes(needle));
+  if(inTest)total++;if(!c.hidden)count++;
+ });
+ byId('counter').textContent=count+' of '+total+' answer pairs';
+}
+function reset(){search.value='';mode.value='all';show()}
+function route(){
+ const id=location.hash.slice(1),target=byId(id);
+ if(!id){show();return}
+ const name=target?.dataset.test||id;
+ if(!Array.from(test.options).some(o=>o.value===name))return;
+ test.value=name;byId('overview').open=false;reset();
+ (target||byId('pairs')).scrollIntoView({block:'start'});
+}
+test.onchange=()=>{history.replaceState(null,'','#'+test.value);reset();window.scrollTo(0,0)};
+search.oninput=show;mode.onchange=show;byId('clear').onclick=reset;
+window.onhashchange=route;route();
+</script></body></html>

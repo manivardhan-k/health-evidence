@@ -1,0 +1,54 @@
+{
+  "records_sha256": "e276cea4bd200c67044fd2c23911e170d707db39d76b8a0f103b613c1771b7cf",
+  "description": "Selected relevant passages for development questions on the first 100 PubMed records. Labels are examples, not an exhaustive relevance pool.",
+  "questions": [
+    {
+      "query": "In FOURIER, did people who achieved extremely low LDL cholesterol have more adverse events?",
+      "expected_passage_ids": ["28859947:005", "28859947:006"]
+    },
+    {
+      "query": "Are inherited PCSK9 variants linked to fewer coronary events over a lifetime?",
+      "expected_passage_ids": ["16554528:003", "16554528:004"]
+    },
+    {
+      "query": "Do studies agree on whether LDL is useful for predicting cardiovascular risk after age 70?",
+      "expected_passage_ids": ["33186534:003", "36413436:001"]
+    },
+    {
+      "query": "After bypass surgery, did evolocumab help saphenous vein grafts stay open?",
+      "expected_passage_ids": ["40907505:004", "40907505:005"]
+    },
+    {
+      "query": "Can changes in LDL reliably predict how much a statin trial will reduce cardiovascular events?",
+      "expected_passage_ids": ["39999862:002", "39999862:003"]
+    },
+    {
+      "query": "In people with kidney impairment and existing cardiovascular disease, how do remnant cholesterol and LDL compare for predicting repeat events?",
+      "expected_passage_ids": ["42217334:003", "42217334:005"]
+    },
+    {
+      "query": "After liver transplantation, were small dense LDL particles a better predictor of cardiac events than standard LDL cholesterol?",
+      "expected_passage_ids": ["30672598:002", "30672598:003"]
+    },
+    {
+      "query": "What did a model of high risk German outpatients project about bempedoic acid and the need for PCSK9 inhibitors?",
+      "expected_passage_ids": ["36301892:002", "36301892:003"]
+    },
+    {
+      "query": "How did the highest oral dose of NNC0385-0434 compare with injected evolocumab for lowering LDL at 12 weeks?",
+      "expected_passage_ids": ["38310920:005", "38310920:006"]
+    },
+    {
+      "query": "In the JUPITER analysis, how did achieving both the inflammatory marker and LDL goals compare with reaching just one?",
+      "expected_passage_ids": ["19329177:004"]
+    },
+    {
+      "query": "Does inclisiran reduce first cardiovascular events over ten years in children with familial hypercholesterolemia?",
+      "expected_passage_ids": []
+    },
+    {
+      "query": "Does ankle bracing prevent recurrent lateral ankle sprains in youth basketball players?",
+      "expected_passage_ids": []
+    }
+  ]
+}

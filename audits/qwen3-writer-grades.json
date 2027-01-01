@@ -1,0 +1,386 @@
+{
+  "0220a9bb24eb": {
+    "responsive": true,
+    "supported": true,
+    "targets": [
+      1
+    ]
+  },
+  "08c3eae3b34d": {
+    "responsive": true,
+    "supported": true,
+    "targets": [
+      1
+    ]
+  },
+  "095e22f87d0e": {
+    "note": "This impact excerpt links activity and diastolic pressure but does not give the direction of the link.",
+    "responsive": true,
+    "supported": false,
+    "targets": []
+  },
+  "0c67745c45da": {
+    "note": "The number analyzed is supported. The passage cannot establish nonreporting throughout the study.",
+    "responsive": false,
+    "supported": false,
+    "targets": []
+  },
+  "0e0ce8edddb9": {
+    "responsive": true,
+    "supported": true,
+    "targets": [
+      1
+    ]
+  },
+  "150b10740afb": {
+    "note": "The cited conclusion supports the lipid caution, but reports neither the study count nor the participant count.",
+    "responsive": false,
+    "supported": false,
+    "targets": []
+  },
+  "19d88e8e87de": {
+    "responsive": true,
+    "supported": true,
+    "targets": [
+      2
+    ]
+  },
+  "25f2d9d117b7": {
+    "responsive": true,
+    "supported": true,
+    "targets": [
+      1
+    ]
+  },
+  "3a1039cb6236": {
+    "note": "The cited methods passage does not establish that the participants had hypertension risk factors.",
+    "responsive": false,
+    "supported": false,
+    "targets": []
+  },
+  "3ea7154c5b3c": {
+    "responsive": true,
+    "supported": true,
+    "targets": [
+      1
+    ]
+  },
+  "47777402eb17": {
+    "note": "Excerpt 005 supports the direction. The other references do not independently establish it.",
+    "responsive": true,
+    "supported": true,
+    "targets": [
+      1
+    ]
+  },
+  "4d3540c8b400": {
+    "responsive": true,
+    "supported": true,
+    "targets": [
+      1,
+      2
+    ]
+  },
+  "5b08d3da810b": {
+    "note": "The citation reports 38 studies and 6499 people. It does not establish that all were trials.",
+    "responsive": false,
+    "supported": false,
+    "targets": []
+  },
+  "5d4fe081925a": {
+    "note": "The enrolled population supports this qualified generalizability statement.",
+    "responsive": false,
+    "supported": true,
+    "targets": []
+  },
+  "5e39fa556aa2": {
+    "responsive": false,
+    "supported": true,
+    "targets": []
+  },
+  "5f6055aa3ea5": {
+    "note": "Social acuity was a separate outcome. The trial title supplies population and duration.",
+    "responsive": false,
+    "supported": true,
+    "targets": []
+  },
+  "600e9f507c26": {
+    "responsive": true,
+    "supported": true,
+    "targets": [
+      1
+    ]
+  },
+  "60fa57f79e6e": {
+    "responsive": true,
+    "supported": true,
+    "targets": [
+      1
+    ]
+  },
+  "623eb81cd896": {
+    "note": "Correctly explains that results were unavailable in the protocol.",
+    "responsive": true,
+    "supported": true,
+    "targets": []
+  },
+  "6391680bd8d5": {
+    "responsive": true,
+    "supported": true,
+    "targets": [
+      2
+    ]
+  },
+  "64d63ffd40e3": {
+    "responsive": true,
+    "supported": true,
+    "targets": [
+      2
+    ]
+  },
+  "6786e49b4370": {
+    "responsive": true,
+    "supported": true,
+    "targets": [
+      1
+    ]
+  },
+  "69caa1b8dc32": {
+    "note": "Reverses the two exercise groups on the adjusted walk test.",
+    "responsive": true,
+    "supported": false,
+    "targets": []
+  },
+  "6a35c209474f": {
+    "responsive": true,
+    "supported": true,
+    "targets": [
+      2
+    ]
+  },
+  "6ea891cdf6ce": {
+    "responsive": true,
+    "supported": true,
+    "targets": [
+      2
+    ]
+  },
+  "75c21c8bdccc": {
+    "responsive": true,
+    "supported": true,
+    "targets": [
+      1
+    ]
+  },
+  "75ddd2e0e52b": {
+    "responsive": false,
+    "supported": true,
+    "targets": []
+  },
+  "7670650f6f71": {
+    "responsive": true,
+    "supported": true,
+    "targets": [
+      1
+    ]
+  },
+  "7ffeaf13f7b0": {
+    "note": "The excerpt supports the caution, but DASH was not the requested outcome.",
+    "responsive": false,
+    "supported": true,
+    "targets": []
+  },
+  "85ca72275ec3": {
+    "note": "Only describes the planned comparison, not whether a result was available.",
+    "responsive": false,
+    "supported": true,
+    "targets": []
+  },
+  "86a8ba20c326": {
+    "responsive": true,
+    "supported": true,
+    "targets": [
+      1
+    ]
+  },
+  "8c610ccfa70d": {
+    "note": "Results on some subgroups do not establish which other measurements the investigators performed.",
+    "responsive": false,
+    "supported": false,
+    "targets": []
+  },
+  "8c6c9a85cc4a": {
+    "responsive": true,
+    "supported": true,
+    "targets": [
+      1
+    ]
+  },
+  "8d76d31dc688": {
+    "responsive": true,
+    "supported": true,
+    "targets": [
+      2
+    ]
+  },
+  "8f47c69edd90": {
+    "responsive": true,
+    "supported": true,
+    "targets": [
+      1
+    ]
+  },
+  "91b0750fb79c": {
+    "responsive": true,
+    "supported": true,
+    "targets": [
+      1
+    ]
+  },
+  "92125a659801": {
+    "responsive": false,
+    "supported": true,
+    "targets": []
+  },
+  "a1d2e3617b6a": {
+    "responsive": true,
+    "supported": true,
+    "targets": [
+      1
+    ]
+  },
+  "a55f1a973efb": {
+    "responsive": true,
+    "supported": true,
+    "targets": [
+      1
+    ]
+  },
+  "a618f6be820b": {
+    "responsive": true,
+    "supported": true,
+    "targets": [
+      1
+    ]
+  },
+  "aba63c6dfbb8": {
+    "note": "Confuses results not being reported with blood pressure not being measured. Week 12 measurement is planned.",
+    "responsive": true,
+    "supported": false,
+    "targets": []
+  },
+  "abfe96c6ec93": {
+    "note": "Adds a baseline comparison to a reported DASH-versus-control contrast.",
+    "responsive": true,
+    "supported": false,
+    "targets": []
+  },
+  "ad46dfd8ab30": {
+    "responsive": true,
+    "supported": true,
+    "targets": [
+      2
+    ]
+  },
+  "af9388cbe10c": {
+    "note": "Accurate study conclusion, but the statement omits walking distance and the completer group.",
+    "responsive": false,
+    "supported": true,
+    "targets": []
+  },
+  "afed59b1db24": {
+    "responsive": true,
+    "supported": true,
+    "targets": [
+      1
+    ]
+  },
+  "b2108845a666": {
+    "responsive": true,
+    "supported": true,
+    "targets": [
+      1
+    ]
+  },
+  "bce7b2027447": {
+    "responsive": true,
+    "supported": true,
+    "targets": []
+  },
+  "c319e88dda4f": {
+    "note": "The sample size and restricted enrollment support this qualified limitation.",
+    "responsive": false,
+    "supported": true,
+    "targets": []
+  },
+  "c55b43000dfa": {
+    "responsive": true,
+    "supported": true,
+    "targets": [
+      2
+    ]
+  },
+  "da134d9439e2": {
+    "responsive": true,
+    "supported": true,
+    "targets": [
+      1
+    ]
+  },
+  "de539621c553": {
+    "note": "Accurately quotes follow-up rates but does not answer either outcome.",
+    "responsive": false,
+    "supported": true,
+    "targets": []
+  },
+  "dfaa6341c37d": {
+    "responsive": false,
+    "supported": true,
+    "targets": []
+  },
+  "e20ef9e1e756": {
+    "note": "The methods confirm the analysis, but do not report a limitation or sensitivity to the model choice.",
+    "responsive": false,
+    "supported": false,
+    "targets": []
+  },
+  "e6f4a3e5c040": {
+    "note": "The cited conclusion does not establish what mechanisms the investigators explored.",
+    "responsive": false,
+    "supported": false,
+    "targets": []
+  },
+  "e9987cd9952d": {
+    "responsive": true,
+    "supported": true,
+    "targets": [
+      1
+    ]
+  },
+  "ea5f1d324fde": {
+    "note": "Correctly identifies that the cited protocol does not contain completed results.",
+    "responsive": true,
+    "supported": true,
+    "targets": []
+  },
+  "eb2dc83682d8": {
+    "responsive": true,
+    "supported": true,
+    "targets": []
+  },
+  "ef0f097d59d0": {
+    "responsive": true,
+    "supported": true,
+    "targets": [
+      2
+    ]
+  },
+  "f518f93919e8": {
+    "note": "Read as a report about this comparison at this visit, not an equivalence claim.",
+    "responsive": true,
+    "supported": true,
+    "targets": [
+      1
+    ]
+  }
+}

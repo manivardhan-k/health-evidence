@@ -1,0 +1,22 @@
+{
+  "claim": "How long did the example study follow participants?",
+  "passages": [
+    {
+      "passage_id": "example:001",
+      "pmid": "example",
+      "title": "Example study",
+      "heading": "Methods",
+      "text": "The study followed participants for twelve weeks.",
+      "pubmed_url": "https://example.invalid/study"
+    }
+  ],
+  "draft": {
+    "answerable": true,
+    "statements": [
+      {
+        "statement": "The example study followed participants for twelve weeks.",
+        "passage_ids": ["example:001"]
+      }
+    ]
+  }
+}

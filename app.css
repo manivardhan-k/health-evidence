@@ -1,0 +1,275 @@
+:root {
+    --ink: #173638;
+    --muted: #52676a;
+    --rule: #dce6e4;
+    --link: #07695f;
+}
+
+[data-testid="stMainBlockContainer"],
+[data-testid="stBottomBlockContainer"] {
+    max-width: 52rem;
+    padding-inline: clamp(1.1rem, 4vw, 2.5rem);
+}
+
+[data-testid="stMainBlockContainer"] {
+    padding-top: 3rem;
+}
+
+[data-testid="stBottomBlockContainer"] {
+    padding-block: .5rem max(.85rem, env(safe-area-inset-bottom));
+}
+
+.st-key-masthead {
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 1rem;
+    margin-bottom: 1rem;
+}
+
+.st-key-masthead h1 {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    gap: .58rem;
+    color: var(--ink);
+    font-size: 1.17rem;
+    font-weight: 650;
+    line-height: 1.3;
+    letter-spacing: -.025em;
+}
+
+.st-key-masthead h1::before {
+    content: "";
+    width: 1.95rem;
+    height: 1.95rem;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='10' fill='%2307695f'/%3E%3Cpath d='M4 16h6l3-7 5 14 3-7h7' fill='none' stroke='white' stroke-width='2.25' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+
+.st-key-actions button {
+    min-height: 2.4rem;
+    color: var(--muted);
+    padding-inline: .7rem;
+}
+
+.st-key-actions [data-testid="stPopoverButton"] > div > div:last-child {
+    display: none;
+}
+
+.st-key-actions button p {
+    font-size: .9rem;
+}
+
+.st-key-new_chat button {
+    background: #f0f8f6;
+    color: var(--link);
+    border-color: transparent;
+    border-radius: .7rem;
+}
+
+.st-key-welcome {
+    margin-top: clamp(2rem, 12vh, 8rem);
+}
+
+.st-key-welcome h2 {
+    color: var(--ink);
+    font-size: clamp(2rem, 5vw, 2.85rem);
+    font-weight: 600;
+    letter-spacing: -.033em;
+    line-height: 1.15;
+    margin: 0;
+    padding: 0;
+}
+
+.st-key-welcome p {
+    color: var(--muted);
+}
+
+.st-key-question_row {
+    border: 1px solid #b9cdca;
+    border-radius: 1rem;
+    background-color: white;
+    box-shadow: 0 3px 10px #183b350a, 0 12px 26px #183b3506;
+    padding: .55rem;
+    margin-top: 1.1rem;
+    margin-bottom: .2rem;
+}
+
+.st-key-question_row:focus-within {
+    border-color: var(--link);
+    box-shadow: 0 0 0 3px #09756916;
+}
+
+.st-key-question_row [data-testid="stTextInputRootElement"] {
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+}
+
+.st-key-question_row input {
+    font-size: 1.05rem;
+}
+
+.st-key-start_search button {
+    padding-inline: 1rem;
+    min-height: 2.75rem;
+    border-radius: .7rem;
+    background: var(--link);
+    border-color: var(--link);
+}
+
+.st-key-start_search button:hover {
+    background: #04564e;
+}
+
+.st-key-start_search button p {
+    color: white;
+}
+
+.st-key-starter_questions {
+    margin-top: clamp(1rem, 3vh, 1.9rem);
+    gap: .25rem;
+}
+
+.st-key-welcome [data-testid="stCaptionContainer"],
+.st-key-starter_questions [data-testid="stCaptionContainer"] {
+    opacity: 1;
+    color: var(--muted);
+}
+
+.st-key-starter_questions [data-testid="stCaptionContainer"] p {
+    color: var(--muted);
+    font-weight: 550;
+    margin-bottom: .25rem;
+}
+
+.st-key-starter_questions button {
+    min-height: 2.5rem;
+    max-width: 100%;
+    padding: .45rem 0;
+    color: var(--link);
+}
+
+.st-key-starter_questions button p {
+    white-space: normal;
+    text-align: left;
+    font-size: .98rem;
+}
+
+[data-testid="stChatMessageContent"] h3 {
+    margin: 0;
+    padding: 0 0 .5rem;
+    font-size: .95rem;
+    font-weight: 650;
+    line-height: 1.5;
+}
+
+[data-testid="stChatMessage"] {
+    padding: 0;
+    background: transparent;
+}
+
+[data-testid^="stChatMessageAvatar"] {
+    display: none;
+}
+
+[data-testid="stChatMessageContent"] {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+[data-testid="stChatMessageContent"] h2 {
+    padding: 1rem 0 0;
+    font-size: clamp(1.25rem, 2.8vw, 1.55rem);
+    line-height: 1.3;
+    letter-spacing: -.025em;
+}
+
+[data-testid="stChatMessageContent"] p {
+    line-height: 1.65;
+}
+
+[data-testid="stChatMessageContent"] details {
+    border: 0;
+    border-bottom: 1px solid var(--rule);
+    border-radius: 0;
+}
+
+[data-testid="stChatMessageContent"] summary {
+    width: fit-content;
+    min-height: 2.75rem;
+    padding-inline: 0;
+    color: var(--link);
+}
+
+[data-testid="stChatMessageContent"] [data-testid="stExpanderDetails"] {
+    padding: .35rem 0 1rem;
+}
+
+[data-testid="stPopoverBody"] [data-testid="stExpanderDetails"] {
+    padding: 1rem;
+}
+
+[data-testid="stExpanderDetails"] blockquote {
+    margin: .25rem 0;
+    padding: .2rem .85rem;
+    border-left: 2px solid #abbcc8;
+    opacity: 1;
+}
+
+[data-testid="stExpanderDetails"] blockquote p {
+    color: var(--muted);
+}
+
+[data-testid="stChatInput"],
+[data-testid="stChatInput"] > div {
+    background-color: white;
+}
+
+[data-testid="stMain"] :is(button, summary, a):focus-visible {
+    outline: 2px solid var(--link);
+    outline-offset: 2px;
+}
+
+[data-testid="stChatMessageContent"] h2 {
+    color: var(--ink);
+}
+
+[data-testid="stChatMessageContent"] a {
+    color: var(--link);
+}
+
+[data-testid="stChatInput"] {
+    border-radius: 1rem;
+}
+
+@media (max-width: 610px) {
+    .st-key-masthead {
+        padding-bottom: .75rem;
+    }
+
+    .st-key-actions button {
+        padding-inline: .4rem;
+        min-width: 2.3rem;
+    }
+
+    .st-key-masthead h1 {
+        font-size: 1rem;
+        gap: .4rem;
+    }
+
+    .st-key-actions button [data-testid="stMarkdownContainer"] {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+    }
+
+    .st-key-start_search button {
+        padding-inline: .7rem;
+    }
+
+    .st-key-welcome {
+        margin-top: clamp(1.2rem, 5vh, 3rem);
+    }
+}

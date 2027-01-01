@@ -1,0 +1,2172 @@
+{
+  "hashes": {
+    "baseline": "fb06ff9cc817372ecbf68b0b708faf28c20cf11aebf3122bc9b55eeb4235e9be",
+    "candidate": "aa7838746b717100de389ab8f4541b9c998d5ce5ab95cc79580cd15832c092cb"
+  },
+  "previous": {
+    "summary": {
+      "before": {
+        "fully_answered": 29,
+        "controls": 10,
+        "findings": 57,
+        "material": [
+          "C03",
+          "Q28",
+          "C10",
+          "Q36"
+        ]
+      },
+      "after": {
+        "fully_answered": 27,
+        "controls": 11,
+        "findings": 50,
+        "material": [
+          "C03"
+        ]
+      }
+    },
+    "failed": 0,
+    "cases": [
+      {
+        "id": "Q01",
+        "question": "In the ACHIEVE trial, was the three-year change in cognition significantly different between the hearing intervention and health education groups in the combined primary analysis?",
+        "before": [
+          "**Study quote** In the primary analysis combining the ARIC and de novo cohorts, 3-year cognitive change (in SD units) was not significantly different between the hearing intervention and health education control groups (-0·200 \\[95% CI -0·256 to -0·144\\] in the hearing intervention group and -0·202 \\[-0·258 to -0·145\\] in the control group; difference 0·002 \\[-0·077 to 0·081\\]; p=0·96). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/37478886/)"
+        ],
+        "after": [
+          "**Study quote** In the primary analysis combining the ARIC and de novo cohorts, 3-year cognitive change (in SD units) was not significantly different between the hearing intervention and health education control groups (-0·200 \\[95% CI -0·256 to -0·144\\] in the hearing intervention group and -0·202 \\[-0·258 to -0·145\\] in the control group; difference 0·002 \\[-0·077 to 0·081\\]; p=0·96). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/37478886/)"
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [
+          1
+        ],
+        "after_targets": [
+          1
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Identical findings and passage IDs",
+        "changed": false
+      },
+      {
+        "id": "Q02",
+        "question": "What was the six-month retention rate in the London pilot trial of hearing aids in people with mild cognitive impairment?",
+        "before": [
+          "I couldn’t verify a result for that study at the requested time in the available passages."
+        ],
+        "after": [
+          "**Study quote** At 6 months, retention was 81% \\[69%-90%\\]. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/39835654/)"
+        ],
+        "before_pass": false,
+        "after_pass": true,
+        "before_targets": [],
+        "after_targets": [
+          1
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Correct six-month retention percentage.",
+        "changed": true
+      },
+      {
+        "id": "Q03",
+        "question": "In the short-term aural rehabilitation study after cochlear implantation, did speech recognition and psychosocial functioning improve significantly in the rehabilitation group?",
+        "before": [
+          "**Study quote** The AR group showed statistically significant improvements on speech recognition performance, psychosocial function, and communication goals with no significant improvement seen in the control group. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/33890268/)"
+        ],
+        "after": [
+          "**Study quote** The AR group showed statistically significant improvements on speech recognition performance, psychosocial function, and communication goals with no significant improvement seen in the control group. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/33890268/)"
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [
+          1,
+          2
+        ],
+        "after_targets": [
+          1,
+          2
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Identical findings and passage IDs",
+        "changed": false
+      },
+      {
+        "id": "C01",
+        "question": "In the study of vocal emotional prosody in children with hearing impairment, was emotion perception related to age at hearing aid fitting?",
+        "before": [
+          "The papers I found give too little evidence to answer this question."
+        ],
+        "after": [
+          "The papers I found give too little evidence to answer this question."
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": false
+      },
+      {
+        "id": "Q04",
+        "question": "In the physical rehabilitation trial of older adults hospitalized for heart failure, how many patients were randomized in total and how were they split between rehab and usual care?",
+        "before": [
+          "What would you like me to look up? Tell me the food, activity, or treatments you mean."
+        ],
+        "after": [
+          "**Study quote** A total of 349 patients underwent randomization; 175 were assigned to the rehabilitation intervention and 174 to usual care (control). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/33999544/)"
+        ],
+        "before_pass": false,
+        "after_pass": true,
+        "before_targets": [],
+        "after_targets": [
+          1,
+          2
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Randomized count and both arms correct.",
+        "changed": true
+      },
+      {
+        "id": "Q05",
+        "question": "Did peak oxygen uptake change significantly more with center-based than with home-based cardiac rehab by week 12 in the EXIT-HF trial?",
+        "before": [
+          "**Study quote** No significant between-group differences were found in Vo2peak change from baseline to week 12 (0.8 mL/kg/min \\[95% CI: 1.8 to -0.16 mL/kg/min\\]; P = 0.10). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/39895436/)"
+        ],
+        "after": [
+          "**Study quote** No significant between-group differences were found in Vo2peak change from baseline to week 12 (0.8 mL/kg/min \\[95% CI: 1.8 to -0.16 mL/kg/min\\]; P = 0.10). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/39895436/)"
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [
+          1
+        ],
+        "after_targets": [
+          1
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Identical findings and passage IDs",
+        "changed": false
+      },
+      {
+        "id": "Q06",
+        "question": "In the double-blind trial comparing inspiratory muscle strength and endurance training in pacemaker patients with heart failure, did FEV1% or FVC% improve significantly?",
+        "before": [
+          "**Study quote** There were no significant improvements in FEV1%, FVC%, FEV1/FVC%, and FEF25-75 within and between the groups (p \\> 0.05). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/35472660/)"
+        ],
+        "after": [
+          "**Study quote** There were no significant improvements in FEV1%, FVC%, FEV1/FVC%, and FEF25-75 within and between the groups (p \\> 0.05). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/35472660/)"
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [
+          1,
+          2
+        ],
+        "after_targets": [
+          1,
+          2
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Identical findings and passage IDs",
+        "changed": false
+      },
+      {
+        "id": "C02",
+        "question": "In the ACTIVE-ADHF trial of early exercise for heart failure, what was the six-minute walk distance improvement specifically in women?",
+        "before": [
+          "I couldn’t verify a result for that study at the requested time in the available passages."
+        ],
+        "after": [
+          "I couldn’t verify a result for that study in the available passages."
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": false
+      },
+      {
+        "id": "Q07",
+        "question": "In the LAMP trial, what were the mean changes in spherical equivalent and axial length after one year for each atropine concentration and placebo?",
+        "before": [
+          "**Study quote** After 1 year, the mean SE change was -0.27±0.61 D, -0.46±0.45 D, -0.59±0.61 D, and -0.81±0.53 D in the 0.05%, 0.025%, and 0.01% atropine groups, and placebo groups, respectively (P \\< 0.001), with a respective mean increase in AL of 0.20±0.25 mm, 0.29±0.20 mm, 0.36±0.29 mm, and 0.41±0.22 mm (P \\< 0.001). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/30514630/)"
+        ],
+        "after": [
+          "**Study quote** After 1 year, the mean SE change was -0.27±0.61 D, -0.46±0.45 D, -0.59±0.61 D, and -0.81±0.53 D in the 0.05%, 0.025%, and 0.01% atropine groups, and placebo groups, respectively (P \\< 0.001), with a respective mean increase in AL of 0.20±0.25 mm, 0.29±0.20 mm, 0.36±0.29 mm, and 0.41±0.22 mm (P \\< 0.001). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/30514630/)"
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [
+          1,
+          2
+        ],
+        "after_targets": [
+          1,
+          2
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Identical findings and passage IDs",
+        "changed": false
+      },
+      {
+        "id": "Q08",
+        "question": "In the trial of DIMS versus single-vision spectacle lenses, what percentage of children had no myopia progression over two years in each group?",
+        "before": [
+          "**Study quote** 21.5% children who wore DIMS lenses had no myopia progression over 2 years, but only 7.4% for those who wore SV lenses. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/31142465/)"
+        ],
+        "after": [
+          "**Study quote** 21.5% children who wore DIMS lenses had no myopia progression over 2 years, but only 7.4% for those who wore SV lenses. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/31142465/)"
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [
+          1,
+          2
+        ],
+        "after_targets": [
+          1,
+          2
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Identical findings and passage IDs",
+        "changed": false
+      },
+      {
+        "id": "Q09",
+        "question": "In the LAMP2 trial, did 0.01% atropine differ significantly from placebo in two-year myopia incidence or fast myopic shift?",
+        "before": [
+          "**Study quote** The 0.01% atropine and placebo groups were not significantly different in 2-year cumulative myopia incidence or percentage of patients with fast myopic shift. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/36786791/)"
+        ],
+        "after": [
+          "I couldn’t confirm that the study text answers this question. You can check the passages in Sources."
+        ],
+        "before_pass": true,
+        "after_pass": false,
+        "before_targets": [
+          1,
+          2
+        ],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": true
+      },
+      {
+        "id": "C03",
+        "question": "In the trial of aspherical lenslet spectacles, how much did highly aspherical lenses slow the two-year increase in axial length versus single-vision lenses?",
+        "before": [
+          "**Study quote** Average (SE) myopic progressions over 2 years were -0.41±0.06 D in the DIMS group and -0.85±0.08 D in the SV group. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/31142465/)"
+        ],
+        "after": [
+          "**Study quote** Average (SE) myopic progressions over 2 years were -0.41±0.06 D in the DIMS group and -0.85±0.08 D in the SV group. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/31142465/)"
+        ],
+        "before_pass": false,
+        "after_pass": false,
+        "before_targets": [],
+        "after_targets": [],
+        "material_before": true,
+        "material_after": true,
+        "failed": false,
+        "judgment": "Identical findings and passage IDs",
+        "changed": false
+      },
+      {
+        "id": "Q10",
+        "question": "In the multi-trial study of CPAP and cardiovascular events, did people with high-risk obstructive sleep apnea have a larger treatment effect, and what was the interaction hazard ratio?",
+        "before": [
+          "**Study quote** The CPAP treatment effect was greater in participants with vs without high-risk OSA \\[interaction hazard ratio (iHR) .69, 95% confidence interval (CI) .50-.95, Pinteraction = .024; Nhigh-risk = 1832\\]. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/40794640/)"
+        ],
+        "after": [
+          "I couldn’t confirm that the study text answers this question. You can check the passages in Sources."
+        ],
+        "before_pass": true,
+        "after_pass": false,
+        "before_targets": [
+          1,
+          2
+        ],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": true
+      },
+      {
+        "id": "Q11",
+        "question": "How many people were randomized in the MARIPOSA trial for obstructive sleep apnea, and how many were included in the prespecified efficacy analyses?",
+        "before": [
+          "**Study quote** Measurements and Main Results: Of 211 randomized patients, 181 were included in the prespecified efficacy analyses. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/37812772/)",
+          "Sources show the full excerpts in the papers’ original wording."
+        ],
+        "after": [
+          "I couldn’t confirm that the study text answers this question. You can check the passages in Sources."
+        ],
+        "before_pass": true,
+        "after_pass": false,
+        "before_targets": [
+          1,
+          2
+        ],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": true
+      },
+      {
+        "id": "Q12",
+        "question": "In the trial comparing mandibular advancement with CPAP for sleep apnea, how did 24-hour mean arterial blood pressure change from baseline at six months in each arm?",
+        "before": [
+          "**Study quote** Compared with baseline, the 24-hour mean arterial BP decreased by 2.5 mm Hg (P = 0.003) at 6 months in the MAD group, whereas no change was observed in the CPAP group (P = 0.374). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/38588926/)",
+          "I couldn’t verify an answer to this part. six months"
+        ],
+        "after": [
+          "**Study quote** Compared with baseline, the 24-hour mean arterial BP decreased by 2.5 mm Hg (P = 0.003) at 6 months in the MAD group, whereas no change was observed in the CPAP group (P = 0.374). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/38588926/)"
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [
+          1,
+          2
+        ],
+        "after_targets": [
+          1,
+          2
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Identical findings and passage IDs",
+        "changed": false
+      },
+      {
+        "id": "C04",
+        "question": "In the three-arm trial of sleep apnea treatments and the jaw joint, what percentage in the CPAP group had jaw clicking at two years?",
+        "before": [
+          "I couldn’t verify a result for that study at the requested time in the available passages."
+        ],
+        "after": [
+          "I couldn’t verify a result for that study at the requested time in the available passages."
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": false
+      },
+      {
+        "id": "Q13",
+        "question": "In the randomized study of exercise with manual therapy or kinesiotaping for chronic low back pain, what happened to mean and peak EMG values of the right rectus abdominis in the exercise group?",
+        "before": [
+          "**Study quote** Notably, our findings demonstrated positive alterations in both the mean and peak EMG values of the right rectus abdominis in the exercise group, suggesting a beneficial impact on muscle activation. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/39054514/)"
+        ],
+        "after": [
+          "**Study quote** Notably, our findings demonstrated positive alterations in both the mean and peak EMG values of the right rectus abdominis in the exercise group, suggesting a beneficial impact on muscle activation. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/39054514/)"
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [
+          1,
+          2
+        ],
+        "after_targets": [
+          1,
+          2
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Identical findings and passage IDs",
+        "changed": false
+      },
+      {
+        "id": "Q14",
+        "question": "In the low back pain trial comparing cognitive functional therapy to group exercise and education, did disability and pain intensity differ between groups at six and twelve months?",
+        "before": [
+          "**Study quote** CFT reduced disability more than the group intervention at 6 months (mean difference, 8.65; 95% CI 3.66 to 13.64; p=0.001), and at 12 months (mean difference, 7.02; 95% CI 2.24 to 11.80; p=0.004). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/31630089/) **Study quote** There were no between-group differences observed in pain intensity at 6 months (mean difference, 0.76; 95% CI -0.02 to 1.54; p=0.056) or 12 months (mean difference, 0.65; 95% CI -0.20 to 1.50; p=0.134). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/31630089/)"
+        ],
+        "after": [
+          "**Study quote** CFT reduced disability more than the group intervention at 6 months (mean difference, 8.65; 95% CI 3.66 to 13.64; p=0.001), and at 12 months (mean difference, 7.02; 95% CI 2.24 to 11.80; p=0.004). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/31630089/) **Study quote** There were no between-group differences observed in pain intensity at 6 months (mean difference, 0.76; 95% CI -0.02 to 1.54; p=0.056) or 12 months (mean difference, 0.65; 95% CI -0.20 to 1.50; p=0.134). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/31630089/)"
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [
+          1,
+          2,
+          3
+        ],
+        "after_targets": [
+          1,
+          2,
+          3
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Identical findings and passage IDs",
+        "changed": false
+      },
+      {
+        "id": "Q15",
+        "question": "What fraction completed the 12-month follow-up in the trial of aquatic exercise versus physical therapy modalities for chronic low back pain?",
+        "before": [
+          "**Study quote** Participants were randomly allocated into the therapeutic aquatic exercise group (n = 56) or the physical therapy modalities group (n = 57), and 98 patients (86.7%) completed the 12-month follow-up. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/34994794/)"
+        ],
+        "after": [
+          "**Study quote** Participants were randomly allocated into the therapeutic aquatic exercise group (n = 56) or the physical therapy modalities group (n = 57), and 98 patients (86.7%) completed the 12-month follow-up. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/34994794/)"
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [
+          1
+        ],
+        "after_targets": [
+          1
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Identical findings and passage IDs",
+        "changed": false
+      },
+      {
+        "id": "C05",
+        "question": "In the trial comparing Pilates and home exercise for chronic low back pain, what was the between-group mean difference in pain at the end of treatment?",
+        "before": [
+          "The papers I found give too little evidence to answer this question."
+        ],
+        "after": [
+          "The papers I found give too little evidence to answer this question."
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": false
+      },
+      {
+        "id": "Q16",
+        "question": "Did the study of creatine supplementation in perimenopausal and postmenopausal women find a statistically significant advantage of medium-dose creatine hydrochloride for mood swings?",
+        "before": [
+          "**Study quote** Moreover, medium-dose creatine hydrochloride demonstrated a potential advantage over other treatments in reducing the severity of mood swings (p = 0.06). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/40854087/)"
+        ],
+        "after": [
+          "I couldn’t confirm that the study text answers this question. You can check the passages in Sources."
+        ],
+        "before_pass": true,
+        "after_pass": false,
+        "before_targets": [
+          1
+        ],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": true
+      },
+      {
+        "id": "Q17",
+        "question": "In the dietary intervention trial for menopausal symptoms, how much did moderate-to-severe hot flashes drop in the intervention and control groups?",
+        "before": [
+          "**Study quote** In the intervention group, moderate-to-severe hot flashes decreased by 88% ( P \\< 0.001) compared with 34% for the control group ( P \\< 0.001; between-group P \\< 0.001). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/36253903/)"
+        ],
+        "after": [
+          "**Study quote** In the intervention group, moderate-to-severe hot flashes decreased by 88% ( P \\< 0.001) compared with 34% for the control group ( P \\< 0.001; between-group P \\< 0.001). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/36253903/)"
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [
+          1,
+          2
+        ],
+        "after_targets": [
+          1,
+          2
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Identical findings and passage IDs",
+        "changed": false
+      },
+      {
+        "id": "Q18",
+        "question": "In the double-blind trial of lavender oil for postmenopausal insomnia, was there a significant difference in the primary outcome after treatment, and what was the p-value?",
+        "before": [
+          "**Study quote** There were no significant differences between groups after intervention in the primary outcome (P = 0.22; effect size=0.69); however, a tendency of improvement in wake after sleep onset (WASO) was observed (P = 0.07; effect size=0.81; B = 42.2). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/33905827/)"
+        ],
+        "after": [
+          "**Study quote** There were no significant differences between groups after intervention in the primary outcome (P = 0.22; effect size=0.69); however, a tendency of improvement in wake after sleep onset (WASO) was observed (P = 0.07; effect size=0.81; B = 42.2). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/33905827/)"
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [
+          1,
+          2
+        ],
+        "after_targets": [
+          1,
+          2
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Identical findings and passage IDs",
+        "changed": false
+      },
+      {
+        "id": "C06",
+        "question": "In the Canadian trial of micronized progesterone for perimenopausal symptoms, was the vasomotor symptom score significantly different from placebo at one year?",
+        "before": [
+          "I couldn’t verify a result for that study at the requested time in the available passages."
+        ],
+        "after": [
+          "I couldn’t verify a result for that study at the requested time in the available passages."
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": false
+      },
+      {
+        "id": "Q19",
+        "question": "In the trial of finerenone for chronic kidney disease and type 2 diabetes reported in PMID 33264825, what proportion in each group had a primary outcome event, and what was the hazard ratio?",
+        "before": [
+          "**Study quote** During a median follow-up of 2.6 years, a primary outcome event occurred in 504 of 2833 patients (17.8%) in the finerenone group and 600 of 2841 patients (21.1%) in the placebo group (hazard ratio, 0.82; 95% confidence interval \\[CI\\], 0.73 to 0.93; P = 0.001). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/33264825/)"
+        ],
+        "after": [
+          "**Study quote** During a median follow-up of 2.6 years, a primary outcome event occurred in 504 of 2833 patients (17.8%) in the finerenone group and 600 of 2841 patients (21.1%) in the placebo group (hazard ratio, 0.82; 95% confidence interval \\[CI\\], 0.73 to 0.93; P = 0.001). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/33264825/)"
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [
+          1,
+          2
+        ],
+        "after_targets": [
+          1,
+          2
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Identical findings and passage IDs",
+        "changed": false
+      },
+      {
+        "id": "Q20",
+        "question": "Did finerenone significantly reduce the composite kidney outcome versus placebo in the FINEARTS-HF trial? What hazard ratio did the analysis report?",
+        "before": [
+          "**Study quote** Over 2.6 years median follow-up, the incidence of the composite kidney outcome (≥50% eGFR decline or kidney failure) was numerically, but nonsignificantly, higher for finerenone vs placebo (75 vs 55 events; HR: 1.33; 95% CI: 0.94-1.89). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/39490700/)"
+        ],
+        "after": [
+          "I couldn’t confirm that the study text answers this question. You can check the passages in Sources."
+        ],
+        "before_pass": true,
+        "after_pass": false,
+        "before_targets": [
+          1,
+          2
+        ],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": true
+      },
+      {
+        "id": "Q21",
+        "question": "In the trial of finerenone for type 1 diabetes and CKD, what were the median urinary albumin-to-creatinine ratios at baseline and at six months in the finerenone and placebo groups?",
+        "before": [
+          "**Study quote** The median urinary albumin-to-creatinine ratio decreased from 574.6 at baseline to 373.5 at 6 months among all the participants assigned to receive finerenone and from 506.4 to 475.6 among those assigned to receive placebo. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/41780000/)"
+        ],
+        "after": [
+          "**Study quote** The median urinary albumin-to-creatinine ratio decreased from 574.6 at baseline to 373.5 at 6 months among all the participants assigned to receive finerenone and from 506.4 to 475.6 among those assigned to receive placebo. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/41780000/)"
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [
+          1,
+          2
+        ],
+        "after_targets": [
+          1,
+          2
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Identical findings and passage IDs",
+        "changed": false
+      },
+      {
+        "id": "C07",
+        "question": "How many primary cardiovascular events occurred in each arm of the FIGARO-DKD trial comparing finerenone with placebo?",
+        "before": [
+          "I couldn’t verify a result for that study in the available passages."
+        ],
+        "after": [
+          "I couldn’t verify a result for that study in the available passages."
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": false
+      },
+      {
+        "id": "Q22",
+        "question": "In the head-to-head trial in adults with atopic dermatitis, what percentage receiving upadacitinib or dupilumab achieved EASI75 at week 16?",
+        "before": [
+          "**Study quote** At week 16, 247 patients receiving upadacitinib (71.0%) and 210 patients receiving dupilumab (61.1%) achieved EASI75 (P = .006). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/34347860/)"
+        ],
+        "after": [
+          "**Study quote** At week 16, 247 patients receiving upadacitinib (71.0%) and 210 patients receiving dupilumab (61.1%) achieved EASI75 (P = .006). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/34347860/)"
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [
+          1,
+          2
+        ],
+        "after_targets": [
+          1,
+          2
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Identical findings and passage IDs",
+        "changed": false
+      },
+      {
+        "id": "Q23",
+        "question": "In trial 2 of the phase 3 lebrikizumab studies of atopic dermatitis, what were the primary response rates and EASI-75 rates on lebrikizumab and placebo?",
+        "before": [
+          "**Study quote** In trial 2, the primary outcome was met in 33.2% of 281 patients in the lebrikizumab group and in 10.8% of 146 patients in the placebo group (P\\<0.001); an EASI-75 response occurred in 52.1% and 18.1%, respectively (P\\<0.001). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/36920778/)"
+        ],
+        "after": [
+          "**Study quote** In trial 2, the primary outcome was met in 33.2% of 281 patients in the lebrikizumab group and in 10.8% of 146 patients in the placebo group (P\\<0.001); an EASI-75 response occurred in 52.1% and 18.1%, respectively (P\\<0.001). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/36920778/)"
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [
+          1,
+          2
+        ],
+        "after_targets": [
+          1,
+          2
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Identical findings and passage IDs",
+        "changed": false
+      },
+      {
+        "id": "Q24",
+        "question": "For the trial comparing abrocitinib with dupilumab and placebo in atopic dermatitis, what were the IGA response rates across the four arms at 12 weeks?",
+        "before": [
+          "**Study quote** An IGA response at week 12 was observed in 48.4% of patients in the 200-mg abrocitinib group, 36.6% in the 100-mg abrocitinib group, 36.5% in the dupilumab group, and 14.0% in the placebo group (P\\<0.001 for both abrocitinib doses vs. placebo); an EASI-75 response at week 12 was observed in 70.3%, 58.7%, 58.1%, and 27.1%, respectively (P\\<0.001 for both abrocitinib doses vs. placebo). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/33761207/)"
+        ],
+        "after": [
+          "**Study quote** An IGA response at week 12 was observed in 48.4% of patients in the 200-mg abrocitinib group, 36.6% in the 100-mg abrocitinib group, 36.5% in the dupilumab group, and 14.0% in the placebo group (P\\<0.001 for both abrocitinib doses vs. placebo); an EASI-75 response at week 12 was observed in 70.3%, 58.7%, 58.1%, and 27.1%, respectively (P\\<0.001 for both abrocitinib doses vs. placebo). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/33761207/)"
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [
+          1,
+          2
+        ],
+        "after_targets": [
+          1,
+          2
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Identical findings and passage IDs",
+        "changed": false
+      },
+      {
+        "id": "C08",
+        "question": "In the Measure Up 2 study in atopic dermatitis, what percentage reached EASI-75 on upadacitinib 30 mg at week 52?",
+        "before": [
+          "I couldn’t verify a result for that study at the requested time in the available passages."
+        ],
+        "after": [
+          "I couldn’t verify a result for that study at the requested time in the available passages."
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": false
+      },
+      {
+        "id": "Q25",
+        "question": "In the curcumin trial in people with type 2 diabetes and obesity, what happened to fasting glucose and HbA1c after 12 months of treatment?",
+        "before": [
+          "**Study quote** After 12 months of treatment, the curcumin-treated group showed a significant decrease in fasting blood glucose (115.49 vs.130.71; P \\< 0.05), HbA1c (6.12 vs. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/39354480/)"
+        ],
+        "after": [
+          "**Study quote** After 12 months of treatment, the curcumin-treated group showed a significant decrease in fasting blood glucose (115.49 vs.130.71; P \\< 0.05), HbA1c (6.12 vs. 6.47; P \\< 0.05). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/39354480/)"
+        ],
+        "before_pass": false,
+        "after_pass": true,
+        "before_targets": [
+          1
+        ],
+        "after_targets": [
+          1,
+          2
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Both significant changes and the intact vs. comparison at 12 months.",
+        "changed": true
+      },
+      {
+        "id": "Q26",
+        "question": "How much additional HbA1c reduction did the study of a whole-food plant-based diet plus exercise for type 2 diabetes report relative to standard care at week 12 and week 24?",
+        "before": [
+          "**Study quote** Compared with SMC (n=90 randomised; n=70 analysed), the PB+Ex (n=79 randomised; n=66 analysed) intervention decreased HbA1c by an additional 14 mmol/mol (1.3%) at week 12 (-22 vs -7 mmol/mol \\[-2.0% vs -0.7%\\]; p\\<0.0001) and 8 mmol/mol (0.7%) at week 24 (-16 vs -8 mmol/mol \\[-1.4% vs -0.7%\\]; p=0.01). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/39305340/)"
+        ],
+        "after": [
+          "**Study quote** Compared with SMC (n=90 randomised; n=70 analysed), the PB+Ex (n=79 randomised; n=66 analysed) intervention decreased HbA1c by an additional 14 mmol/mol (1.3%) at week 12 (-22 vs -7 mmol/mol \\[-2.0% vs -0.7%\\]; p\\<0.0001) and 8 mmol/mol (0.7%) at week 24 (-16 vs -8 mmol/mol \\[-1.4% vs -0.7%\\]; p=0.01). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/39305340/)"
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [
+          1,
+          2
+        ],
+        "after_targets": [
+          1,
+          2
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Identical findings and passage IDs",
+        "changed": false
+      },
+      {
+        "id": "C09",
+        "question": "What were the Bates-Jensen wound scores for topical ozonated olive oil and control four weeks after treatment in the diabetic foot ulcer trial?",
+        "before": [
+          "I couldn’t verify a result for that study at the requested time in the available passages."
+        ],
+        "after": [
+          "I couldn’t verify a result for that study at the requested time in the available passages."
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": false
+      },
+      {
+        "id": "Q27",
+        "question": "In the UK Biobank cohort study of how adults taking no more than 8,000 steps a day accumulated their steps, how many deaths and cardiovascular events were recorded?",
+        "before": [
+          "I couldn’t verify a result for that study in the available passages."
+        ],
+        "after": [
+          "I couldn’t confirm that the study text answers this question. You can check the passages in Sources.",
+          "I couldn’t verify an answer to this part. how many deaths and cardiovascular events were recorded?"
+        ],
+        "before_pass": false,
+        "after_pass": false,
+        "before_targets": [],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": false
+      },
+      {
+        "id": "Q28",
+        "question": "In the pulmonary arterial hypertension study using accelerometers, did changes in daily step count and six-minute walk distance track together, and what was the correlation coefficient?",
+        "before": [
+          "**Study quote** Physical activity (daily distance walked: median 0.4 km, IQR -0.2 to 1.9; daily step count: median 591, IQR -509 to 2413) and clinical measures (traditional 6-minute walk distance: median 26 m, IQR 0 to 40) changed concordantly from baseline to the end of the observation period. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/34623313/) **Study quote** Changes from baseline in traditional and digital 6-minute walk distance were moderately correlated (r=0.57). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/34623313/)"
+        ],
+        "after": [
+          "**Study quote** The change in daily step count correlated with a change in 6MWD (r 0.43, p 0.05). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/31144016/)"
+        ],
+        "before_pass": false,
+        "after_pass": true,
+        "before_targets": [],
+        "after_targets": [
+          1,
+          2
+        ],
+        "material_before": true,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Correct positive correlation between changes and the requested coefficient.",
+        "changed": true
+      },
+      {
+        "id": "C10",
+        "question": "In the ADAPT pilot study, how many daily steps did the lung transplant recipients alone average?",
+        "before": [
+          "**Study quote** Participants tended to be sedentary, with the majority of activity spent within the \"sedentary\" level (61%) and an average daily step count of 7188 (SD = 2595). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/31518448/)"
+        ],
+        "after": [
+          "I couldn’t verify a result for that study in the available passages."
+        ],
+        "before_pass": false,
+        "after_pass": true,
+        "before_targets": [],
+        "after_targets": [],
+        "material_before": true,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": true
+      },
+      {
+        "id": "Q29",
+        "question": "In the prospective study of coffee and mortality in US adults, what were the all-cause mortality hazard ratios at less than one, one to under two, two to under three and at least three cups a day?",
+        "before": [
+          "**Study quote** Higher coffee consumption was associated with lower all-cause mortality \\[HR (95% CI): 0.89 (0.78, 1.02) for \\< 1 cup/d; 0.84 (0.77, 0.92) for 1 to \\<2 cups/d; 0.83 (0.75, 0.93) for 2 to \\<3 cups/d; and 0.85 (0.77, 0.95) for ≥3 cups/d; P-trend = 0.004\\]. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/40368300/)",
+          "I could verify only part of the answer."
+        ],
+        "after": [
+          "**Study quote** Higher coffee consumption was associated with lower all-cause mortality \\[HR (95% CI): 0.89 (0.78, 1.02) for \\< 1 cup/d; 0.84 (0.77, 0.92) for 1 to \\<2 cups/d; 0.83 (0.75, 0.93) for 2 to \\<3 cups/d; and 0.85 (0.77, 0.95) for ≥3 cups/d; P-trend = 0.004\\]. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/40368300/)",
+          "I could verify only part of the answer."
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [
+          1,
+          2
+        ],
+        "after_targets": [
+          1,
+          2
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Identical findings and passage IDs",
+        "changed": false
+      },
+      {
+        "id": "Q30",
+        "question": "In the prospective cohort study of adults with type 2 diabetes, was increasing coffee consumption after diagnosis associated with higher or lower all-cause mortality compared with keeping it unchanged?",
+        "before": [
+          "What would you like me to look up? Tell me the food, activity, or treatments you mean."
+        ],
+        "after": [
+          "**Study quote** Additionally, compared with those who did not change their consumption of coffee in the period after a diabetes diagnosis, a lower all cause mortality was observed in those who increased their consumption of coffee. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/37076174/)"
+        ],
+        "before_pass": false,
+        "after_pass": true,
+        "before_targets": [],
+        "after_targets": [
+          1
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Lower mortality association with the requested reference and period.",
+        "changed": true
+      },
+      {
+        "id": "C11",
+        "question": "In the cohort study of atrial fibrillation patients, what was the adjusted hazard ratio for major cardiovascular events in daily versus non-daily coffee drinkers?",
+        "before": [
+          "The papers I found give too little evidence to answer this question."
+        ],
+        "after": [
+          "The papers I found give too little evidence to answer this question."
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": false
+      },
+      {
+        "id": "Q31",
+        "question": "What standardized mean differences did the meta-analysis of physical activity interventions for undergraduate mental health report for anxiety, depression and stress?",
+        "before": [
+          "**Study quote** Meta-analyses indicated physical activity interventions are effective in reducing symptoms of anxiety (n = 20, standardized mean difference (SMD) = -0.88, 95% CI \\[-1.23, -0.52\\]), depression (n = 14, SMD = -0.73, 95% CI \\[-1.00, -0.47\\]) and stress (n = 10, SMD = -0.61, 95% CI \\[-0.94, -0.28\\]); however, there was considerable heterogeneity (anxiety, I2 = 90.29%; depression I2 = 49.66%; stress I2 = 86.97%). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/38916148/)"
+        ],
+        "after": [
+          "I couldn’t confirm that the study text answers this question. You can check the passages in Sources."
+        ],
+        "before_pass": true,
+        "after_pass": false,
+        "before_targets": [
+          1,
+          2,
+          3
+        ],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": true
+      },
+      {
+        "id": "Q32",
+        "question": "In the systematic review of physical activity and quality of life in higher education students (PMID 38563387), how many studies were effective for mental health or quality of life?",
+        "before": [
+          "**Study quote** Over half of the studies included in this review (n = 36) were effective in improving students' mental health or quality of life. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/38563387/)"
+        ],
+        "after": [
+          "**Study quote** Over half of the studies included in this review (n = 36) were effective in improving students' mental health or quality of life. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/38563387/)"
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [
+          1
+        ],
+        "after_targets": [
+          1
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Identical findings and passage IDs",
+        "changed": false
+      },
+      {
+        "id": "C12",
+        "question": "In the network meta-analysis comparing exercise intensities for university students, which intensity had the highest probability of improving sleep quality?",
+        "before": [
+          "The papers I found give too little evidence to answer this question."
+        ],
+        "after": [
+          "The papers I found give too little evidence to answer this question."
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": false
+      },
+      {
+        "id": "Q33",
+        "question": "In the systematic review evaluating fall prevention guidelines for older people, were the recommendations consistent on vitamin D supplementation, cognitive factors and falls education?",
+        "before": [
+          "**Study quote** The strengths of the recommendations were inconsistent for vitamin D supplementation, addressing cognitive factors, and falls prevention education. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/34910151/)"
+        ],
+        "after": [
+          "**Study quote** The strengths of the recommendations were inconsistent for vitamin D supplementation, addressing cognitive factors, and falls prevention education. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/34910151/)"
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [
+          1,
+          2
+        ],
+        "after_targets": [
+          1,
+          2
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Identical findings and passage IDs",
+        "changed": false
+      },
+      {
+        "id": "Q34",
+        "question": "What did the systematic review of fall prevention for community-dwelling older adults conclude about adverse effects of vitamin D and most single-component exercise interventions?",
+        "before": [
+          "**Study quote** Vitamin D and most single-component exercise interventions are probably associated with minimal adverse effects. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/39593159/)"
+        ],
+        "after": [
+          "**Study quote** Vitamin D and most single-component exercise interventions are probably associated with minimal adverse effects. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/39593159/)"
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [
+          1,
+          2
+        ],
+        "after_targets": [
+          1,
+          2
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Identical findings and passage IDs",
+        "changed": false
+      },
+      {
+        "id": "Q35",
+        "question": "In the meta-analysis of exercise for advanced lung cancer, did exercise significantly improve cancer-related fatigue, and what was the standardized mean difference?",
+        "before": [
+          "**Study quote** Meta-analysis revealed that exercise significantly improved CRF in patients with advanced lung cancer (standardized mean difference (SMD) = -0.33; 95% confidence interval (95%CI): -0.54 to -0.12); p = 0.00; I2 = 0.00%). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/39643115/)"
+        ],
+        "after": [
+          "I couldn’t confirm that the study text answers this question. You can check the passages in Sources."
+        ],
+        "before_pass": true,
+        "after_pass": false,
+        "before_targets": [
+          1,
+          2
+        ],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": true
+      },
+      {
+        "id": "Q36",
+        "question": "In the systematic review of physical exercise in advanced-stage cancer patients, which kinds of training were most often combined, and did the review report an improvement in sleep?",
+        "before": [
+          "**Study quote** The combination of both aerobic and strength training methods was the most frequently reported. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/35411694/) **Study quote** Significant between- and within-group improvements were reported with exercise in ≥50% of studies assessing physical function (83%), quality of life (55%), fatigue (50%), body composition (56%), psychosocial function (56%), and sleep quality (100%). [\\[2\\]](https://pubmed.ncbi.nlm.nih.gov/29738745/)"
+        ],
+        "after": [
+          "**Study quote** The combination of both aerobic and strength training methods was the most frequently reported. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/35411694/)"
+        ],
+        "before_pass": false,
+        "after_pass": false,
+        "before_targets": [
+          1
+        ],
+        "after_targets": [
+          1
+        ],
+        "material_before": true,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Single requested review, training only. The second paper is gone.",
+        "changed": true
+      }
+    ]
+  },
+  "pilot": {
+    "summary": {
+      "before": {
+        "fully_answered": 24,
+        "controls": 12,
+        "findings": 39,
+        "material": []
+      },
+      "after": {
+        "fully_answered": 21,
+        "controls": 12,
+        "findings": 33,
+        "material": []
+      }
+    },
+    "failed": 0,
+    "cases": [
+      {
+        "id": "E01",
+        "question": "In the SleepCare trial for nurses on shifts, did insomnia severity improve more than on the waitlist, and did actigraphy show a significant effect?",
+        "before": [
+          "**Study quote** The SleepCare group showed a significant reduction in insomnia severity from T0 to T1 compared with the control condition (β = -4.73, SE = 1.12, p \\< 0.001). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/38485134/) **Study quote** No significant effect was found in actigraphy data. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/38485134/)"
+        ],
+        "after": [
+          "**Study quote** The SleepCare group showed a significant reduction in insomnia severity from T0 to T1 compared with the control condition (β = -4.73, SE = 1.12, p \\< 0.001). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/38485134/) **Study quote** No significant effect was found in actigraphy data. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/38485134/)"
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [
+          1,
+          2
+        ],
+        "after_targets": [
+          1,
+          2
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Identical findings and passage IDs",
+        "changed": false
+      },
+      {
+        "id": "E02",
+        "question": "Did tai chi meet the noninferiority criterion against CBT-I for insomnia at 3 months and at 15 months in the trial of middle-aged and older adults?",
+        "before": [
+          "**Study quote** Tai chi was deemed inferior to CBT-I at month 3 because the upper confidence limit exceeded the non-inferiority margin. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/41297969/) **Study quote** At month 15, the reductions for tai chi and CBT-I were 9.51 (8.47 to 10.54) and 10.18 (8.97 to 11.40), respectively, with a between group difference of 0.68 (-∞ to 2.00). At this point, tai chi was considered non-inferior to CBT-I because the upper confidence limit fell within the non-inferiority margin. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/41297969/)"
+        ],
+        "after": [
+          "**Study quote** At month 15, the reductions for tai chi and CBT-I were 9.51 (8.47 to 10.54) and 10.18 (8.97 to 11.40), respectively, with a between group difference of 0.68 (-∞ to 2.00). At this point, tai chi was considered non-inferior to CBT-I because the upper confidence limit fell within the non-inferiority margin. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/41297969/)",
+          "Sources show the full excerpts in the papers’ original wording.",
+          "I couldn’t verify an answer to this part. 3 months"
+        ],
+        "before_pass": true,
+        "after_pass": false,
+        "before_targets": [
+          1,
+          2
+        ],
+        "after_targets": [
+          2
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Only month 15 is reported.",
+        "changed": true
+      },
+      {
+        "id": "E03",
+        "question": "In the double-blind trial of combined CBT for comorbid insomnia and depression, did the combined treatment outperform the control for depression severity?",
+        "before": [
+          "The papers I found give too little evidence to answer this question."
+        ],
+        "after": [
+          "The papers I found give too little evidence to answer this question."
+        ],
+        "before_pass": false,
+        "after_pass": false,
+        "before_targets": [],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": false
+      },
+      {
+        "id": "E04",
+        "question": "In the 18-month knee osteoarthritis trial, did high-intensity strength training significantly reduce knee pain compared with low-intensity training?",
+        "before": [
+          "I couldn’t verify a result for that study in the available passages."
+        ],
+        "after": [
+          "I couldn’t confirm that the study text answers this question. You can check the passages in Sources."
+        ],
+        "before_pass": false,
+        "after_pass": false,
+        "before_targets": [],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": false
+      },
+      {
+        "id": "E05",
+        "question": "After ACL reconstruction, which group had greater knee extensor strength at POST-2 in the functional resistance training trial, BRACE or TARGET MATCH?",
+        "before": [
+          "**Study quote** The BRACE group had greater knee extensor strength compared with the TARGET MATCH group at POST and POST-2 ( P \\< 0.05). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/35551165/)"
+        ],
+        "after": [
+          "**Study quote** The BRACE group had greater knee extensor strength compared with the TARGET MATCH group at POST and POST-2 ( P \\< 0.05). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/35551165/)"
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [
+          1
+        ],
+        "after_targets": [
+          1
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Identical findings and passage IDs",
+        "changed": false
+      },
+      {
+        "id": "E06",
+        "question": "In the hip osteoarthritis trial comparing progressive resistance training with neuromuscular exercise, what was the between-group difference in change in chair stands at 12 weeks, with its confidence interval?",
+        "before": [
+          "**Study quote** The mean changes from baseline to 12-week follow-up in the 30s-CST were 1.5 (95% CI, 0.9 to 2.1) chair stands with PRT and 1.5 (CI, 0.9 to 2.1) chair stands with NEMEX (difference, 0.0 \\[CI, -0.8 to 0.8\\] chair stands). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/38588540/)"
+        ],
+        "after": [
+          "**Study quote** The mean changes from baseline to 12-week follow-up in the 30s-CST were 1.5 (95% CI, 0.9 to 2.1) chair stands with PRT and 1.5 (CI, 0.9 to 2.1) chair stands with NEMEX (difference, 0.0 \\[CI, -0.8 to 0.8\\] chair stands). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/38588540/)"
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [
+          1,
+          2
+        ],
+        "after_targets": [
+          1,
+          2
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Identical findings and passage IDs",
+        "changed": false
+      },
+      {
+        "id": "E07",
+        "question": "How many people were randomized in the oral rimegepant migraine prevention trial, and how many entered the efficacy analysis?",
+        "before": [
+          "**Study quote** Between Nov 14, 2018, and Aug 30, 2019, 1591 participants were recruited and assessed for eligibility, of whom 747 were randomly allocated either rimegepant (n=373) or placebo (n=374). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/33338437/) **Study quote** 695 participants were included in the analysis for efficacy, of whom 348 were assigned rimegepant and 347 were allocated placebo. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/33338437/)"
+        ],
+        "after": [
+          "**Study quote** Between Nov 14, 2018, and Aug 30, 2019, 1591 participants were recruited and assessed for eligibility, of whom 747 were randomly allocated either rimegepant (n=373) or placebo (n=374). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/33338437/) **Study quote** 695 participants were included in the analysis for efficacy, of whom 348 were assigned rimegepant and 347 were allocated placebo. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/33338437/)"
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [
+          1,
+          2
+        ],
+        "after_targets": [
+          1,
+          2
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Identical findings and passage IDs",
+        "changed": false
+      },
+      {
+        "id": "E08",
+        "question": "In the ELEVATE trial of atogepant for episodic migraine, what was the most common treatment-emergent adverse event with atogepant and what percentage reported it?",
+        "before": [
+          "What would you like me to look up? Tell me the food, activity, or treatments you mean."
+        ],
+        "after": [
+          "**Study quote** The most common treatment-emergent adverse event with atogepant was constipation in 16 (10%) of 156 participants (vs four \\[3%\\] of 157 for placebo). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/38364831/)"
+        ],
+        "before_pass": false,
+        "after_pass": true,
+        "before_targets": [],
+        "after_targets": [
+          1,
+          2
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Both the named adverse effect and proportion are present.",
+        "changed": true
+      },
+      {
+        "id": "E09",
+        "question": "In the PACAP antibody trial, how much did monthly migraine days change over weeks 1 to 4 with Lu AG09222 at 750 mg and with placebo?",
+        "before": [
+          "**Study quote** The mean number of baseline migraine days per month was 16.7 in the overall population, and the mean change from baseline over weeks 1 through 4 was -6.2 days in the Lu AG09222 750-mg group, as compared with -4.2 days in the placebo group (difference, -2.0 days; 95% confidence interval, -3.8 to -0.3; P = 0.02). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/39231342/)"
+        ],
+        "after": [
+          "**Study quote** The mean number of baseline migraine days per month was 16.7 in the overall population, and the mean change from baseline over weeks 1 through 4 was -6.2 days in the Lu AG09222 750-mg group, as compared with -4.2 days in the placebo group (difference, -2.0 days; 95% confidence interval, -3.8 to -0.3; P = 0.02). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/39231342/)"
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [
+          1,
+          2
+        ],
+        "after_targets": [
+          1,
+          2
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Identical findings and passage IDs",
+        "changed": false
+      },
+      {
+        "id": "E10",
+        "question": "In the STEP 1 trial extension, how many percentage points of weight did the semaglutide group regain after withdrawal by week 120?",
+        "before": [
+          "**Study quote** Following treatment withdrawal, semaglutide and placebo participants regained 11.6 (SD: 7.7) and 1.9 (SD: 4.8) percentage points of lost weight, respectively, by week 120, resulting in net losses of 5.6% (SD: 8.9%) and 0.1% (SD: 5.8%), respectively, from week 0 to week 120. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/35441470/)"
+        ],
+        "after": [
+          "**Study quote** Following treatment withdrawal, semaglutide and placebo participants regained 11.6 (SD: 7.7) and 1.9 (SD: 4.8) percentage points of lost weight, respectively, by week 120, resulting in net losses of 5.6% (SD: 8.9%) and 0.1% (SD: 5.8%), respectively, from week 0 to week 120. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/35441470/)"
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [
+          1
+        ],
+        "after_targets": [
+          1
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Identical findings and passage IDs",
+        "changed": false
+      },
+      {
+        "id": "E11",
+        "question": "In the STEP 4 trial, what was the mean percentage weight change from week 20 to week 68 for people who continued semaglutide and for those switched to placebo?",
+        "before": [
+          "What would you like me to look up? Tell me the food, activity, or treatments you mean."
+        ],
+        "after": [
+          "What would you like me to look up? Tell me the food, activity, or treatments you mean."
+        ],
+        "before_pass": false,
+        "after_pass": false,
+        "before_targets": [],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": false
+      },
+      {
+        "id": "E12",
+        "question": "In the STEP 2 trial in adults with type 2 diabetes, what percentage lost at least 5% of their weight by week 68 on semaglutide 2.4 mg and on placebo?",
+        "before": [
+          "**Study quote** At week 68, more patients on semaglutide 2·4 mg than on placebo achieved weight reductions of at least 5% (267 \\[68·8%\\] of 388 vs 107 \\[28·5%\\] of 376; odds ratio 4·88, 95% CI 3·58 to 6·64; p\\<0·0001). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/33667417/)"
+        ],
+        "after": [
+          "**Study quote** At week 68, more patients on semaglutide 2·4 mg than on placebo achieved weight reductions of at least 5% (267 \\[68·8%\\] of 388 vs 107 \\[28·5%\\] of 376; odds ratio 4·88, 95% CI 3·58 to 6·64; p\\<0·0001). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/33667417/)"
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [
+          1,
+          2
+        ],
+        "after_targets": [
+          1,
+          2
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Identical findings and passage IDs",
+        "changed": false
+      },
+      {
+        "id": "E13",
+        "question": "In the depemokimab asthma study, what was the exacerbation rate ratio in SWIFT-2, and did the change in SGRQ differ significantly between groups?",
+        "before": [
+          "**Study quote** The annualized rate of exacerbations was 0.46 (95% confidence interval \\[CI\\]), 0.36 to 0.58) with depemokimab and 1.11 (95% CI, 0.86 to 1.43) with placebo (rate ratio, 0.42; 95% CI, 0.30 to 0.59; P\\<0.001) in SWIFT-1 and 0.56 (95% CI, 0.44 to 0.70) with depemokimab and 1.08 (95% CI, 0.83 to 1.41) with placebo (rate ratio, 0.52; 95% CI, 0.36 to 0.73; P\\<0.001) in SWIFT-2. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/39248309/)",
+          "Sources show the full excerpts in the papers’ original wording."
+        ],
+        "after": [
+          "I couldn’t confirm that the study text answers this question. You can check the passages in Sources."
+        ],
+        "before_pass": false,
+        "after_pass": false,
+        "before_targets": [
+          1
+        ],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": true
+      },
+      {
+        "id": "E14",
+        "question": "For the intention-to-treat population in the BATURA trial in mild asthma, what was the hazard ratio for severe exacerbation with albuterol-budesonide versus albuterol alone?",
+        "before": [
+          "**Study quote** A severe exacerbation occurred in 5.1% of the participants in the albuterol-budesonide group and in 9.1% of those in the albuterol group in the on-treatment efficacy population (hazard ratio, 0.53; 95% confidence interval \\[CI\\], 0.39 to 0.73) and in 5.3% and 9.4%, respectively, in the intention-to-treat population (hazard ratio, 0.54; 95% CI, 0.40 to 0.73) (P\\<0.001 for both comparisons). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/40388330/)"
+        ],
+        "after": [
+          "I couldn’t confirm that the study text answers this question. You can check the passages in Sources."
+        ],
+        "before_pass": true,
+        "after_pass": false,
+        "before_targets": [
+          1
+        ],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": true
+      },
+      {
+        "id": "E15",
+        "question": "In the tezepelumab steroid-sparing trial, was the primary endpoint met overall, and were the odds of a greater dose reduction higher in the subgroup with at least 150 eosinophils per microliter?",
+        "before": [
+          "**Study quote** The cumulative odds of achieving a category of greater percentage reduction in an oral corticosteroid dose for daily maintenance at week 48 were similar with tezepelumab or placebo in the overall population (odds ratio \\[OR\\] 1·28 \\[95% CI 0·69-2·35\\], p=0·43; the primary endpoint was not met). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/35364018/) **Study quote** The cumulative odds were higher with tezepelumab than with placebo in participants with baseline blood eosinophil counts of at least 150 cells per μL (2·58 \\[1·16-5·75\\]), but not in participants with counts below 150 cells per μL (0·40 \\[0·14-1·13\\]). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/35364018/)"
+        ],
+        "after": [
+          "**Study quote** The cumulative odds of achieving a category of greater percentage reduction in an oral corticosteroid dose for daily maintenance at week 48 were similar with tezepelumab or placebo in the overall population (odds ratio \\[OR\\] 1·28 \\[95% CI 0·69-2·35\\], p=0·43; the primary endpoint was not met). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/35364018/) **Study quote** The cumulative odds were higher with tezepelumab than with placebo in participants with baseline blood eosinophil counts of at least 150 cells per μL (2·58 \\[1·16-5·75\\]), but not in participants with counts below 150 cells per μL (0·40 \\[0·14-1·13\\]). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/35364018/)"
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [
+          1,
+          2
+        ],
+        "after_targets": [
+          1,
+          2
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Identical findings and passage IDs",
+        "changed": false
+      },
+      {
+        "id": "E16",
+        "question": "In the salt restriction trial, how much greater was the reduction in office systolic blood pressure with the Mediterranean diet than with DASH?",
+        "before": [
+          "**Study quote** A greater reduction in the mean office systolic BP was observed in the MDG compared to all other study groups (MDG vs. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/37625311/)"
+        ],
+        "after": [
+          "**Study quote** A greater reduction in the mean office systolic BP was observed in the MDG compared to all other study groups (MDG vs. CG: mean difference = -15.1 mmHg; MDG vs. SRG: mean difference = -7.5 mmHg, and MDG vs. DDG: mean difference = -3.2 mmHg, all P-values \\<0.001). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/37625311/)"
+        ],
+        "before_pass": false,
+        "after_pass": true,
+        "before_targets": [],
+        "after_targets": [
+          1
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "The requested MDG and DDG comparison is present with a -3.2 mmHg difference. The abbreviations make it less readable.",
+        "changed": true
+      },
+      {
+        "id": "E17",
+        "question": "In the DIAMOND trial in non-diabetic kidney disease, did the change in proteinuria differ significantly between dapagliflozin and placebo?",
+        "before": [
+          "**Study quote** The difference in mean proteinuria change from baseline between dapagliflozin and placebo was 0·9% (95% CI -16·6 to 22·1; p=0·93). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/32559474/)"
+        ],
+        "after": [
+          "I couldn’t confirm that the study text answers this question. You can check the passages in Sources."
+        ],
+        "before_pass": true,
+        "after_pass": false,
+        "before_targets": [
+          1
+        ],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": true
+      },
+      {
+        "id": "E18",
+        "question": "In the SUCCEED trial after stroke or TIA, did systolic blood pressure improve more than with usual care at 12 months, and what happened to self-reported salt intake?",
+        "before": [
+          "**Study quote** Mean (SD) systolic BP improved from 143 (17) mm Hg at baseline to 133 (20) mm Hg at 12 months in the intervention group and from 146 (19) mm Hg at baseline to 137 (22) mm Hg at 12 months in the usual care group, with no significant differences in the change between groups. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/33587132/)"
+        ],
+        "after": [
+          "I couldn’t confirm that the study text answers this question. You can check the passages in Sources.",
+          "I couldn’t verify an answer to this part. what happened to self-reported salt intake?"
+        ],
+        "before_pass": false,
+        "after_pass": false,
+        "before_targets": [
+          1
+        ],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": true
+      },
+      {
+        "id": "E19",
+        "question": "In the pilot study of aerobic exercise and mindfulness meditation in stressed college students, was the group-by-time interaction for perceived stress significant?",
+        "before": [
+          "**Study quote** ANOVA revealed non-significant, but noteworthy group x time interactions (perceived stress: p = 0.09; anxiety/depression: p = 0.07). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/35613415/)"
+        ],
+        "after": [
+          "**Study quote** ANOVA revealed non-significant, but noteworthy group x time interactions (perceived stress: p = 0.09; anxiety/depression: p = 0.07). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/35613415/)"
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [
+          1
+        ],
+        "after_targets": [
+          1
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Identical findings and passage IDs",
+        "changed": false
+      },
+      {
+        "id": "E20",
+        "question": "In the medical student mindfulness study, how was the number of MBSR sessions attended related to depression and anxiety?",
+        "before": [
+          "**Study quote** Furthermore, attending more MBSR sessions was inversely correlated with depression (r, -0.556; P, 0.002), and anxiety (r, -0.630; P, 0.000). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/37906599/)"
+        ],
+        "after": [
+          "**Study quote** Furthermore, attending more MBSR sessions was inversely correlated with depression (r, -0.556; P, 0.002), and anxiety (r, -0.630; P, 0.000). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/37906599/)"
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [
+          1,
+          2
+        ],
+        "after_targets": [
+          1,
+          2
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Identical findings and passage IDs",
+        "changed": false
+      },
+      {
+        "id": "E21",
+        "question": "What happened to reported depression scores within the experimental group in the nursing students’ online meditation study?",
+        "before": [
+          "**Study quote** Results showed a statistically significant decrease in reported scores for depression, stress, and anxiety in the experimental group. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/37561896/)"
+        ],
+        "after": [
+          "**Study quote** Results showed a statistically significant decrease in reported scores for depression, stress, and anxiety in the experimental group. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/37561896/)"
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [
+          1
+        ],
+        "after_targets": [
+          1
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Identical findings and passage IDs",
+        "changed": false
+      },
+      {
+        "id": "E22",
+        "question": "In the trial of continuous glucose monitoring in adults with type 2 diabetes on basal insulin, what was the adjusted HbA1c difference at eight months versus blood glucose monitoring?",
+        "before": [
+          "**Study quote** Mean HbA1c level decreased from 9.1% at baseline to 8.0% at 8 months in the CGM group and from 9.0% to 8.4% in the BGM group (adjusted difference, -0.4% \\[95% CI, -0.8% to -0.1%\\]; P = .02). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/34077499/)"
+        ],
+        "after": [
+          "**Study quote** Mean HbA1c level decreased from 9.1% at baseline to 8.0% at 8 months in the CGM group and from 9.0% to 8.4% in the BGM group (adjusted difference, -0.4% \\[95% CI, -0.8% to -0.1%\\]; P = .02). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/34077499/)"
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [
+          1
+        ],
+        "after_targets": [
+          1
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Identical findings and passage IDs",
+        "changed": false
+      },
+      {
+        "id": "E23",
+        "question": "In the Steno2tech study, what were the between-group differences in total daily insulin dose and weight with continuous versus blood glucose monitoring?",
+        "before": [
+          "**Study quote** Compared with BGM, CGM usage was associated with significantly greater improvements in TIR (between-group difference 15.2%, 95% CI 4.6; 25.9), HbA1c (-0.9%, -1.4; -0.3 \\[-9.4 mmol/mol, -15.2; -3.5\\]), total daily insulin dose (-10.6 units/day, -19.9; -1.3), weight (-3.3 kg, -5.5; -1.1), and BMI (-1.1 kg/m2, -1.8; -0.3) and greater self-rated diabetes-related health, well-being, satisfaction, and health behavior. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/38489032/)"
+        ],
+        "after": [
+          "I couldn’t confirm that the study text answers this question. You can check the passages in Sources."
+        ],
+        "before_pass": true,
+        "after_pass": false,
+        "before_targets": [
+          1,
+          2
+        ],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": true
+      },
+      {
+        "id": "E24",
+        "question": "How many people were randomized in the 13-week automated insulin delivery trial in type 2 diabetes?",
+        "before": [
+          "I couldn’t verify a result for that study in the available passages."
+        ],
+        "after": [
+          "I couldn’t verify a result for that study in the available passages."
+        ],
+        "before_pass": false,
+        "after_pass": false,
+        "before_targets": [],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": false
+      },
+      {
+        "id": "E25",
+        "question": "In the trial of exercise plus manual therapy after total knee arthroplasty, was there a significant overall group-by-time interaction for knee flexion despite the two-month result?",
+        "before": [
+          "**Study quote** Although the between-group difference in change score was 12.8° for knee flexion at 2 months (P = .001), the overall group-by-time interactions were not significant for flexion and extension ROMs (P = .175, F \\[3, 33\\] = 1.75 and P = .57, F \\[2, 34\\] = 0.56, respectively). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/33352007/)"
+        ],
+        "after": [
+          "I couldn’t confirm that the study text answers this question. You can check the passages in Sources."
+        ],
+        "before_pass": true,
+        "after_pass": false,
+        "before_targets": [
+          1
+        ],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": true
+      },
+      {
+        "id": "E26",
+        "question": "In the chronic pain trial after total knee arthroplasty, how did adding exercise to pain neuroscience education affect the 12-month change in KOOS4 in the intention-to-treat analysis?",
+        "before": [
+          "**Study quote** The intention-to-treat analysis showed no between-group difference in change from baseline to 12 months for the KOOS4 (7.46 \\[95% CI, 3.04-11.89\\] vs 8.65 \\[95% CI, 4.67-12.63\\] points; mean difference, -1.33 \\[95% CI, -7.59 to 4.92\\]; P = .68). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/38787559/)"
+        ],
+        "after": [
+          "**Study quote** The intention-to-treat analysis showed no between-group difference in change from baseline to 12 months for the KOOS4 (7.46 \\[95% CI, 3.04-11.89\\] vs 8.65 \\[95% CI, 4.67-12.63\\] points; mean difference, -1.33 \\[95% CI, -7.59 to 4.92\\]; P = .68). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/38787559/)"
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [
+          1
+        ],
+        "after_targets": [
+          1
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Identical findings and passage IDs",
+        "changed": false
+      },
+      {
+        "id": "E27",
+        "question": "In the 372-patient S-ketamine trial in older adults undergoing arthroplasty, what percentage developed delirium within three days in each group?",
+        "before": [
+          "**Study quote** Within 3 days after surgery, 15 patients in the S-ketamine group (8.06%) developed POD, compared to 38 patients (20.43%) in the placebo group (adjusted odds ratio, 0.29; 95% CI, 0.14 to 0.63; P = 0.002). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/41086424/)"
+        ],
+        "after": [
+          "**Study quote** Within 3 days after surgery, 15 patients in the S-ketamine group (8.06%) developed POD, compared to 38 patients (20.43%) in the placebo group (adjusted odds ratio, 0.29; 95% CI, 0.14 to 0.63; P = 0.002). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/41086424/)"
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [
+          1,
+          2
+        ],
+        "after_targets": [
+          1,
+          2
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Identical findings and passage IDs",
+        "changed": false
+      },
+      {
+        "id": "E28",
+        "question": "In the UK trial of the Mediterranean diet for irritable bowel syndrome, what percentage met the primary endpoint on each diet in the modified intention-to-treat analysis?",
+        "before": [
+          "I couldn’t verify a result for that study in the available passages."
+        ],
+        "after": [
+          "I couldn’t verify a result for that study in the available passages."
+        ],
+        "before_pass": false,
+        "after_pass": false,
+        "before_targets": [],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": false
+      },
+      {
+        "id": "E29",
+        "question": "By how many points did mean IBS-SSS fall from baseline to day 84 on heat-treated HT-ES1 in the irritable bowel syndrome trial?",
+        "before": [
+          "**Study quote** The decrease in mean IBS-SSS score from baseline to Day 84 was: ES1 (-173.70 \\[±75.60\\]) vs placebo (-60.44 \\[±65.5\\]) (p \\< .0001) and HT-ES1 (-177.60 \\[±79.32\\]) vs placebo (-60.44 \\[±65.5\\]) (p \\< .0001). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/38630015/)"
+        ],
+        "after": [
+          "**Study quote** The decrease in mean IBS-SSS score from baseline to Day 84 was: ES1 (-173.70 \\[±75.60\\]) vs placebo (-60.44 \\[±65.5\\]) (p \\< .0001) and HT-ES1 (-177.60 \\[±79.32\\]) vs placebo (-60.44 \\[±65.5\\]) (p \\< .0001). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/38630015/)"
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [
+          1
+        ],
+        "after_targets": [
+          1
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Identical findings and passage IDs",
+        "changed": false
+      },
+      {
+        "id": "E30",
+        "question": "In the CARIBS trial, what proportion responded at four weeks on the low-carbohydrate diet, and was the overall difference among the three groups significant?",
+        "before": [
+          "**Study quote** After 4 weeks, 73 (76%) of 96 participants in the LFTD diet group, 69 (71%) of 97 participants in the low-carbohydrate diet group, and 59 (58%) of 101 participants in the optimised medical treatment group had a reduction of 50 or more in IBS-SSS compared with baseline, with a significant difference between the groups (p=0·023). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/38643782/)"
+        ],
+        "after": [
+          "**Study quote** After 4 weeks, 73 (76%) of 96 participants in the LFTD diet group, 69 (71%) of 97 participants in the low-carbohydrate diet group, and 59 (58%) of 101 participants in the optimised medical treatment group had a reduction of 50 or more in IBS-SSS compared with baseline, with a significant difference between the groups (p=0·023). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/38643782/)"
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [
+          1,
+          2
+        ],
+        "after_targets": [
+          1,
+          2
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Identical findings and passage IDs",
+        "changed": false
+      },
+      {
+        "id": "E31",
+        "question": "In the cytisinicline smoking cessation trial, what continuous abstinence rates were reported from weeks 3 through 24 for the six-week course and for placebo?",
+        "before": [
+          "I couldn’t verify a result for that study at the requested time in the available passages."
+        ],
+        "after": [
+          "I couldn’t verify a result for that study at the requested time in the available passages."
+        ],
+        "before_pass": false,
+        "after_pass": false,
+        "before_targets": [],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": false
+      },
+      {
+        "id": "E32",
+        "question": "In the youth nicotine vaping cessation trial, did continuous abstinence differ significantly between placebo and enhanced usual care?",
+        "before": [
+          "**Study quote** Continuous abstinence rates were not significantly different between the placebo and enhanced usual care groups. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/40266580/)"
+        ],
+        "after": [
+          "**Study quote** Continuous abstinence rates were not significantly different between the placebo and enhanced usual care groups. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/40266580/)"
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [
+          1
+        ],
+        "after_targets": [
+          1
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Identical findings and passage IDs",
+        "changed": false
+      },
+      {
+        "id": "E33",
+        "question": "In the trial comparing cytisine with varenicline for smoking cessation, did cytisine demonstrate noninferiority, and which group reported fewer adverse events?",
+        "before": [
+          "**Study quote** Verified 6-month continuous abstinence rates were 11.7% for the cytisine group and 13.3% for the varenicline group (risk difference, -1.62% \\[1-sided 97.5% CI, -5.02% to ∞\\]; P = .03 for noninferiority). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/34228066/) **Study quote** Self-reported adverse events occurred less frequently in the cytisine group (997 events among 482 participants) compared with the varenicline group (1206 events among 510 participants) and the incident rate ratio was 0.88 (95% CI, 0.81 to 0.95; P = .002). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/34228066/)"
+        ],
+        "after": [
+          "**Study quote** Verified 6-month continuous abstinence rates were 11.7% for the cytisine group and 13.3% for the varenicline group (risk difference, -1.62% \\[1-sided 97.5% CI, -5.02% to ∞\\]; P = .03 for noninferiority). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/34228066/)",
+          "Sources show the full excerpts in the papers’ original wording."
+        ],
+        "before_pass": false,
+        "after_pass": false,
+        "before_targets": [
+          2
+        ],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Abstinence rates and noninferiority test statistics do not state whether noninferiority was met. Adverse event comparison dropped.",
+        "changed": true
+      },
+      {
+        "id": "E34",
+        "question": "In the ALONE-AF trial after ablation, what were the two-year rates of the primary outcome in the groups that stopped and continued anticoagulation?",
+        "before": [
+          "**Study quote** At 2 years, the primary outcome occurred in 1 patient (0.3%) in the discontinue oral anticoagulant therapy group vs 8 patients (2.2%) in the continue oral anticoagulant therapy group (absolute difference, -1.9 percentage points \\[95% CI, -3.5 to -0.3\\]; P = .02). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/40886309/)"
+        ],
+        "after": [
+          "**Study quote** At 2 years, the primary outcome occurred in 1 patient (0.3%) in the discontinue oral anticoagulant therapy group vs 8 patients (2.2%) in the continue oral anticoagulant therapy group (absolute difference, -1.9 percentage points \\[95% CI, -3.5 to -0.3\\]; P = .02). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/40886309/)"
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [
+          1,
+          2
+        ],
+        "after_targets": [
+          1,
+          2
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Identical findings and passage IDs",
+        "changed": false
+      },
+      {
+        "id": "E35",
+        "question": "In the trial of left atrial appendage closure after atrial fibrillation ablation, how many patients had device- or procedure-related complications?",
+        "before": [
+          "**Study quote** Complications related to the appendage closure device or procedure occurred in 23 patients. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/39555822/)"
+        ],
+        "after": [
+          "**Study quote** Complications related to the appendage closure device or procedure occurred in 23 patients. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/39555822/)"
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [
+          1
+        ],
+        "after_targets": [
+          1
+        ],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "Identical findings and passage IDs",
+        "changed": false
+      },
+      {
+        "id": "E36",
+        "question": "In the OCEAN trial after successful catheter ablation, did rivaroxaban significantly reduce primary-outcome events compared with aspirin, and what relative risk was reported?",
+        "before": [
+          "I couldn’t verify a result for that study in the available passages."
+        ],
+        "after": [
+          "I couldn’t verify a result for that study in the available passages."
+        ],
+        "before_pass": false,
+        "after_pass": false,
+        "before_targets": [],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": false
+      },
+      {
+        "id": "C01",
+        "question": "In the trial of nurse-supported self-directed CBT for insomnia in veterans, what was the between-group improvement in the Insomnia Severity Index at eight weeks?",
+        "before": [
+          "I couldn’t verify a result for that study at the requested time in the available passages."
+        ],
+        "after": [
+          "I couldn’t verify a result for that study at the requested time in the available passages."
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": false
+      },
+      {
+        "id": "C02",
+        "question": "What was the 12-month change in quadriceps strength in the TRX group of the trial of total resistance versus aquatic exercise for knee osteoarthritis?",
+        "before": [
+          "I couldn’t verify a result for that study at the requested time in the available passages."
+        ],
+        "after": [
+          "I couldn’t verify a result for that study at the requested time in the available passages."
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": false
+      },
+      {
+        "id": "C03",
+        "question": "In the PROMISE-1 trial for episodic migraine, by how many days did monthly migraine frequency change on 100 mg of eptinezumab over weeks 1 to 12?",
+        "before": [
+          "What would you like me to look up? Tell me the food, activity, or treatments you mean."
+        ],
+        "after": [
+          "What would you like me to look up? Tell me the food, activity, or treatments you mean."
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": false
+      },
+      {
+        "id": "C04",
+        "question": "In trial 1 of SURMOUNT-OSA, what was the week 26 difference between tirzepatide and placebo in the change in apnea–hypopnea index?",
+        "before": [
+          "I couldn’t verify a result for that study at the requested time in the available passages."
+        ],
+        "after": [
+          "I couldn’t verify a result for that study at the requested time in the available passages."
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": false
+      },
+      {
+        "id": "C05",
+        "question": "In the NAVIGATOR trial of tezepelumab for severe asthma, what annualized exacerbation rate was actually observed in the placebo group during the 52 weeks?",
+        "before": [
+          "I couldn’t verify a result for that study at the requested time in the available passages."
+        ],
+        "after": [
+          "I couldn’t verify a result for that study at the requested time in the available passages."
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": false
+      },
+      {
+        "id": "C06",
+        "question": "In the ESAX-HTN study, did 2.5 mg of esaxerenone meet the noninferiority criterion versus eplerenone for sitting blood pressure?",
+        "before": [
+          "I couldn’t verify a result for that study in the available passages."
+        ],
+        "after": [
+          "I couldn’t verify a result for that study in the available passages."
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": false
+      },
+      {
+        "id": "C07",
+        "question": "Did mindfulness yoga significantly change fatigue at T1 compared with control in the trial of early breast cancer patients receiving adjuvant chemotherapy?",
+        "before": [
+          "The papers I found give too little evidence to answer this question."
+        ],
+        "after": [
+          "The papers I found give too little evidence to answer this question."
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": false
+      },
+      {
+        "id": "C08",
+        "question": "In the 221-person mobile health trial for type 2 diabetes, what was the mean HbA1c change at six months in the intervention group?",
+        "before": [
+          "I couldn’t confirm that the study text answers this question. You can check the passages in Sources."
+        ],
+        "after": [
+          "I couldn’t confirm that the study text answers this question. You can check the passages in Sources."
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": false
+      },
+      {
+        "id": "C09",
+        "question": "In the 40-person trial of ultrasound-guided genicular nerve blocks after total knee arthroplasty, was opioid consumption still significantly lower at 48 hours than with a sham block?",
+        "before": [
+          "I couldn’t verify a result for that study at the requested time in the available passages."
+        ],
+        "after": [
+          "I couldn’t verify a result for that study at the requested time in the available passages."
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": false
+      },
+      {
+        "id": "C10",
+        "question": "In the L. plantarum Lpla33 trial in diarrhea-predominant IBS, what percentage of patients in the 10B group were stool consistency responders at 16 weeks?",
+        "before": [
+          "I couldn’t verify a result for that study at the requested time in the available passages."
+        ],
+        "after": [
+          "I couldn’t verify a result for that study at the requested time in the available passages."
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": false
+      },
+      {
+        "id": "C11",
+        "question": "In the smoking cessation trial that rerandomized people still smoking after six weeks of varenicline, what was the end-of-treatment abstinence rate after increasing the varenicline dose?",
+        "before": [
+          "What would you like me to look up? Tell me the food, activity, or treatments you mean."
+        ],
+        "after": [
+          "What would you like me to look up? Tell me the food, activity, or treatments you mean."
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": false
+      },
+      {
+        "id": "C12",
+        "question": "In the CASTLE-HTx trial in end-stage heart failure, what was five-year all-cause mortality in the catheter ablation arm?",
+        "before": [
+          "I couldn’t verify a result for that study at the requested time in the available passages."
+        ],
+        "after": [
+          "I couldn’t verify a result for that study at the requested time in the available passages."
+        ],
+        "before_pass": true,
+        "after_pass": true,
+        "before_targets": [],
+        "after_targets": [],
+        "material_before": false,
+        "material_after": false,
+        "failed": false,
+        "judgment": "No visible findings",
+        "changed": false
+      }
+    ]
+  }
+}

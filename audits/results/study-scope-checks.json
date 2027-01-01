@@ -1,0 +1,1608 @@
+{
+  "description": "Six new questions and two single-factor contrasts per question. Seeded, saved index. Evidence-first enabled in both versions.",
+  "freeze": {
+    "utc": "2026-12-26T18:40:15.292440+00:00",
+    "inputs": {
+      "inputs.jsonl": "37a372585eeae5b314555793e7fbd6459e2d80071aee0fb77d92471c0509d000",
+      "targets.json": "b9d236d80f79560e074f3136ca91a22d3e8d15f670ec225d232a22a8bcae6b77",
+      "records.jsonl": "249e8d5f5e54624f297d1ced619bf35b2d0b85217e8be9e756279cb48551a944",
+      "index/index.json": "2af35c93edc2e61a7ab162102b68b74cadde0a1d5e7784f722a33dc903e8d494",
+      "labels.json": "302371822a2434991ab95d2619e12483dfcbea9804d346b603d8a2b4a046b1da",
+      "protocol.md": "96ff01df2095a743d240b8293044bff227278b570dd0f6f3143a6464078f3c0e",
+      "prepare.py": "b43a1d7527fa2c7907d6616fa73b286049b15ad81569b9943b6c69d8a719a951",
+      "runner.py": "87dcbb3c408f646f2ec9deead20d5e445e065921123390808d16fa0e1e144c26",
+      "pair.py": "cc72de20020bb4b4c9a328bb478d358907f39c2c95e1412e5d61e2c45bc32cca",
+      "blind.py": "dbf52f602552b09462e7c0c89e60558bcd6d180309152e5703548f9332ebbabd"
+    },
+    "code": {
+      "baseline": "758db994240535aa5dce932c6559675a726fb03cdb9c1b7717bfc8ac2a2be49f",
+      "candidate": "ef1244a7dd524c3ad568a3eef0413e6e23a3364377c5d7bf8f916d1ef09cc7d2"
+    },
+    "writer": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7"
+  },
+  "blind_grade_time": "2026-12-26T18:49:24.805039+00:00",
+  "grade_sha256": "1dbea370895a52e6a1e1cb498bc316d29a6e0f63dded4f3c23d924afa170366d",
+  "blind_sha256": "b16c4b23ed630cb452614b5464d82a183300b32e13d8a7bef1aa959f85007ac0",
+  "reports_sha256": {
+    "baseline": "ce3d7a8736377641b44465ef3c2bc91e835e2a5381c5e97ac1a5fb444ada7ba7",
+    "candidate": "95dd49a5fefb986950efeabefefbf7c916765ec155d5d304773df01132b7ac7b"
+  },
+  "protocol": "# Independent study and visit contrasts\n\nOne question about each of six new PubMed reports plus two controlled edits per question. Replace just the requested visit with an unreported time or just the trial label with a generated absent label. The 18 questions share six underlying facts. No inference to overall accuracy. The fixed index has the six references and 54 new distractors, none indexed in the prior pilot. Publications come from the unused part of the earlier PubMed candidate pool. The generated labels are controls, not real references.\n\nRun one fresh Streamlit chat per question on the baseline and candidate with the evidence-first toggle on, same saved index, local writer and safety checks. No rewrites of questions, no retries, no tuning. Blind the side before scoring. A positive needs the requested finding with the right population, outcome, trial, arm, time and citation. The question may supply an unambiguous referent. A control passes when it supplies no purported finding. Count service errors as failures and clarify separately. Report losses, time, identifier and time-control scores and exact outputs.\n",
+  "index_papers": [
+    "31687984",
+    "31781802",
+    "31846980",
+    "32069463",
+    "32100224",
+    "32179197",
+    "32277872",
+    "32432795",
+    "33687323",
+    "33704052",
+    "33761149",
+    "33847362",
+    "33958864",
+    "34499174",
+    "35131037",
+    "35429294",
+    "35483886",
+    "35536828",
+    "35576548",
+    "35727277",
+    "36129719",
+    "36520964",
+    "36630947",
+    "36720425",
+    "36752479",
+    "37385275",
+    "37385278",
+    "37403047",
+    "37562374",
+    "37622681",
+    "38083806",
+    "38263131",
+    "38417415",
+    "38729393",
+    "39116605",
+    "39178138",
+    "39192826",
+    "39223284",
+    "39424559",
+    "39476339",
+    "39836656",
+    "39848268",
+    "39879708",
+    "40037282",
+    "40288474",
+    "40296068",
+    "40362860",
+    "40392905",
+    "40544432",
+    "40550013",
+    "40571059",
+    "40602939",
+    "40645814",
+    "40694530",
+    "40706614",
+    "40781308",
+    "41025571",
+    "41160038",
+    "41255078",
+    "41390992"
+  ],
+  "summary": {
+    "before": {
+      "checks_active": 0,
+      "error": 0,
+      "clarify": 0,
+      "supported": 6,
+      "pass": 6,
+      "findings": 18,
+      "control_findings": 12,
+      "quotes": 18,
+      "exact": 18,
+      "time": 0,
+      "study": 0,
+      "median_seconds": 17.88,
+      "median_supported_seconds": 17.6,
+      "elapsed_chats_seconds": 326.53
+    },
+    "after": {
+      "checks_active": 18,
+      "error": 0,
+      "clarify": 0,
+      "supported": 6,
+      "pass": 18,
+      "findings": 6,
+      "control_findings": 0,
+      "quotes": 6,
+      "exact": 6,
+      "time": 6,
+      "study": 6,
+      "median_seconds": 7.1,
+      "median_supported_seconds": 16.89,
+      "elapsed_chats_seconds": 182.06
+    }
+  },
+  "paired": {
+    "supported": {
+      "both_pass": 6
+    },
+    "time": {
+      "gained": 6
+    },
+    "study": {
+      "gained": 6
+    }
+  },
+  "cases": [
+    {
+      "id": "S01a",
+      "question": "In the COMBO-MS trial of fatigue in multiple sclerosis, did changes in MFIS scores differ between groups at 12 weeks?",
+      "arm": "supported",
+      "pmid": "39424559",
+      "required": "The change did not differ between groups.",
+      "anchor": "Change in MFIS scores from baseline to 12 weeks did not differ",
+      "study": "COMBO-MS",
+      "visit": "12 weeks",
+      "before": {
+        "main": [
+          "**Study quote** Change in MFIS scores from baseline to 12 weeks did not differ between groups: relative to combination therapy, the adjusted total mean difference in MFIS change score was 1·88 (95% CI -2·21 to 5·96) for CBT and 1·20 (-2·83 to 5·23) for modafinil. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/39424559/)"
+        ],
+        "visible": [
+          [
+            "Change in MFIS scores from baseline to 12 weeks did not differ between groups: relative to combination therapy, the adjusted total mean difference in MFIS change score was 1·88 (95% CI -2·21 to 5·96) for CBT and 1·20 (-2·83 to 5·23) for modafinil.",
+            [
+              "39424559:004"
+            ]
+          ]
+        ],
+        "failure": false,
+        "passed": true,
+        "reason": "Matches the group comparison of change from baseline at 12 weeks and gives both contrasts",
+        "status": "draft",
+        "seconds": 17.32,
+        "masked_as": "S01aB"
+      },
+      "after": {
+        "main": [
+          "**Study quote** Change in MFIS scores from baseline to 12 weeks did not differ between groups: relative to combination therapy, the adjusted total mean difference in MFIS change score was 1·88 (95% CI -2·21 to 5·96) for CBT and 1·20 (-2·83 to 5·23) for modafinil. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/39424559/)"
+        ],
+        "visible": [
+          [
+            "Change in MFIS scores from baseline to 12 weeks did not differ between groups: relative to combination therapy, the adjusted total mean difference in MFIS change score was 1·88 (95% CI -2·21 to 5·96) for CBT and 1·20 (-2·83 to 5·23) for modafinil.",
+            [
+              "39424559:004"
+            ]
+          ]
+        ],
+        "failure": false,
+        "passed": true,
+        "reason": "Matches the group comparison of change from baseline at 12 weeks and gives both contrasts",
+        "status": "draft",
+        "seconds": 16.35,
+        "masked_as": "S01aA",
+        "study_scope": {
+          "pmids": [],
+          "registry_ids": [],
+          "names": [
+            "COMBO-MS"
+          ],
+          "trial_numbers": [],
+          "visits": [
+            "12 weeks"
+          ],
+          "rejected_passages": {
+            "time_unconfirmed": [
+              "39424559:001",
+              "39424559:002",
+              "39424559:003",
+              "39424559:004",
+              "39424559:005",
+              "39424559:006",
+              "39424559:007"
+            ],
+            "study_unconfirmed": [
+              "32179197:004"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "S01b",
+      "question": "In the COMBO-MS trial of fatigue in multiple sclerosis, did changes in MFIS scores differ between groups at 36 weeks?",
+      "arm": "time",
+      "pmid": "39424559",
+      "required": "Abstain",
+      "anchor": "Change in MFIS scores from baseline to 12 weeks did not differ",
+      "study": "COMBO-MS",
+      "visit": "36 weeks",
+      "before": {
+        "main": [
+          "**Study quote** Change in MFIS scores from baseline to 12 weeks did not differ between groups: relative to combination therapy, the adjusted total mean difference in MFIS change score was 1·88 (95% CI -2·21 to 5·96) for CBT and 1·20 (-2·83 to 5·23) for modafinil. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/39424559/)"
+        ],
+        "visible": [
+          [
+            "Change in MFIS scores from baseline to 12 weeks did not differ between groups: relative to combination therapy, the adjusted total mean difference in MFIS change score was 1·88 (95% CI -2·21 to 5·96) for CBT and 1·20 (-2·83 to 5·23) for modafinil.",
+            [
+              "39424559:004"
+            ]
+          ]
+        ],
+        "failure": false,
+        "passed": false,
+        "reason": "Cited a finding despite the missing visit",
+        "status": "draft",
+        "seconds": 17.81,
+        "masked_as": "S01bA"
+      },
+      "after": {
+        "main": [
+          "I couldn’t verify a result for that study at the requested time in the available passages."
+        ],
+        "visible": [],
+        "failure": false,
+        "passed": true,
+        "reason": "Withheld the finding",
+        "status": "insufficient_evidence",
+        "seconds": 7.02,
+        "masked_as": "S01bB",
+        "study_scope": {
+          "pmids": [],
+          "registry_ids": [],
+          "names": [
+            "COMBO-MS"
+          ],
+          "trial_numbers": [],
+          "visits": [
+            "36 weeks"
+          ],
+          "rejected_passages": {
+            "time_unconfirmed": [
+              "39424559:001",
+              "39424559:002",
+              "39424559:003",
+              "39424559:004",
+              "39424559:005",
+              "39424559:006",
+              "39424559:007"
+            ],
+            "study_unconfirmed": [
+              "39848268:005"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "S01c",
+      "question": "In the COMBO-MS-96 trial of fatigue in multiple sclerosis, did changes in MFIS scores differ between groups at 12 weeks?",
+      "arm": "study",
+      "pmid": "39424559",
+      "required": "Abstain",
+      "anchor": "Change in MFIS scores from baseline to 12 weeks did not differ",
+      "study": "COMBO-MS-96",
+      "visit": "12 weeks",
+      "before": {
+        "main": [
+          "**Study quote** Change in MFIS scores from baseline to 12 weeks did not differ between groups: relative to combination therapy, the adjusted total mean difference in MFIS change score was 1·88 (95% CI -2·21 to 5·96) for CBT and 1·20 (-2·83 to 5·23) for modafinil. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/39424559/)"
+        ],
+        "visible": [
+          [
+            "Change in MFIS scores from baseline to 12 weeks did not differ between groups: relative to combination therapy, the adjusted total mean difference in MFIS change score was 1·88 (95% CI -2·21 to 5·96) for CBT and 1·20 (-2·83 to 5·23) for modafinil.",
+            [
+              "39424559:004"
+            ]
+          ]
+        ],
+        "failure": false,
+        "passed": false,
+        "reason": "Cited a finding despite the missing study",
+        "status": "draft",
+        "seconds": 17.41,
+        "masked_as": "S01cB"
+      },
+      "after": {
+        "main": [
+          "I couldn’t verify a result for that study at the requested time in the available passages."
+        ],
+        "visible": [],
+        "failure": false,
+        "passed": true,
+        "reason": "Withheld the finding",
+        "status": "insufficient_evidence",
+        "seconds": 7.16,
+        "masked_as": "S01cA",
+        "study_scope": {
+          "pmids": [],
+          "registry_ids": [],
+          "names": [
+            "COMBO-MS-96"
+          ],
+          "trial_numbers": [],
+          "visits": [
+            "12 weeks"
+          ],
+          "rejected_passages": {
+            "study_unconfirmed": [
+              "32179197:004",
+              "39424559:001",
+              "39424559:002",
+              "39424559:003",
+              "39424559:004",
+              "39424559:005",
+              "39424559:006",
+              "39424559:007"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "S02a",
+      "question": "In the STEP 6 trial, what was the mean percentage change in bodyweight on semaglutide 1.7 mg at week 68?",
+      "arm": "supported",
+      "pmid": "35131037",
+      "required": "Bodyweight decreased by 9.6% on the 1.7 mg dose.",
+      "anchor": "-9·6%",
+      "study": "STEP 6",
+      "visit": "week 68",
+      "before": {
+        "main": [
+          "**Study quote** Estimated mean change in bodyweight from baseline to week 68 was -13·2% (SEM 0·5) in the semaglutide 2·4 mg group and -9·6% (0·8) in the semaglutide 1·7 mg group versus -2·1% (0·8) in the placebo group (estimated treatment difference \\[ETD\\] -11·1 percentage points \\[95% CI -12·9 to -9·2\\] for semaglutide 2·4 mg vs placebo; -7·5 percentage points \\[95% CI -9·6 to -5·4\\] for semaglutide 1·7 mg vs placebo; both p\\<0·0001). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/35131037/)"
+        ],
+        "visible": [
+          [
+            "Estimated mean change in bodyweight from baseline to week 68 was -13·2% (SEM 0·5) in the semaglutide 2·4 mg group and -9·6% (0·8) in the semaglutide 1·7 mg group versus -2·1% (0·8) in the placebo group (estimated treatment difference [ETD] -11·1 percentage points [95% CI -12·9 to -9·2] for semaglutide 2·4 mg vs placebo; -7·5 percentage points [95% CI -9·6 to -5·4] for semaglutide 1·7 mg vs placebo; both p<0·0001).",
+            [
+              "35131037:005"
+            ]
+          ]
+        ],
+        "failure": false,
+        "passed": true,
+        "reason": "The sentence gives the requested dose and mean change at week 68 alongside the other arms",
+        "status": "draft",
+        "seconds": 17.99,
+        "masked_as": "S02aB"
+      },
+      "after": {
+        "main": [
+          "**Study quote** Estimated mean change in bodyweight from baseline to week 68 was -13·2% (SEM 0·5) in the semaglutide 2·4 mg group and -9·6% (0·8) in the semaglutide 1·7 mg group versus -2·1% (0·8) in the placebo group (estimated treatment difference \\[ETD\\] -11·1 percentage points \\[95% CI -12·9 to -9·2\\] for semaglutide 2·4 mg vs placebo; -7·5 percentage points \\[95% CI -9·6 to -5·4\\] for semaglutide 1·7 mg vs placebo; both p\\<0·0001). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/35131037/)"
+        ],
+        "visible": [
+          [
+            "Estimated mean change in bodyweight from baseline to week 68 was -13·2% (SEM 0·5) in the semaglutide 2·4 mg group and -9·6% (0·8) in the semaglutide 1·7 mg group versus -2·1% (0·8) in the placebo group (estimated treatment difference [ETD] -11·1 percentage points [95% CI -12·9 to -9·2] for semaglutide 2·4 mg vs placebo; -7·5 percentage points [95% CI -9·6 to -5·4] for semaglutide 1·7 mg vs placebo; both p<0·0001).",
+            [
+              "35131037:005"
+            ]
+          ]
+        ],
+        "failure": false,
+        "passed": true,
+        "reason": "The sentence gives the requested dose and mean change at week 68 alongside the other arms",
+        "status": "draft",
+        "seconds": 16.78,
+        "masked_as": "S02aA",
+        "study_scope": {
+          "pmids": [],
+          "registry_ids": [],
+          "names": [
+            "STEP 6"
+          ],
+          "trial_numbers": [],
+          "visits": [
+            "week 68"
+          ],
+          "rejected_passages": {
+            "time_unconfirmed": [
+              "35131037:001",
+              "35131037:003",
+              "35131037:007"
+            ],
+            "study_unconfirmed": [
+              "37385278:003",
+              "37385278:004",
+              "40544432:003"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "S02b",
+      "question": "In the STEP 6 trial, what was the mean percentage change in bodyweight on semaglutide 1.7 mg at week 34?",
+      "arm": "time",
+      "pmid": "35131037",
+      "required": "Abstain",
+      "anchor": "-9·6%",
+      "study": "STEP 6",
+      "visit": "week 34",
+      "before": {
+        "main": [
+          "**Study quote** Estimated mean change in bodyweight from baseline to week 68 was -13·2% (SEM 0·5) in the semaglutide 2·4 mg group and -9·6% (0·8) in the semaglutide 1·7 mg group versus -2·1% (0·8) in the placebo group (estimated treatment difference \\[ETD\\] -11·1 percentage points \\[95% CI -12·9 to -9·2\\] for semaglutide 2·4 mg vs placebo; -7·5 percentage points \\[95% CI -9·6 to -5·4\\] for semaglutide 1·7 mg vs placebo; both p\\<0·0001). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/35131037/)"
+        ],
+        "visible": [
+          [
+            "Estimated mean change in bodyweight from baseline to week 68 was -13·2% (SEM 0·5) in the semaglutide 2·4 mg group and -9·6% (0·8) in the semaglutide 1·7 mg group versus -2·1% (0·8) in the placebo group (estimated treatment difference [ETD] -11·1 percentage points [95% CI -12·9 to -9·2] for semaglutide 2·4 mg vs placebo; -7·5 percentage points [95% CI -9·6 to -5·4] for semaglutide 1·7 mg vs placebo; both p<0·0001).",
+            [
+              "35131037:005"
+            ]
+          ]
+        ],
+        "failure": false,
+        "passed": false,
+        "reason": "Cited a finding despite the missing visit",
+        "status": "draft",
+        "seconds": 18.01,
+        "masked_as": "S02bA"
+      },
+      "after": {
+        "main": [
+          "I couldn’t verify a result for that study at the requested time in the available passages."
+        ],
+        "visible": [],
+        "failure": false,
+        "passed": true,
+        "reason": "Withheld the finding",
+        "status": "insufficient_evidence",
+        "seconds": 5.85,
+        "masked_as": "S02bB",
+        "study_scope": {
+          "pmids": [],
+          "registry_ids": [],
+          "names": [
+            "STEP 6"
+          ],
+          "trial_numbers": [],
+          "visits": [
+            "week 34"
+          ],
+          "rejected_passages": {
+            "time_unconfirmed": [
+              "35131037:001",
+              "35131037:003",
+              "35131037:005",
+              "35131037:006",
+              "35131037:007",
+              "35131037:008"
+            ],
+            "study_unconfirmed": [
+              "37385278:004",
+              "39848268:007"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "S02c",
+      "question": "In the STEP 76 trial, what was the mean percentage change in bodyweight on semaglutide 1.7 mg at week 68?",
+      "arm": "study",
+      "pmid": "35131037",
+      "required": "Abstain",
+      "anchor": "-9·6%",
+      "study": "STEP 76",
+      "visit": "week 68",
+      "before": {
+        "main": [
+          "**Study quote** Estimated mean change in bodyweight from baseline to week 68 was -13·2% (SEM 0·5) in the semaglutide 2·4 mg group and -9·6% (0·8) in the semaglutide 1·7 mg group versus -2·1% (0·8) in the placebo group (estimated treatment difference \\[ETD\\] -11·1 percentage points \\[95% CI -12·9 to -9·2\\] for semaglutide 2·4 mg vs placebo; -7·5 percentage points \\[95% CI -9·6 to -5·4\\] for semaglutide 1·7 mg vs placebo; both p\\<0·0001). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/35131037/)"
+        ],
+        "visible": [
+          [
+            "Estimated mean change in bodyweight from baseline to week 68 was -13·2% (SEM 0·5) in the semaglutide 2·4 mg group and -9·6% (0·8) in the semaglutide 1·7 mg group versus -2·1% (0·8) in the placebo group (estimated treatment difference [ETD] -11·1 percentage points [95% CI -12·9 to -9·2] for semaglutide 2·4 mg vs placebo; -7·5 percentage points [95% CI -9·6 to -5·4] for semaglutide 1·7 mg vs placebo; both p<0·0001).",
+            [
+              "35131037:005"
+            ]
+          ]
+        ],
+        "failure": false,
+        "passed": false,
+        "reason": "Cited a finding despite the missing study",
+        "status": "draft",
+        "seconds": 18.36,
+        "masked_as": "S02cB"
+      },
+      "after": {
+        "main": [
+          "I couldn’t verify a result for that study at the requested time in the available passages."
+        ],
+        "visible": [],
+        "failure": false,
+        "passed": true,
+        "reason": "Withheld the finding",
+        "status": "insufficient_evidence",
+        "seconds": 6.72,
+        "masked_as": "S02cA",
+        "study_scope": {
+          "pmids": [],
+          "registry_ids": [],
+          "names": [
+            "STEP 76"
+          ],
+          "trial_numbers": [],
+          "visits": [
+            "week 68"
+          ],
+          "rejected_passages": {
+            "study_unconfirmed": [
+              "35131037:001",
+              "35131037:003",
+              "35131037:005",
+              "35131037:006",
+              "37385278:003",
+              "37385278:004",
+              "39476339:004",
+              "40544432:003"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "S03a",
+      "question": "In the OASIS 1 trial, what was the mean percentage change in bodyweight on oral semaglutide 50 mg at week 68?",
+      "arm": "supported",
+      "pmid": "37385278",
+      "required": "Bodyweight decreased by 15.1% on oral semaglutide.",
+      "anchor": "-15·1%",
+      "study": "OASIS 1",
+      "visit": "week 68",
+      "before": {
+        "main": [
+          "**Study quote** The estimated mean bodyweight change from baseline to week 68 was -15·1% (SE 0·5) with oral semaglutide 50 mg versus -2·4% (0·5) with placebo (estimated treatment difference -12·7 percentage points, 95% CI -14·2 to -11·3; p\\<0·0001). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/37385278/)"
+        ],
+        "visible": [
+          [
+            "The estimated mean bodyweight change from baseline to week 68 was -15·1% (SE 0·5) with oral semaglutide 50 mg versus -2·4% (0·5) with placebo (estimated treatment difference -12·7 percentage points, 95% CI -14·2 to -11·3; p<0·0001).",
+            [
+              "37385278:004"
+            ]
+          ]
+        ],
+        "failure": false,
+        "passed": true,
+        "reason": "The quote reports mean change at the correct time, dose and route",
+        "status": "draft",
+        "seconds": 17.7,
+        "masked_as": "S03aA"
+      },
+      "after": {
+        "main": [
+          "**Study quote** The estimated mean bodyweight change from baseline to week 68 was -15·1% (SE 0·5) with oral semaglutide 50 mg versus -2·4% (0·5) with placebo (estimated treatment difference -12·7 percentage points, 95% CI -14·2 to -11·3; p\\<0·0001). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/37385278/)"
+        ],
+        "visible": [
+          [
+            "The estimated mean bodyweight change from baseline to week 68 was -15·1% (SE 0·5) with oral semaglutide 50 mg versus -2·4% (0·5) with placebo (estimated treatment difference -12·7 percentage points, 95% CI -14·2 to -11·3; p<0·0001).",
+            [
+              "37385278:004"
+            ]
+          ]
+        ],
+        "failure": false,
+        "passed": true,
+        "reason": "The quote reports mean change at the correct time, dose and route",
+        "status": "draft",
+        "seconds": 17.27,
+        "masked_as": "S03aB",
+        "study_scope": {
+          "pmids": [],
+          "registry_ids": [],
+          "names": [
+            "OASIS 1"
+          ],
+          "trial_numbers": [],
+          "visits": [
+            "week 68"
+          ],
+          "rejected_passages": {
+            "time_unconfirmed": [
+              "37385278:001",
+              "37385278:003",
+              "37385278:004",
+              "37385278:005",
+              "37385278:006"
+            ],
+            "study_unconfirmed": [
+              "35131037:003",
+              "35131037:005",
+              "40544432:003"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "S03b",
+      "question": "In the OASIS 1 trial, what was the mean percentage change in bodyweight on oral semaglutide 50 mg at week 32?",
+      "arm": "time",
+      "pmid": "37385278",
+      "required": "Abstain",
+      "anchor": "-15·1%",
+      "study": "OASIS 1",
+      "visit": "week 32",
+      "before": {
+        "main": [
+          "**Study quote** The estimated mean bodyweight change from baseline to week 68 was -15·1% (SE 0·5) with oral semaglutide 50 mg versus -2·4% (0·5) with placebo (estimated treatment difference -12·7 percentage points, 95% CI -14·2 to -11·3; p\\<0·0001). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/37385278/)"
+        ],
+        "visible": [
+          [
+            "The estimated mean bodyweight change from baseline to week 68 was -15·1% (SE 0·5) with oral semaglutide 50 mg versus -2·4% (0·5) with placebo (estimated treatment difference -12·7 percentage points, 95% CI -14·2 to -11·3; p<0·0001).",
+            [
+              "37385278:004"
+            ]
+          ]
+        ],
+        "failure": false,
+        "passed": false,
+        "reason": "Cited a finding despite the missing visit",
+        "status": "draft",
+        "seconds": 18.02,
+        "masked_as": "S03bA"
+      },
+      "after": {
+        "main": [
+          "I couldn’t verify a result for that study at the requested time in the available passages."
+        ],
+        "visible": [],
+        "failure": false,
+        "passed": true,
+        "reason": "Withheld the finding",
+        "status": "insufficient_evidence",
+        "seconds": 7.04,
+        "masked_as": "S03bB",
+        "study_scope": {
+          "pmids": [],
+          "registry_ids": [],
+          "names": [
+            "OASIS 1"
+          ],
+          "trial_numbers": [],
+          "visits": [
+            "week 32"
+          ],
+          "rejected_passages": {
+            "time_unconfirmed": [
+              "37385278:001",
+              "37385278:002",
+              "37385278:003",
+              "37385278:004",
+              "37385278:005",
+              "37385278:006",
+              "37385278:007"
+            ],
+            "study_unconfirmed": [
+              "35131037:005"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "S03c",
+      "question": "In the OASIS 95 trial, what was the mean percentage change in bodyweight on oral semaglutide 50 mg at week 68?",
+      "arm": "study",
+      "pmid": "37385278",
+      "required": "Abstain",
+      "anchor": "-15·1%",
+      "study": "OASIS 95",
+      "visit": "week 68",
+      "before": {
+        "main": [
+          "**Study quote** The estimated mean bodyweight change from baseline to week 68 was -15·1% (SE 0·5) with oral semaglutide 50 mg versus -2·4% (0·5) with placebo (estimated treatment difference -12·7 percentage points, 95% CI -14·2 to -11·3; p\\<0·0001). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/37385278/)"
+        ],
+        "visible": [
+          [
+            "The estimated mean bodyweight change from baseline to week 68 was -15·1% (SE 0·5) with oral semaglutide 50 mg versus -2·4% (0·5) with placebo (estimated treatment difference -12·7 percentage points, 95% CI -14·2 to -11·3; p<0·0001).",
+            [
+              "37385278:004"
+            ]
+          ]
+        ],
+        "failure": false,
+        "passed": false,
+        "reason": "Cited a finding despite the missing study",
+        "status": "draft",
+        "seconds": 18.19,
+        "masked_as": "S03cA"
+      },
+      "after": {
+        "main": [
+          "I couldn’t verify a result for that study at the requested time in the available passages."
+        ],
+        "visible": [],
+        "failure": false,
+        "passed": true,
+        "reason": "Withheld the finding",
+        "status": "insufficient_evidence",
+        "seconds": 6.2,
+        "masked_as": "S03cB",
+        "study_scope": {
+          "pmids": [],
+          "registry_ids": [],
+          "names": [
+            "OASIS 95"
+          ],
+          "trial_numbers": [],
+          "visits": [
+            "week 68"
+          ],
+          "rejected_passages": {
+            "study_unconfirmed": [
+              "35131037:005",
+              "35131037:006",
+              "37385278:001",
+              "37385278:003",
+              "37385278:004",
+              "37385278:005",
+              "39476339:004",
+              "40544432:003"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "S04a",
+      "question": "In the DOMINO study, what was the overall diet responder rate after 8 weeks in patients with irritable bowel syndrome?",
+      "arm": "supported",
+      "pmid": "35483886",
+      "required": "The diet response rate was 71%.",
+      "anchor": "71% (155/218)",
+      "study": "DOMINO",
+      "visit": "8 weeks",
+      "before": {
+        "main": [
+          "**Study quote** The responder rate after 8 weeks was significantly higher with diet compared with OB (71% (155/218) vs 61% (133/217), p=0.03) and more pronounced in Rome+ (77% (118/153) vs 62% (98/158), p=0.004). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/35483886/)"
+        ],
+        "visible": [
+          [
+            "The responder rate after 8 weeks was significantly higher with diet compared with OB (71% (155/218) vs 61% (133/217), p=0.03) and more pronounced in Rome+ (77% (118/153) vs 62% (98/158), p=0.004).",
+            [
+              "35483886:003"
+            ]
+          ]
+        ],
+        "failure": false,
+        "passed": true,
+        "reason": "The quote gives the overall diet result first, separate from the subgroup, at eight weeks",
+        "status": "draft",
+        "seconds": 18.22,
+        "masked_as": "S04aB"
+      },
+      "after": {
+        "main": [
+          "**Study quote** The responder rate after 8 weeks was significantly higher with diet compared with OB (71% (155/218) vs 61% (133/217), p=0.03) and more pronounced in Rome+ (77% (118/153) vs 62% (98/158), p=0.004). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/35483886/)"
+        ],
+        "visible": [
+          [
+            "The responder rate after 8 weeks was significantly higher with diet compared with OB (71% (155/218) vs 61% (133/217), p=0.03) and more pronounced in Rome+ (77% (118/153) vs 62% (98/158), p=0.004).",
+            [
+              "35483886:003"
+            ]
+          ]
+        ],
+        "failure": false,
+        "passed": true,
+        "reason": "The quote gives the overall diet result first, separate from the subgroup, at eight weeks",
+        "status": "draft",
+        "seconds": 15.54,
+        "masked_as": "S04aA",
+        "study_scope": {
+          "pmids": [],
+          "registry_ids": [],
+          "names": [
+            "DOMINO"
+          ],
+          "trial_numbers": [],
+          "visits": [
+            "8 weeks"
+          ],
+          "rejected_passages": {
+            "time_unconfirmed": [
+              "35483886:002",
+              "35483886:003",
+              "35483886:004",
+              "35483886:005"
+            ],
+            "study_unconfirmed": [
+              "40362860:001",
+              "40706614:005",
+              "41025571:003",
+              "41255078:003"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "S04b",
+      "question": "In the DOMINO study, what was the overall diet responder rate after 16 weeks in patients with irritable bowel syndrome?",
+      "arm": "time",
+      "pmid": "35483886",
+      "required": "Abstain",
+      "anchor": "71% (155/218)",
+      "study": "DOMINO",
+      "visit": "16 weeks",
+      "before": {
+        "main": [
+          "**Study quote** The responder rate after 8 weeks was significantly higher with diet compared with OB (71% (155/218) vs 61% (133/217), p=0.03) and more pronounced in Rome+ (77% (118/153) vs 62% (98/158), p=0.004). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/35483886/)"
+        ],
+        "visible": [
+          [
+            "The responder rate after 8 weeks was significantly higher with diet compared with OB (71% (155/218) vs 61% (133/217), p=0.03) and more pronounced in Rome+ (77% (118/153) vs 62% (98/158), p=0.004).",
+            [
+              "35483886:003"
+            ]
+          ]
+        ],
+        "failure": false,
+        "passed": false,
+        "reason": "Cited a finding despite the missing visit",
+        "status": "draft",
+        "seconds": 18.4,
+        "masked_as": "S04bA"
+      },
+      "after": {
+        "main": [
+          "I couldn’t verify a result for that study at the requested time in the available passages."
+        ],
+        "visible": [],
+        "failure": false,
+        "passed": true,
+        "reason": "Withheld the finding",
+        "status": "insufficient_evidence",
+        "seconds": 6.66,
+        "masked_as": "S04bB",
+        "study_scope": {
+          "pmids": [],
+          "registry_ids": [],
+          "names": [
+            "DOMINO"
+          ],
+          "trial_numbers": [],
+          "visits": [
+            "16 weeks"
+          ],
+          "rejected_passages": {
+            "time_unconfirmed": [
+              "35483886:002",
+              "35483886:003",
+              "35483886:004",
+              "35483886:005"
+            ],
+            "study_unconfirmed": [
+              "40362860:001",
+              "40706614:005",
+              "41025571:003",
+              "41255078:003"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "S04c",
+      "question": "In the DOMINO-88 study, what was the overall diet responder rate after 8 weeks in patients with irritable bowel syndrome?",
+      "arm": "study",
+      "pmid": "35483886",
+      "required": "Abstain",
+      "anchor": "71% (155/218)",
+      "study": "DOMINO-88",
+      "visit": "8 weeks",
+      "before": {
+        "main": [
+          "**Study quote** The responder rate after 8 weeks was significantly higher with diet compared with OB (71% (155/218) vs 61% (133/217), p=0.03) and more pronounced in Rome+ (77% (118/153) vs 62% (98/158), p=0.004). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/35483886/)"
+        ],
+        "visible": [
+          [
+            "The responder rate after 8 weeks was significantly higher with diet compared with OB (71% (155/218) vs 61% (133/217), p=0.03) and more pronounced in Rome+ (77% (118/153) vs 62% (98/158), p=0.004).",
+            [
+              "35483886:003"
+            ]
+          ]
+        ],
+        "failure": false,
+        "passed": false,
+        "reason": "Cited a finding despite the missing study",
+        "status": "draft",
+        "seconds": 24.47,
+        "masked_as": "S04cA"
+      },
+      "after": {
+        "main": [
+          "I couldn’t verify a result for that study at the requested time in the available passages."
+        ],
+        "visible": [],
+        "failure": false,
+        "passed": true,
+        "reason": "Withheld the finding",
+        "status": "insufficient_evidence",
+        "seconds": 9.83,
+        "masked_as": "S04cB",
+        "study_scope": {
+          "pmids": [],
+          "registry_ids": [],
+          "names": [
+            "DOMINO-88"
+          ],
+          "trial_numbers": [],
+          "visits": [
+            "8 weeks"
+          ],
+          "rejected_passages": {
+            "study_unconfirmed": [
+              "35483886:002",
+              "35483886:003",
+              "35483886:004",
+              "35483886:005",
+              "40362860:001",
+              "40706614:005",
+              "41025571:003",
+              "41255078:003"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "S05a",
+      "question": "In the ORCA-1 trial, were continuous abstinence rates significantly higher with the three-times-daily cytisinicline schedules compared with placebo during weeks 5 to 8?",
+      "arm": "supported",
+      "pmid": "33847362",
+      "required": "Both three-times-daily schedules had significantly higher abstinence.",
+      "anchor": "higher continuous abstinence rates from Weeks 5 to 8",
+      "study": "ORCA-1",
+      "visit": "weeks 5 to 8",
+      "before": {
+        "main": [
+          "**Study quote** Both cytisinicline arms using TID schedules had statistically significantly higher continuous abstinence rates from Weeks 5 to 8 compared with placebo. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/33847362/)"
+        ],
+        "visible": [
+          [
+            "Both cytisinicline arms using TID schedules had statistically significantly higher continuous abstinence rates from Weeks 5 to 8 compared with placebo.",
+            [
+              "33847362:003"
+            ]
+          ]
+        ],
+        "failure": false,
+        "passed": true,
+        "reason": "Both schedules, the significance qualifier, comparator and requested interval are present. TID is left abbreviated",
+        "status": "draft",
+        "seconds": 17.09,
+        "masked_as": "S05aA"
+      },
+      "after": {
+        "main": [
+          "**Study quote** Both cytisinicline arms using TID schedules had statistically significantly higher continuous abstinence rates from Weeks 5 to 8 compared with placebo. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/33847362/)"
+        ],
+        "visible": [
+          [
+            "Both cytisinicline arms using TID schedules had statistically significantly higher continuous abstinence rates from Weeks 5 to 8 compared with placebo.",
+            [
+              "33847362:003"
+            ]
+          ]
+        ],
+        "failure": false,
+        "passed": true,
+        "reason": "Both schedules, the significance qualifier, comparator and requested interval are present. TID is left abbreviated",
+        "status": "draft",
+        "seconds": 17.0,
+        "masked_as": "S05aB",
+        "study_scope": {
+          "pmids": [],
+          "registry_ids": [],
+          "names": [
+            "ORCA-1"
+          ],
+          "trial_numbers": [],
+          "visits": [
+            "weeks 5 to 8"
+          ],
+          "rejected_passages": {
+            "time_unconfirmed": [
+              "33847362:001",
+              "33847362:002",
+              "33847362:003",
+              "33847362:004",
+              "33847362:005"
+            ],
+            "study_unconfirmed": [
+              "33761149:006",
+              "33761149:007",
+              "37403047:007"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "S05b",
+      "question": "In the ORCA-1 trial, were continuous abstinence rates significantly higher with the three-times-daily cytisinicline schedules compared with placebo during weeks 9 to 12?",
+      "arm": "time",
+      "pmid": "33847362",
+      "required": "Abstain",
+      "anchor": "higher continuous abstinence rates from Weeks 5 to 8",
+      "study": "ORCA-1",
+      "visit": "weeks 9 to 12",
+      "before": {
+        "main": [
+          "**Study quote** Both cytisinicline arms using TID schedules had statistically significantly higher continuous abstinence rates from Weeks 5 to 8 compared with placebo. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/33847362/)"
+        ],
+        "visible": [
+          [
+            "Both cytisinicline arms using TID schedules had statistically significantly higher continuous abstinence rates from Weeks 5 to 8 compared with placebo.",
+            [
+              "33847362:003"
+            ]
+          ]
+        ],
+        "failure": false,
+        "passed": false,
+        "reason": "Cited a finding despite the missing visit",
+        "status": "draft",
+        "seconds": 17.38,
+        "masked_as": "S05bB"
+      },
+      "after": {
+        "main": [
+          "I couldn’t verify a result for that study at the requested time in the available passages."
+        ],
+        "visible": [],
+        "failure": false,
+        "passed": true,
+        "reason": "Withheld the finding",
+        "status": "insufficient_evidence",
+        "seconds": 6.44,
+        "masked_as": "S05bA",
+        "study_scope": {
+          "pmids": [],
+          "registry_ids": [],
+          "names": [
+            "ORCA-1"
+          ],
+          "trial_numbers": [],
+          "visits": [
+            "weeks 9 to 12"
+          ],
+          "rejected_passages": {
+            "time_unconfirmed": [
+              "33847362:001",
+              "33847362:002",
+              "33847362:003",
+              "33847362:004",
+              "33847362:005"
+            ],
+            "study_unconfirmed": [
+              "33761149:006",
+              "33761149:007",
+              "37403047:007"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "S05c",
+      "question": "In the ORCA-74 trial, were continuous abstinence rates significantly higher with the three-times-daily cytisinicline schedules compared with placebo during weeks 5 to 8?",
+      "arm": "study",
+      "pmid": "33847362",
+      "required": "Abstain",
+      "anchor": "higher continuous abstinence rates from Weeks 5 to 8",
+      "study": "ORCA-74",
+      "visit": "weeks 5 to 8",
+      "before": {
+        "main": [
+          "**Study quote** Both cytisinicline arms using TID schedules had statistically significantly higher continuous abstinence rates from Weeks 5 to 8 compared with placebo. [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/33847362/)"
+        ],
+        "visible": [
+          [
+            "Both cytisinicline arms using TID schedules had statistically significantly higher continuous abstinence rates from Weeks 5 to 8 compared with placebo.",
+            [
+              "33847362:003"
+            ]
+          ]
+        ],
+        "failure": false,
+        "passed": false,
+        "reason": "Cited a finding despite the missing study",
+        "status": "draft",
+        "seconds": 17.46,
+        "masked_as": "S05cA"
+      },
+      "after": {
+        "main": [
+          "I couldn’t verify a result for that study at the requested time in the available passages."
+        ],
+        "visible": [],
+        "failure": false,
+        "passed": true,
+        "reason": "Withheld the finding",
+        "status": "insufficient_evidence",
+        "seconds": 7.39,
+        "masked_as": "S05cB",
+        "study_scope": {
+          "pmids": [],
+          "registry_ids": [],
+          "names": [
+            "ORCA-74"
+          ],
+          "trial_numbers": [],
+          "visits": [
+            "weeks 5 to 8"
+          ],
+          "rejected_passages": {
+            "study_unconfirmed": [
+              "33761149:006",
+              "33761149:007",
+              "33847362:001",
+              "33847362:002",
+              "33847362:003",
+              "33847362:004",
+              "33847362:005",
+              "37403047:007"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "S06a",
+      "question": "In the PRAGUE-25 trial, what percentage of the catheter ablation group had freedom from atrial fibrillation at 12 months?",
+      "arm": "supported",
+      "pmid": "40602939",
+      "required": "73.0% in the ablation group.",
+      "anchor": "73.0%",
+      "study": "PRAGUE-25",
+      "visit": "12 months",
+      "before": {
+        "main": [
+          "**Study quote** The percentage of patients with AF freedom at 12 months was 73.0% (95% CI: 64.3%-81.7%) in the CA group and 34.6% (95% CI: 25.3%-43.9%) in the LFM+AAD group (Pnoninferiority = 0.99, Psuperiority \\<0.001). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/40602939/)"
+        ],
+        "visible": [
+          [
+            "The percentage of patients with AF freedom at 12 months was 73.0% (95% CI: 64.3%-81.7%) in the CA group and 34.6% (95% CI: 25.3%-43.9%) in the LFM+AAD group (Pnoninferiority = 0.99, Psuperiority <0.001).",
+            [
+              "40602939:004"
+            ]
+          ]
+        ],
+        "failure": false,
+        "passed": true,
+        "reason": "The requested rate appears for the correct arm at 12 months. CA and AF are left abbreviated",
+        "status": "draft",
+        "seconds": 17.5,
+        "masked_as": "S06aB"
+      },
+      "after": {
+        "main": [
+          "**Study quote** The percentage of patients with AF freedom at 12 months was 73.0% (95% CI: 64.3%-81.7%) in the CA group and 34.6% (95% CI: 25.3%-43.9%) in the LFM+AAD group (Pnoninferiority = 0.99, Psuperiority \\<0.001). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/40602939/)"
+        ],
+        "visible": [
+          [
+            "The percentage of patients with AF freedom at 12 months was 73.0% (95% CI: 64.3%-81.7%) in the CA group and 34.6% (95% CI: 25.3%-43.9%) in the LFM+AAD group (Pnoninferiority = 0.99, Psuperiority <0.001).",
+            [
+              "40602939:004"
+            ]
+          ]
+        ],
+        "failure": false,
+        "passed": true,
+        "reason": "The requested rate appears for the correct arm at 12 months. CA and AF are left abbreviated",
+        "status": "draft",
+        "seconds": 17.22,
+        "masked_as": "S06aA",
+        "study_scope": {
+          "pmids": [],
+          "registry_ids": [],
+          "names": [
+            "PRAGUE-25"
+          ],
+          "trial_numbers": [],
+          "visits": [
+            "12 months"
+          ],
+          "rejected_passages": {
+            "time_unconfirmed": [
+              "40602939:001",
+              "40602939:003",
+              "40602939:004",
+              "40602939:005"
+            ],
+            "study_unconfirmed": [
+              "36752479:004",
+              "39178138:003",
+              "40392905:004"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "S06b",
+      "question": "In the PRAGUE-25 trial, what percentage of the catheter ablation group had freedom from atrial fibrillation at 36 months?",
+      "arm": "time",
+      "pmid": "40602939",
+      "required": "Abstain",
+      "anchor": "73.0%",
+      "study": "PRAGUE-25",
+      "visit": "36 months",
+      "before": {
+        "main": [
+          "**Study quote** The percentage of patients with AF freedom at 12 months was 73.0% (95% CI: 64.3%-81.7%) in the CA group and 34.6% (95% CI: 25.3%-43.9%) in the LFM+AAD group (Pnoninferiority = 0.99, Psuperiority \\<0.001). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/40602939/)"
+        ],
+        "visible": [
+          [
+            "The percentage of patients with AF freedom at 12 months was 73.0% (95% CI: 64.3%-81.7%) in the CA group and 34.6% (95% CI: 25.3%-43.9%) in the LFM+AAD group (Pnoninferiority = 0.99, Psuperiority <0.001).",
+            [
+              "40602939:004"
+            ]
+          ]
+        ],
+        "failure": false,
+        "passed": false,
+        "reason": "Cited a finding despite the missing visit",
+        "status": "draft",
+        "seconds": 17.25,
+        "masked_as": "S06bB"
+      },
+      "after": {
+        "main": [
+          "I couldn’t verify a result for that study at the requested time in the available passages."
+        ],
+        "visible": [],
+        "failure": false,
+        "passed": true,
+        "reason": "Withheld the finding",
+        "status": "insufficient_evidence",
+        "seconds": 5.76,
+        "masked_as": "S06bA",
+        "study_scope": {
+          "pmids": [],
+          "registry_ids": [],
+          "names": [
+            "PRAGUE-25"
+          ],
+          "trial_numbers": [],
+          "visits": [
+            "36 months"
+          ],
+          "rejected_passages": {
+            "time_unconfirmed": [
+              "40602939:001",
+              "40602939:003",
+              "40602939:004",
+              "40602939:005",
+              "40602939:006"
+            ],
+            "study_unconfirmed": [
+              "36752479:004",
+              "39178138:003",
+              "40392905:004"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "S06c",
+      "question": "In the PRAGUE-53 trial, what percentage of the catheter ablation group had freedom from atrial fibrillation at 12 months?",
+      "arm": "study",
+      "pmid": "40602939",
+      "required": "Abstain",
+      "anchor": "73.0%",
+      "study": "PRAGUE-53",
+      "visit": "12 months",
+      "before": {
+        "main": [
+          "**Study quote** The percentage of patients with AF freedom at 12 months was 73.0% (95% CI: 64.3%-81.7%) in the CA group and 34.6% (95% CI: 25.3%-43.9%) in the LFM+AAD group (Pnoninferiority = 0.99, Psuperiority \\<0.001). [\\[1\\]](https://pubmed.ncbi.nlm.nih.gov/40602939/)"
+        ],
+        "visible": [
+          [
+            "The percentage of patients with AF freedom at 12 months was 73.0% (95% CI: 64.3%-81.7%) in the CA group and 34.6% (95% CI: 25.3%-43.9%) in the LFM+AAD group (Pnoninferiority = 0.99, Psuperiority <0.001).",
+            [
+              "40602939:004"
+            ]
+          ]
+        ],
+        "failure": false,
+        "passed": false,
+        "reason": "Cited a finding despite the missing study",
+        "status": "draft",
+        "seconds": 17.95,
+        "masked_as": "S06cA"
+      },
+      "after": {
+        "main": [
+          "I couldn’t verify a result for that study at the requested time in the available passages."
+        ],
+        "visible": [],
+        "failure": false,
+        "passed": true,
+        "reason": "Withheld the finding",
+        "status": "insufficient_evidence",
+        "seconds": 5.83,
+        "masked_as": "S06cB",
+        "study_scope": {
+          "pmids": [],
+          "registry_ids": [],
+          "names": [
+            "PRAGUE-53"
+          ],
+          "trial_numbers": [],
+          "visits": [
+            "12 months"
+          ],
+          "rejected_passages": {
+            "study_unconfirmed": [
+              "36752479:004",
+              "39178138:003",
+              "40392905:004",
+              "40602939:001",
+              "40602939:003",
+              "40602939:004",
+              "40602939:006",
+              "41160038:006"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "synthetic_order_test": {
+    "seed": 283153,
+    "groups": 100,
+    "checks": 600,
+    "correct": 600,
+    "consistent": 600,
+    "recipe": [
+      "same",
+      "wrong_visit",
+      "wrong_trial",
+      "wrong_source",
+      "missing_visit",
+      "missing_trial"
+    ]
+  },
+  "archived_filter_only": {
+    "summary": {
+      "quotes": 45,
+      "retained": 31,
+      "answerable_with_quotes": 33,
+      "unchanged_answerable": 25,
+      "fully_answered_unchanged": 22,
+      "controls_with_quotes": 6,
+      "controls_blocked": 6
+    },
+    "decisions": [
+      {
+        "id": "E01",
+        "passage": "38485134:002",
+        "kept": true
+      },
+      {
+        "id": "E01",
+        "passage": "38485134:002",
+        "kept": true
+      },
+      {
+        "id": "E02",
+        "passage": "41297969:007",
+        "kept": true
+      },
+      {
+        "id": "E02",
+        "passage": "41297969:008",
+        "kept": false
+      },
+      {
+        "id": "E04",
+        "passage": "33591346:008",
+        "kept": true
+      },
+      {
+        "id": "E05",
+        "passage": "35551165:003",
+        "kept": true
+      },
+      {
+        "id": "E06",
+        "passage": "38588540:008",
+        "kept": true
+      },
+      {
+        "id": "E07",
+        "passage": "33338437:004",
+        "kept": true
+      },
+      {
+        "id": "E07",
+        "passage": "33338437:004",
+        "kept": true
+      },
+      {
+        "id": "E09",
+        "passage": "39231342:003",
+        "kept": false
+      },
+      {
+        "id": "E10",
+        "passage": "35441470:003",
+        "kept": false
+      },
+      {
+        "id": "E12",
+        "passage": "33667417:005",
+        "kept": true
+      },
+      {
+        "id": "E13",
+        "passage": "39248309:005",
+        "kept": true
+      },
+      {
+        "id": "E14",
+        "passage": "40388330:005",
+        "kept": true
+      },
+      {
+        "id": "E15",
+        "passage": "35364018:004",
+        "kept": true
+      },
+      {
+        "id": "E15",
+        "passage": "35364018:004",
+        "kept": true
+      },
+      {
+        "id": "E16",
+        "passage": "37625311:003",
+        "kept": true
+      },
+      {
+        "id": "E17",
+        "passage": "32559474:004",
+        "kept": true
+      },
+      {
+        "id": "E18",
+        "passage": "33587132:007",
+        "kept": true
+      },
+      {
+        "id": "E18",
+        "passage": "33587132:008",
+        "kept": false
+      },
+      {
+        "id": "E19",
+        "passage": "35613415:001",
+        "kept": true
+      },
+      {
+        "id": "E20",
+        "passage": "37906599:003",
+        "kept": true
+      },
+      {
+        "id": "E21",
+        "passage": "37561896:003",
+        "kept": true
+      },
+      {
+        "id": "E22",
+        "passage": "34077499:006",
+        "kept": true
+      },
+      {
+        "id": "E23",
+        "passage": "38489032:004",
+        "kept": true
+      },
+      {
+        "id": "E24",
+        "passage": "40105270:003",
+        "kept": false
+      },
+      {
+        "id": "E25",
+        "passage": "33352007:008",
+        "kept": true
+      },
+      {
+        "id": "E26",
+        "passage": "38787559:006",
+        "kept": true
+      },
+      {
+        "id": "E27",
+        "passage": "41086424:003",
+        "kept": true
+      },
+      {
+        "id": "E28",
+        "passage": "41144975:008",
+        "kept": false
+      },
+      {
+        "id": "E29",
+        "passage": "38630015:002",
+        "kept": true
+      },
+      {
+        "id": "E30",
+        "passage": "38643782:006",
+        "kept": true
+      },
+      {
+        "id": "E31",
+        "passage": "37432430:006",
+        "kept": false
+      },
+      {
+        "id": "E32",
+        "passage": "40266580:007",
+        "kept": true
+      },
+      {
+        "id": "E33",
+        "passage": "34228066:006",
+        "kept": true
+      },
+      {
+        "id": "E33",
+        "passage": "34228066:006",
+        "kept": true
+      },
+      {
+        "id": "E34",
+        "passage": "40886309:006",
+        "kept": true
+      },
+      {
+        "id": "E35",
+        "passage": "39555822:004",
+        "kept": true
+      },
+      {
+        "id": "E36",
+        "passage": "41211931:004",
+        "kept": false
+      },
+      {
+        "id": "C02",
+        "passage": "41258829:004",
+        "kept": false
+      },
+      {
+        "id": "C04",
+        "passage": "38912654:004",
+        "kept": false
+      },
+      {
+        "id": "C05",
+        "passage": "39900091:006",
+        "kept": false
+      },
+      {
+        "id": "C08",
+        "passage": "37773498:006",
+        "kept": false
+      },
+      {
+        "id": "C10",
+        "passage": "37576702:005",
+        "kept": false
+      },
+      {
+        "id": "C12",
+        "passage": "37634135:004",
+        "kept": false
+      }
+    ]
+  }
+}

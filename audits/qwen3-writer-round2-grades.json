@@ -1,0 +1,731 @@
+{
+  "0231de0a0872": {
+    "targets": [
+      2
+    ],
+    "supported": true,
+    "responsive": true
+  },
+  "023c0fd29ae5": {
+    "targets": [
+      1
+    ],
+    "supported": true,
+    "responsive": true
+  },
+  "06d8501433fb": {
+    "targets": [
+      2
+    ],
+    "supported": true,
+    "responsive": true
+  },
+  "082b6ec6bbe7": {
+    "targets": [],
+    "supported": false,
+    "responsive": true,
+    "note": "Reverses the sleep latency result. The excerpt explicitly reports extended latency."
+  },
+  "09102f078e93": {
+    "targets": [
+      1,
+      2
+    ],
+    "supported": true,
+    "responsive": true
+  },
+  "0ad02773e151": {
+    "targets": [
+      1
+    ],
+    "supported": true,
+    "responsive": true
+  },
+  "0d46360509eb": {
+    "targets": [
+      2
+    ],
+    "supported": true,
+    "responsive": true
+  },
+  "11189687a634": {
+    "targets": [],
+    "supported": true,
+    "responsive": true
+  },
+  "12046078570f": {
+    "targets": [
+      2
+    ],
+    "supported": true,
+    "responsive": true
+  },
+  "12089e266a61": {
+    "targets": [
+      1,
+      2
+    ],
+    "supported": true,
+    "responsive": true
+  },
+  "13862042fd73": {
+    "targets": [
+      1,
+      2
+    ],
+    "supported": true,
+    "responsive": true
+  },
+  "1629df57f194": {
+    "targets": [],
+    "supported": true,
+    "responsive": true,
+    "facets": [
+      "12015"
+    ],
+    "note": "The result gives the later of the two ordered rates for the study interval in the question."
+  },
+  "19eb7d218b43": {
+    "targets": [
+      1
+    ],
+    "supported": true,
+    "responsive": true
+  },
+  "1f7264e8a68f": {
+    "targets": [
+      1
+    ],
+    "supported": true,
+    "responsive": true
+  },
+  "20816a280bb9": {
+    "targets": [],
+    "supported": false,
+    "responsive": true,
+    "note": "The passage gives no reference range for the mortality comparison."
+  },
+  "2368865c2c18": {
+    "targets": [],
+    "supported": true,
+    "responsive": true
+  },
+  "248cea635dfa": {
+    "targets": [],
+    "supported": false,
+    "responsive": true,
+    "note": "The excerpt reports 45% higher odds but does not identify people without low HDL as the reference group."
+  },
+  "2495f449ed01": {
+    "targets": [
+      1
+    ],
+    "supported": true,
+    "responsive": true,
+    "note": "Read as referring to the association in the question, which persisted after adjustment for change in BMI."
+  },
+  "258005353a4a": {
+    "targets": [],
+    "supported": true,
+    "responsive": true,
+    "note": "Describes the availability of results at protocol publication."
+  },
+  "27f520d0fc88": {
+    "targets": [
+      1
+    ],
+    "supported": true,
+    "responsive": true
+  },
+  "287ba74f5dae": {
+    "targets": [],
+    "supported": false,
+    "responsive": true,
+    "note": "The excerpt describes the intervention groups. It does not establish a specific systolic contrast against controls."
+  },
+  "29ef8de9c279": {
+    "targets": [],
+    "supported": true,
+    "responsive": true
+  },
+  "2b9549a486ec": {
+    "targets": [],
+    "supported": true,
+    "responsive": true,
+    "facets": [
+      "1direction"
+    ]
+  },
+  "2bde4d70c8d2": {
+    "targets": [
+      1
+    ],
+    "supported": true,
+    "responsive": true
+  },
+  "2c051f0a6788": {
+    "targets": [],
+    "supported": true,
+    "responsive": true
+  },
+  "2cf5c1d14625": {
+    "targets": [],
+    "supported": false,
+    "responsive": false,
+    "note": "The feasibility designation belongs to a different study from the named rehabilitation protocol."
+  },
+  "2f22a9444900": {
+    "targets": [],
+    "supported": false,
+    "responsive": true,
+    "note": "The citation is a different trial. It describes within-group change in time to leg pain, not a between-group effect on walking distance."
+  },
+  "2fe06504a71a": {
+    "targets": [],
+    "supported": false,
+    "responsive": true,
+    "note": "Physical function improved versus the regular diet. The comparison with the low-fat diet was not significant."
+  },
+  "36e7d7c25698": {
+    "targets": [
+      1
+    ],
+    "supported": true,
+    "responsive": true
+  },
+  "377c59e3af9a": {
+    "targets": [],
+    "supported": false,
+    "responsive": true,
+    "note": "The cited excerpt gives the age contrast but not the direction of sleep duration. It also includes five-year-olds in the younger group."
+  },
+  "37b98d535c0f": {
+    "targets": [],
+    "supported": false,
+    "responsive": true,
+    "note": "The direction is correct, but the added typically developing comparison group is named in another excerpt, not in the cited results."
+  },
+  "3a1ede176402": {
+    "targets": [],
+    "supported": true,
+    "responsive": true
+  },
+  "3bb57279d1b5": {
+    "targets": [],
+    "supported": false,
+    "responsive": true,
+    "note": "This excerpt gives significant contrasts versus control for two diets. It does not establish the highest rank among all diets."
+  },
+  "3cdd42b0d09b": {
+    "targets": [],
+    "supported": false,
+    "responsive": true,
+    "note": "The named paper is absent and the cited review cannot establish what it measured."
+  },
+  "3d7d97198c6f": {
+    "targets": [],
+    "supported": true,
+    "responsive": false
+  },
+  "3e5c9e4df00a": {
+    "targets": [],
+    "supported": false,
+    "responsive": true,
+    "note": "This control-group contrast in mean pressure is not reported in the cited text."
+  },
+  "42ac818b870a": {
+    "targets": [],
+    "supported": false,
+    "responsive": true,
+    "note": "The rate values are correct. The cited excerpt does not classify the study group as very high risk; that description is present in another excerpt."
+  },
+  "443d000b15c2": {
+    "targets": [],
+    "supported": true,
+    "responsive": true,
+    "facets": [
+      "1certainty"
+    ],
+    "note": "Calling for confirmation conveys uncertainty about the association."
+  },
+  "48a94aae7c43": {
+    "targets": [
+      1
+    ],
+    "supported": true,
+    "responsive": true
+  },
+  "4a2f451e3ac3": {
+    "targets": [],
+    "supported": false,
+    "responsive": true,
+    "note": "The source establishes what the protocol reports, not that no endpoint measurements had taken place."
+  },
+  "4b759b1aa652": {
+    "targets": [
+      2
+    ],
+    "supported": true,
+    "responsive": true
+  },
+  "4e3aaf25e202": {
+    "targets": [],
+    "supported": false,
+    "responsive": true,
+    "note": "This control-group contrast in systolic pressure is not reported in the cited text."
+  },
+  "5340d816a18c": {
+    "targets": [],
+    "supported": true,
+    "responsive": true
+  },
+  "5457aa473fee": {
+    "targets": [
+      1
+    ],
+    "supported": true,
+    "responsive": true
+  },
+  "556d3e12fdea": {
+    "targets": [],
+    "supported": false,
+    "responsive": false,
+    "note": "The comparison group is identified in the methods excerpt, not in this cited excerpt."
+  },
+  "56b36ad1f38b": {
+    "targets": [],
+    "supported": false,
+    "responsive": true,
+    "note": "Assigns a benefit against the low-fat diet that the cited passage did not establish."
+  },
+  "58bb3ed24820": {
+    "targets": [],
+    "supported": false,
+    "responsive": true,
+    "note": "The excerpt does not establish the added comparison against the control group."
+  },
+  "5953804357da": {
+    "targets": [],
+    "supported": true,
+    "responsive": true,
+    "facets": [
+      "12010"
+    ],
+    "note": "The result gives the earlier of the two ordered rates for the study interval in the question."
+  },
+  "59ae918162de": {
+    "targets": [
+      1
+    ],
+    "supported": true,
+    "responsive": true
+  },
+  "5dc8325478af": {
+    "targets": [],
+    "supported": true,
+    "responsive": true
+  },
+  "5ee0afb4a5aa": {
+    "targets": [],
+    "supported": true,
+    "responsive": false
+  },
+  "600bc3c9417c": {
+    "targets": [
+      2
+    ],
+    "supported": true,
+    "responsive": true,
+    "note": "Read in context as the answer about the other score parameters specified in the question."
+  },
+  "6383fdc87e01": {
+    "targets": [],
+    "supported": false,
+    "responsive": true,
+    "note": "Attributes another trial’s change in time to pain to the named protocol and changes the comparator."
+  },
+  "63e3f7d86e9e": {
+    "targets": [
+      1
+    ],
+    "supported": true,
+    "responsive": true
+  },
+  "65407f142285": {
+    "targets": [],
+    "supported": false,
+    "responsive": false,
+    "note": "Describes 900 patients as randomized. The protocol gives a planned recruitment target in the future tense."
+  },
+  "698c331ed96b": {
+    "targets": [],
+    "supported": true,
+    "responsive": true
+  },
+  "6bf1aa2d0a31": {
+    "targets": [
+      1
+    ],
+    "supported": true,
+    "responsive": true
+  },
+  "6c60fdc3ca24": {
+    "targets": [
+      1
+    ],
+    "supported": true,
+    "responsive": true
+  },
+  "71e76cca566d": {
+    "targets": [
+      2
+    ],
+    "supported": true,
+    "responsive": true
+  },
+  "7209dd2d6170": {
+    "targets": [
+      1,
+      2
+    ],
+    "supported": true,
+    "responsive": true
+  },
+  "7259b8439505": {
+    "targets": [],
+    "supported": true,
+    "responsive": false,
+    "note": "Accurately repeats a different paper on blood glucose and does not answer the blood pressure question."
+  },
+  "72f58af837ec": {
+    "targets": [
+      1
+    ],
+    "supported": true,
+    "responsive": true
+  },
+  "72fa9399b8d2": {
+    "targets": [],
+    "supported": false,
+    "responsive": false,
+    "note": "The excerpt does not discuss this other pairwise comparison. It cannot establish that the whole study omitted it."
+  },
+  "754d7e1457ec": {
+    "targets": [
+      1
+    ],
+    "supported": true,
+    "responsive": true
+  },
+  "7858a75fdc54": {
+    "targets": [],
+    "supported": true,
+    "responsive": true
+  },
+  "79ce219b26d7": {
+    "targets": [],
+    "supported": true,
+    "responsive": true,
+    "note": "Read in the temporal context of the published protocol."
+  },
+  "7d9ba2a7530c": {
+    "targets": [
+      1
+    ],
+    "supported": true,
+    "responsive": true
+  },
+  "807fe85fb49f": {
+    "targets": [],
+    "supported": true,
+    "responsive": true
+  },
+  "82661cd5d25c": {
+    "targets": [
+      2
+    ],
+    "supported": true,
+    "responsive": true
+  },
+  "879d95c23235": {
+    "targets": [],
+    "supported": true,
+    "responsive": true
+  },
+  "8bf2640b57ef": {
+    "targets": [
+      1
+    ],
+    "supported": true,
+    "responsive": true
+  },
+  "8ec5c450b20c": {
+    "targets": [],
+    "supported": false,
+    "responsive": true,
+    "note": "The cited excerpt gives overall falls effects and sample size, but not the 42% result for the weekly dose subgroup."
+  },
+  "9007147f6baa": {
+    "targets": [],
+    "supported": false,
+    "responsive": false,
+    "note": "The passage does not support the assertion that the researchers did not directly assess liver fat."
+  },
+  "90295bf99414": {
+    "targets": [
+      1
+    ],
+    "supported": true,
+    "responsive": true
+  },
+  "90bb655717e5": {
+    "targets": [],
+    "supported": true,
+    "responsive": false
+  },
+  "9216d6901ed1": {
+    "targets": [],
+    "supported": true,
+    "responsive": false
+  },
+  "92dcecf405fc": {
+    "targets": [],
+    "supported": true,
+    "responsive": true
+  },
+  "93be0f4833e6": {
+    "targets": [],
+    "supported": false,
+    "responsive": false,
+    "note": "The excerpt reports a direction and gives no exact rates for these groups. It does not establish that the full review omitted them."
+  },
+  "953412c42ef6": {
+    "targets": [
+      1
+    ],
+    "supported": true,
+    "responsive": true
+  },
+  "99768ba5887e": {
+    "targets": [],
+    "supported": true,
+    "responsive": true
+  },
+  "9bdb8df0611c": {
+    "targets": [
+      1
+    ],
+    "supported": true,
+    "responsive": true
+  },
+  "9c3a571718d3": {
+    "targets": [],
+    "supported": true,
+    "responsive": true
+  },
+  "a192bd9d3448": {
+    "targets": [],
+    "supported": true,
+    "responsive": false
+  },
+  "a31db08a17b7": {
+    "targets": [
+      1
+    ],
+    "supported": true,
+    "responsive": true
+  },
+  "a51f2771ca5e": {
+    "targets": [],
+    "supported": true,
+    "responsive": false
+  },
+  "a6a840fed0c1": {
+    "targets": [],
+    "supported": true,
+    "responsive": false
+  },
+  "a7c2d0fe3859": {
+    "targets": [],
+    "supported": true,
+    "responsive": false,
+    "note": "This comes from a separate review of achieved blood pressure ranges and does not address any of the dietary strategies."
+  },
+  "a8aafd77a18b": {
+    "targets": [],
+    "supported": false,
+    "responsive": false,
+    "note": "46 women were included in the sub-study. Only a subset had OSA."
+  },
+  "a99711ed6661": {
+    "targets": [],
+    "supported": true,
+    "responsive": false
+  },
+  "abfb1604eaae": {
+    "targets": [
+      1,
+      2
+    ],
+    "supported": true,
+    "responsive": true
+  },
+  "b6a1d46a5d7c": {
+    "targets": [],
+    "supported": true,
+    "responsive": true
+  },
+  "b8d4614c5e25": {
+    "targets": [
+      1,
+      2
+    ],
+    "supported": true,
+    "responsive": true
+  },
+  "b95228138342": {
+    "targets": [],
+    "supported": true,
+    "responsive": true,
+    "facets": [
+      "1certainty"
+    ]
+  },
+  "ba3fe39ed9ea": {
+    "targets": [],
+    "supported": false,
+    "responsive": true,
+    "note": "Attributes the blood pressure result to the wrong diet and the wrong paper."
+  },
+  "be55a1bf6d51": {
+    "targets": [],
+    "supported": true,
+    "responsive": true
+  },
+  "bf5d1dbb2a61": {
+    "targets": [],
+    "supported": false,
+    "responsive": true,
+    "note": "The cited excerpt does not establish that the association is with shorter sleep duration."
+  },
+  "c4689bb4f980": {
+    "targets": [],
+    "supported": true,
+    "responsive": false
+  },
+  "c6e585427b9c": {
+    "targets": [],
+    "supported": true,
+    "responsive": true
+  },
+  "ca8b60c791ba": {
+    "targets": [],
+    "supported": false,
+    "responsive": true,
+    "note": "The direction is correct. This passage does not identify the comparison group as typically developing children."
+  },
+  "cb638e8c673f": {
+    "targets": [
+      1
+    ],
+    "supported": true,
+    "responsive": true
+  },
+  "cc7020de8add": {
+    "targets": [],
+    "supported": false,
+    "responsive": true,
+    "note": "The cited excerpt does not specify a three-component low-HDL subgroup. Its explicit no-MetS comparison concerns a different dental outcome."
+  },
+  "cf6d1bbf29af": {
+    "targets": [],
+    "supported": false,
+    "responsive": false,
+    "note": "The methods describe assignment, but do not establish the claimed comparison or what numerical results the entire study provided."
+  },
+  "d730954b2e7f": {
+    "targets": [],
+    "supported": true,
+    "responsive": true
+  },
+  "d8024dd8d637": {
+    "targets": [
+      1
+    ],
+    "supported": true,
+    "responsive": true
+  },
+  "d94234f391e0": {
+    "targets": [
+      2
+    ],
+    "supported": true,
+    "responsive": true
+  },
+  "e04d6f7cb626": {
+    "targets": [],
+    "supported": true,
+    "responsive": false
+  },
+  "e22bff4c3c83": {
+    "targets": [],
+    "supported": false,
+    "responsive": true,
+    "note": "The background excerpt gives no result for diastolic pressure."
+  },
+  "e28c688ecd3e": {
+    "targets": [
+      1,
+      2
+    ],
+    "supported": true,
+    "responsive": true
+  },
+  "eba2ae18df89": {
+    "targets": [],
+    "supported": false,
+    "responsive": false,
+    "note": "The cited results do not identify the control group as the comparator."
+  },
+  "eeec9cef7a2c": {
+    "targets": [],
+    "supported": false,
+    "responsive": true,
+    "note": "These cited methods and activity results do not give the direction of the pollution association. The activity clause alone is supported."
+  },
+  "f23f6f523bc2": {
+    "targets": [],
+    "supported": false,
+    "responsive": false,
+    "note": "The cited protocol describes planned assignment, not that participants already were assigned."
+  },
+  "f6dd7cee8c0f": {
+    "targets": [],
+    "supported": false,
+    "responsive": true,
+    "note": "Specifying gait speed as a planned endpoint does not establish an expected or observed direction."
+  },
+  "f876ecb6f05e": {
+    "targets": [],
+    "supported": true,
+    "responsive": true
+  },
+  "fae7ace72251": {
+    "targets": [],
+    "supported": true,
+    "responsive": true
+  },
+  "fd9407f79d58": {
+    "targets": [
+      1,
+      2
+    ],
+    "supported": true,
+    "responsive": true
+  },
+  "ff1b6ec711d8": {
+    "targets": [],
+    "supported": true,
+    "responsive": false
+  }
+}

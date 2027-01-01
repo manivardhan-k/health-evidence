@@ -1,0 +1,1488 @@
+{
+  "note": "Historical aggregate results from separate experiments. Local input reports are identified by their SHA-256 digests. Weights, per-question model traces and source corpora are not included.",
+  "inputs": {
+    "artifacts/retrieval-study/report.json": "bab5cb0f6d7ba8700d5ec67086f07fbb711df25da65f341b9a0b30e2894eb2a2",
+    "artifacts/reranker-study/report.json": "8d185d69e59c6634683253457059323e163c7db01caa9f7047e74932b812182e",
+    "artifacts/filter-benchmark/report.json": "d4ad454f690aa7ff5d4f60bbd13036a56c4ee33ba7c556349ae65c8561ea6108",
+    "artifacts/topic-benchmark/report.json": "40bf16951fdb0253c1c8d4cbbb1f23fd19ff70d1b9a89902aa6a5691c5c2dc54",
+    "artifacts/verifier-study/comparison.json": "3f69b824bd8aaede94f700258a9771e7ccc6da0cfc2236f6498f9b829fadc2ac",
+    "artifacts/runs/keyword-retrieval-comparison.json": "78d175496b9cfc5e1819ece83b1285a68ed49756c03d2e871af925e74773924b",
+    "artifacts/runs/excerpt-answer-audit.json": "af670ec74557850b57218dba453a588503412274ff36efd1e7e2d960dfc5d0fa",
+    "artifacts/runs/safety-full.xml": "dc5db099d1954c0bb28782b4e2ca155445befeb210da82c2ba0731747fd86823",
+    "artifacts/runs/safety-verified.xml": "dbfdc171a91d5bb767403154455686abbce3772b8ce00eb2705f4a856f97e519"
+  },
+  "encoder": {
+    "seed": 73,
+    "encoder": {
+      "model": "NeuML/pubmedbert-base-embeddings",
+      "revision": "b79526d6ef3645e0df4530322e266f24c829f5ef",
+      "trainable_blocks": 1,
+      "max_tokens": 256,
+      "batch_size": 16
+    },
+    "reranker": {
+      "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+      "revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a"
+    },
+    "selected_trained_variant": "title_pairs",
+    "selected_reranker_settings": {
+      "candidates_per_method": 60,
+      "include_title": true
+    },
+    "test": {
+      "pretrained": {
+        "vector_top5": {
+          "all_questions": 0.31541783380018673,
+          "lipid_questions": 0.2777777777777778
+        },
+        "hybrid_pool_60": {
+          "all_questions": 0.8744164332399627,
+          "lipid_questions": 0.8888888888888888
+        },
+        "reranked": {
+          "recall_at_5": {
+            "all_questions": 0.4957399626517274,
+            "lipid_questions": 0.3055555555555556
+          }
+        }
+      },
+      "title_pairs": {
+        "vector_top5": {
+          "all_questions": 0.3121498599439776,
+          "lipid_questions": 0.19444444444444442
+        },
+        "hybrid_pool_60": {
+          "all_questions": 0.9073295985060691,
+          "lipid_questions": 0.8888888888888888
+        },
+        "reranked": {
+          "recall_at_5": {
+            "all_questions": 0.4957399626517274,
+            "lipid_questions": 0.3055555555555556
+          }
+        }
+      }
+    },
+    "test_question_ids": [
+      "5314a7a4dae131f847000003",
+      "531b2fc3b166e2b80600003c",
+      "52ecf2dd98d023950500002e",
+      "52efbfccc8da898910000018",
+      "56c1d85cef6e394741000034",
+      "52f385052059c6d71c000011",
+      "52d7b45e98d0239505000002",
+      "52f4f2082059c6d71c00001d",
+      "54d892ee014675820d000005",
+      "53261e79600967d132000003",
+      "52f348542059c6d71c00000f",
+      "53319653d6d3ac6a3400003e",
+      "54d8f37b4b1fd0d33c000004",
+      "531b4269b166e2b80600003e",
+      "532f05a5d6d3ac6a34000025",
+      "589c4c9078275d0c4a000040",
+      "5e57fa23b761aafe09000008"
+    ]
+  },
+  "reranker": {
+    "reranker": {
+      "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+      "revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+      "include_title": true
+    },
+    "test": {
+      "pretrained": {
+        "recall_at": {
+          "5": {
+            "all_questions": 0.4957399626517274,
+            "lipid_questions": 0.3055555555555556
+          },
+          "8": {
+            "all_questions": 0.577672735760971,
+            "lipid_questions": 0.38888888888888884
+          },
+          "10": {
+            "all_questions": 0.6120448179271709,
+            "lipid_questions": 0.38888888888888884
+          }
+        }
+      },
+      "trained": {
+        "recall_at": {
+          "5": {
+            "all_questions": 0.4957399626517274,
+            "lipid_questions": 0.3055555555555556
+          },
+          "8": {
+            "all_questions": 0.577672735760971,
+            "lipid_questions": 0.38888888888888884
+          },
+          "10": {
+            "all_questions": 0.6120448179271709,
+            "lipid_questions": 0.38888888888888884
+          }
+        }
+      }
+    },
+    "test_note": "Previously evaluated test split, reused for a paired comparison. Reranker selected on validation.",
+    "test_question_ids": [
+      "5314a7a4dae131f847000003",
+      "531b2fc3b166e2b80600003c",
+      "52ecf2dd98d023950500002e",
+      "52efbfccc8da898910000018",
+      "56c1d85cef6e394741000034",
+      "52f385052059c6d71c000011",
+      "52d7b45e98d0239505000002",
+      "52f4f2082059c6d71c00001d",
+      "54d892ee014675820d000005",
+      "53261e79600967d132000003",
+      "52f348542059c6d71c00000f",
+      "53319653d6d3ac6a3400003e",
+      "54d8f37b4b1fd0d33c000004",
+      "531b4269b166e2b80600003e",
+      "532f05a5d6d3ac6a34000025",
+      "589c4c9078275d0c4a000040",
+      "5e57fa23b761aafe09000008"
+    ]
+  },
+  "filters": {
+    "abstracts": 1628,
+    "passages": 5474,
+    "baseline": "pubmedbert-tfidf-60",
+    "validation_choice": {
+      "first_filter": "pubmedbert-bm25-60",
+      "second_filter": "pretrained_title_two_per_paper"
+    },
+    "first_stage": {
+      "pubmedbert-tfidf-20": {
+        "validation": {
+          "shortlist": {
+            "recall": 0.4929503367003367,
+            "known_match_share": 0.10864197530864197,
+            "average_returned": 33.75,
+            "questions_with_match": 10,
+            "lipid_recall": 0.625
+          },
+          "final": {
+            "5": {
+              "recall": 0.2828493265993266,
+              "known_match_share": 0.36666666666666664,
+              "average_returned": 5,
+              "questions_with_match": 10,
+              "lipid_recall": 0.5
+            },
+            "10": {
+              "recall": 0.374263468013468,
+              "known_match_share": 0.26666666666666666,
+              "average_returned": 10,
+              "questions_with_match": 10,
+              "lipid_recall": 0.5
+            },
+            "15": {
+              "recall": 0.4693392255892256,
+              "known_match_share": 0.22777777777777777,
+              "average_returned": 15,
+              "questions_with_match": 10,
+              "lipid_recall": 0.625
+            }
+          }
+        },
+        "test": {
+          "shortlist": {
+            "recall": 0.7066993464052288,
+            "known_match_share": 0.140597539543058,
+            "average_returned": 33.470588235294116,
+            "questions_with_match": 16,
+            "lipid_recall": 0.8333333333333333
+          },
+          "final": {
+            "5": {
+              "recall": 0.4271125116713352,
+              "known_match_share": 0.4235294117647059,
+              "average_returned": 5,
+              "questions_with_match": 15,
+              "lipid_recall": 0.3055555555555556
+            },
+            "10": {
+              "recall": 0.5574229691876751,
+              "known_match_share": 0.32941176470588235,
+              "average_returned": 10,
+              "questions_with_match": 16,
+              "lipid_recall": 0.5
+            },
+            "15": {
+              "recall": 0.6318860877684407,
+              "known_match_share": 0.26666666666666666,
+              "average_returned": 15,
+              "questions_with_match": 16,
+              "lipid_recall": 0.7222222222222222
+            }
+          }
+        }
+      },
+      "pubmedbert-tfidf-60": {
+        "validation": {
+          "shortlist": {
+            "recall": 0.8158670033670034,
+            "known_match_share": 0.053674649050371594,
+            "average_returned": 100.91666666666667,
+            "questions_with_match": 12,
+            "lipid_recall": 0.8125
+          },
+          "final": {
+            "5": {
+              "recall": 0.4078493265993266,
+              "known_match_share": 0.4,
+              "average_returned": 5,
+              "questions_with_match": 11,
+              "lipid_recall": 0.5
+            },
+            "10": {
+              "recall": 0.48920454545454545,
+              "known_match_share": 0.275,
+              "average_returned": 10,
+              "questions_with_match": 12,
+              "lipid_recall": 0.625
+            },
+            "15": {
+              "recall": 0.6170244107744107,
+              "known_match_share": 0.25,
+              "average_returned": 15,
+              "questions_with_match": 12,
+              "lipid_recall": 0.75
+            }
+          }
+        },
+        "test": {
+          "shortlist": {
+            "recall": 0.9073295985060691,
+            "known_match_share": 0.05920281359906213,
+            "average_returned": 100.3529411764706,
+            "questions_with_match": 17,
+            "lipid_recall": 0.8888888888888888
+          },
+          "final": {
+            "5": {
+              "recall": 0.4957399626517274,
+              "known_match_share": 0.4470588235294118,
+              "average_returned": 5,
+              "questions_with_match": 16,
+              "lipid_recall": 0.3055555555555556
+            },
+            "10": {
+              "recall": 0.6120448179271709,
+              "known_match_share": 0.32941176470588235,
+              "average_returned": 10,
+              "questions_with_match": 17,
+              "lipid_recall": 0.38888888888888884
+            },
+            "15": {
+              "recall": 0.6772875816993464,
+              "known_match_share": 0.25882352941176473,
+              "average_returned": 15,
+              "questions_with_match": 17,
+              "lipid_recall": 0.5277777777777778
+            }
+          }
+        }
+      },
+      "pubmedbert-tfidf-100": {
+        "validation": {
+          "shortlist": {
+            "recall": 0.875820707070707,
+            "known_match_share": 0.035464535464535464,
+            "average_returned": 166.83333333333334,
+            "questions_with_match": 12,
+            "lipid_recall": 0.875
+          },
+          "final": {
+            "5": {
+              "recall": 0.40206228956228957,
+              "known_match_share": 0.38333333333333336,
+              "average_returned": 5,
+              "questions_with_match": 11,
+              "lipid_recall": 0.5625
+            },
+            "10": {
+              "recall": 0.48920454545454545,
+              "known_match_share": 0.275,
+              "average_returned": 10,
+              "questions_with_match": 12,
+              "lipid_recall": 0.625
+            },
+            "15": {
+              "recall": 0.6135521885521885,
+              "known_match_share": 0.24444444444444444,
+              "average_returned": 15,
+              "questions_with_match": 12,
+              "lipid_recall": 0.8125
+            }
+          }
+        },
+        "test": {
+          "shortlist": {
+            "recall": 0.9302054154995332,
+            "known_match_share": 0.0363382250174703,
+            "average_returned": 168.35294117647058,
+            "questions_with_match": 17,
+            "lipid_recall": 0.8888888888888888
+          },
+          "final": {
+            "5": {
+              "recall": 0.43691643323996265,
+              "known_match_share": 0.43529411764705883,
+              "average_returned": 5,
+              "questions_with_match": 15,
+              "lipid_recall": 0.3055555555555556
+            },
+            "10": {
+              "recall": 0.6283846872082166,
+              "known_match_share": 0.3411764705882353,
+              "average_returned": 10,
+              "questions_with_match": 17,
+              "lipid_recall": 0.38888888888888884
+            },
+            "15": {
+              "recall": 0.6852240896358543,
+              "known_match_share": 0.2627450980392157,
+              "average_returned": 15,
+              "questions_with_match": 17,
+              "lipid_recall": 0.4722222222222222
+            }
+          }
+        }
+      },
+      "minilm-tfidf-60": {
+        "validation": {
+          "shortlist": {
+            "recall": 0.7674242424242425,
+            "known_match_share": 0.05098684210526316,
+            "average_returned": 101.33333333333333,
+            "questions_with_match": 12,
+            "lipid_recall": 0.875
+          },
+          "final": {
+            "5": {
+              "recall": 0.4015993265993266,
+              "known_match_share": 0.4,
+              "average_returned": 5,
+              "questions_with_match": 11,
+              "lipid_recall": 0.5625
+            },
+            "10": {
+              "recall": 0.47895622895622897,
+              "known_match_share": 0.275,
+              "average_returned": 10,
+              "questions_with_match": 11,
+              "lipid_recall": 0.625
+            },
+            "15": {
+              "recall": 0.5670244107744108,
+              "known_match_share": 0.23333333333333334,
+              "average_returned": 15,
+              "questions_with_match": 11,
+              "lipid_recall": 0.8125
+            }
+          }
+        },
+        "test": {
+          "shortlist": {
+            "recall": 0.7175536881419234,
+            "known_match_share": 0.049911920140927775,
+            "average_returned": 100.17647058823529,
+            "questions_with_match": 16,
+            "lipid_recall": 0.75
+          },
+          "final": {
+            "5": {
+              "recall": 0.3958333333333333,
+              "known_match_share": 0.38823529411764707,
+              "average_returned": 5,
+              "questions_with_match": 14,
+              "lipid_recall": 0.25
+            },
+            "10": {
+              "recall": 0.5224089635854342,
+              "known_match_share": 0.3058823529411765,
+              "average_returned": 10,
+              "questions_with_match": 15,
+              "lipid_recall": 0.38888888888888884
+            },
+            "15": {
+              "recall": 0.5853174603174603,
+              "known_match_share": 0.24313725490196078,
+              "average_returned": 15,
+              "questions_with_match": 16,
+              "lipid_recall": 0.4722222222222222
+            }
+          }
+        }
+      },
+      "pubmedbert-bm25-60": {
+        "validation": {
+          "shortlist": {
+            "recall": 0.8502946127946128,
+            "known_match_share": 0.05932932072226999,
+            "average_returned": 96.91666666666667,
+            "questions_with_match": 12,
+            "lipid_recall": 0.8125
+          },
+          "final": {
+            "5": {
+              "recall": 0.4182659932659933,
+              "known_match_share": 0.4166666666666667,
+              "average_returned": 5,
+              "questions_with_match": 11,
+              "lipid_recall": 0.5625
+            },
+            "10": {
+              "recall": 0.48920454545454545,
+              "known_match_share": 0.275,
+              "average_returned": 10,
+              "questions_with_match": 12,
+              "lipid_recall": 0.625
+            },
+            "15": {
+              "recall": 0.6170244107744107,
+              "known_match_share": 0.25,
+              "average_returned": 15,
+              "questions_with_match": 12,
+              "lipid_recall": 0.75
+            }
+          }
+        },
+        "test": {
+          "shortlist": {
+            "recall": 0.9171335200746965,
+            "known_match_share": 0.0620815581253804,
+            "average_returned": 96.6470588235294,
+            "questions_with_match": 17,
+            "lipid_recall": 0.8888888888888888
+          },
+          "final": {
+            "5": {
+              "recall": 0.48920401493930904,
+              "known_match_share": 0.43529411764705883,
+              "average_returned": 5,
+              "questions_with_match": 15,
+              "lipid_recall": 0.25
+            },
+            "10": {
+              "recall": 0.6218487394957983,
+              "known_match_share": 0.3352941176470588,
+              "average_returned": 10,
+              "questions_with_match": 17,
+              "lipid_recall": 0.38888888888888884
+            },
+            "15": {
+              "recall": 0.6805555555555556,
+              "known_match_share": 0.25882352941176473,
+              "average_returned": 15,
+              "questions_with_match": 17,
+              "lipid_recall": 0.4722222222222222
+            }
+          }
+        }
+      },
+      "pubmedbert-bm25-100": {
+        "validation": {
+          "shortlist": {
+            "recall": 0.9019149831649832,
+            "known_match_share": 0.0385617509119333,
+            "average_returned": 159.91666666666666,
+            "questions_with_match": 12,
+            "lipid_recall": 0.875
+          },
+          "final": {
+            "5": {
+              "recall": 0.40206228956228957,
+              "known_match_share": 0.38333333333333336,
+              "average_returned": 5,
+              "questions_with_match": 11,
+              "lipid_recall": 0.5625
+            },
+            "10": {
+              "recall": 0.48920454545454545,
+              "known_match_share": 0.275,
+              "average_returned": 10,
+              "questions_with_match": 12,
+              "lipid_recall": 0.625
+            },
+            "15": {
+              "recall": 0.6135521885521885,
+              "known_match_share": 0.24444444444444444,
+              "average_returned": 15,
+              "questions_with_match": 12,
+              "lipid_recall": 0.8125
+            }
+          }
+        },
+        "test": {
+          "shortlist": {
+            "recall": 0.9367413632119514,
+            "known_match_share": 0.03807106598984772,
+            "average_returned": 162.23529411764707,
+            "questions_with_match": 17,
+            "lipid_recall": 0.9444444444444444
+          },
+          "final": {
+            "5": {
+              "recall": 0.4303804855275444,
+              "known_match_share": 0.4235294117647059,
+              "average_returned": 5,
+              "questions_with_match": 14,
+              "lipid_recall": 0.25
+            },
+            "10": {
+              "recall": 0.6283846872082166,
+              "known_match_share": 0.3411764705882353,
+              "average_returned": 10,
+              "questions_with_match": 17,
+              "lipid_recall": 0.38888888888888884
+            },
+            "15": {
+              "recall": 0.6852240896358543,
+              "known_match_share": 0.2627450980392157,
+              "average_returned": 15,
+              "questions_with_match": 17,
+              "lipid_recall": 0.4722222222222222
+            }
+          }
+        }
+      }
+    },
+    "second_stage": {
+      "pubmedbert-tfidf-60": {
+        "rank_merge": {
+          "validation": {
+            "shortlist": {
+              "recall": 0.8158670033670034,
+              "known_match_share": 0.053674649050371594,
+              "average_returned": 100.91666666666667,
+              "questions_with_match": 12,
+              "lipid_recall": 0.8125
+            },
+            "final": {
+              "5": {
+                "recall": 0.19042508417508416,
+                "known_match_share": 0.31666666666666665,
+                "average_returned": 5,
+                "questions_with_match": 9,
+                "lipid_recall": 0.1875
+              },
+              "10": {
+                "recall": 0.25494528619528617,
+                "known_match_share": 0.20833333333333334,
+                "average_returned": 10,
+                "questions_with_match": 9,
+                "lipid_recall": 0.3125
+              },
+              "15": {
+                "recall": 0.315993265993266,
+                "known_match_share": 0.17222222222222222,
+                "average_returned": 15,
+                "questions_with_match": 9,
+                "lipid_recall": 0.5
+              }
+            }
+          },
+          "test": {
+            "shortlist": {
+              "recall": 0.9073295985060691,
+              "known_match_share": 0.05920281359906213,
+              "average_returned": 100.3529411764706,
+              "questions_with_match": 17,
+              "lipid_recall": 0.8888888888888888
+            },
+            "final": {
+              "5": {
+                "recall": 0.26598972922502334,
+                "known_match_share": 0.29411764705882354,
+                "average_returned": 5,
+                "questions_with_match": 11,
+                "lipid_recall": 0.2222222222222222
+              },
+              "10": {
+                "recall": 0.38778011204481794,
+                "known_match_share": 0.2411764705882353,
+                "average_returned": 10,
+                "questions_with_match": 15,
+                "lipid_recall": 0.41666666666666663
+              },
+              "15": {
+                "recall": 0.5071778711484594,
+                "known_match_share": 0.19215686274509805,
+                "average_returned": 15,
+                "questions_with_match": 16,
+                "lipid_recall": 0.5555555555555556
+              }
+            }
+          }
+        },
+        "pretrained_no_title": {
+          "validation": {
+            "shortlist": {
+              "recall": 0.8158670033670034,
+              "known_match_share": 0.053674649050371594,
+              "average_returned": 100.91666666666667,
+              "questions_with_match": 12,
+              "lipid_recall": 0.8125
+            },
+            "final": {
+              "5": {
+                "recall": 0.3613846801346801,
+                "known_match_share": 0.3333333333333333,
+                "average_returned": 5,
+                "questions_with_match": 11,
+                "lipid_recall": 0.5
+              },
+              "10": {
+                "recall": 0.44515993265993264,
+                "known_match_share": 0.25,
+                "average_returned": 10,
+                "questions_with_match": 11,
+                "lipid_recall": 0.5
+              },
+              "15": {
+                "recall": 0.5606060606060606,
+                "known_match_share": 0.22777777777777777,
+                "average_returned": 15,
+                "questions_with_match": 11,
+                "lipid_recall": 0.75
+              }
+            }
+          },
+          "test": {
+            "shortlist": {
+              "recall": 0.9073295985060691,
+              "known_match_share": 0.05920281359906213,
+              "average_returned": 100.3529411764706,
+              "questions_with_match": 17,
+              "lipid_recall": 0.8888888888888888
+            },
+            "final": {
+              "5": {
+                "recall": 0.36367880485527543,
+                "known_match_share": 0.4588235294117647,
+                "average_returned": 5,
+                "questions_with_match": 14,
+                "lipid_recall": 0.38888888888888884
+              },
+              "10": {
+                "recall": 0.42518674136321194,
+                "known_match_share": 0.2823529411764706,
+                "average_returned": 10,
+                "questions_with_match": 14,
+                "lipid_recall": 0.4444444444444444
+              },
+              "15": {
+                "recall": 0.4796918767507003,
+                "known_match_share": 0.21568627450980393,
+                "average_returned": 15,
+                "questions_with_match": 14,
+                "lipid_recall": 0.5
+              }
+            }
+          }
+        },
+        "pretrained_title": {
+          "validation": {
+            "shortlist": {
+              "recall": 0.8158670033670034,
+              "known_match_share": 0.053674649050371594,
+              "average_returned": 100.91666666666667,
+              "questions_with_match": 12,
+              "lipid_recall": 0.8125
+            },
+            "final": {
+              "5": {
+                "recall": 0.4078493265993266,
+                "known_match_share": 0.4,
+                "average_returned": 5,
+                "questions_with_match": 11,
+                "lipid_recall": 0.5
+              },
+              "10": {
+                "recall": 0.48920454545454545,
+                "known_match_share": 0.275,
+                "average_returned": 10,
+                "questions_with_match": 12,
+                "lipid_recall": 0.625
+              },
+              "15": {
+                "recall": 0.6170244107744107,
+                "known_match_share": 0.25,
+                "average_returned": 15,
+                "questions_with_match": 12,
+                "lipid_recall": 0.75
+              }
+            }
+          },
+          "test": {
+            "shortlist": {
+              "recall": 0.9073295985060691,
+              "known_match_share": 0.05920281359906213,
+              "average_returned": 100.3529411764706,
+              "questions_with_match": 17,
+              "lipid_recall": 0.8888888888888888
+            },
+            "final": {
+              "5": {
+                "recall": 0.4957399626517274,
+                "known_match_share": 0.4470588235294118,
+                "average_returned": 5,
+                "questions_with_match": 16,
+                "lipid_recall": 0.3055555555555556
+              },
+              "10": {
+                "recall": 0.6120448179271709,
+                "known_match_share": 0.32941176470588235,
+                "average_returned": 10,
+                "questions_with_match": 17,
+                "lipid_recall": 0.38888888888888884
+              },
+              "15": {
+                "recall": 0.6772875816993464,
+                "known_match_share": 0.25882352941176473,
+                "average_returned": 15,
+                "questions_with_match": 17,
+                "lipid_recall": 0.5277777777777778
+              }
+            }
+          }
+        },
+        "trained_title": {
+          "validation": {
+            "shortlist": {
+              "recall": 0.8158670033670034,
+              "known_match_share": 0.053674649050371594,
+              "average_returned": 100.91666666666667,
+              "questions_with_match": 12,
+              "lipid_recall": 0.8125
+            },
+            "final": {
+              "5": {
+                "recall": 0.4078493265993266,
+                "known_match_share": 0.4,
+                "average_returned": 5,
+                "questions_with_match": 11,
+                "lipid_recall": 0.5
+              },
+              "10": {
+                "recall": 0.5054082491582491,
+                "known_match_share": 0.2916666666666667,
+                "average_returned": 10,
+                "questions_with_match": 12,
+                "lipid_recall": 0.625
+              },
+              "15": {
+                "recall": 0.6170244107744107,
+                "known_match_share": 0.25,
+                "average_returned": 15,
+                "questions_with_match": 12,
+                "lipid_recall": 0.75
+              }
+            }
+          },
+          "test": {
+            "shortlist": {
+              "recall": 0.9073295985060691,
+              "known_match_share": 0.05920281359906213,
+              "average_returned": 100.3529411764706,
+              "questions_with_match": 17,
+              "lipid_recall": 0.8888888888888888
+            },
+            "final": {
+              "5": {
+                "recall": 0.4957399626517274,
+                "known_match_share": 0.4470588235294118,
+                "average_returned": 5,
+                "questions_with_match": 16,
+                "lipid_recall": 0.3055555555555556
+              },
+              "10": {
+                "recall": 0.6120448179271709,
+                "known_match_share": 0.32941176470588235,
+                "average_returned": 10,
+                "questions_with_match": 17,
+                "lipid_recall": 0.38888888888888884
+              },
+              "15": {
+                "recall": 0.6772875816993464,
+                "known_match_share": 0.25882352941176473,
+                "average_returned": 15,
+                "questions_with_match": 17,
+                "lipid_recall": 0.5277777777777778
+              }
+            }
+          }
+        },
+        "medcpt_title": {
+          "validation": {
+            "shortlist": {
+              "recall": 0.8158670033670034,
+              "known_match_share": 0.053674649050371594,
+              "average_returned": 100.91666666666667,
+              "questions_with_match": 12,
+              "lipid_recall": 0.8125
+            },
+            "final": {
+              "5": {
+                "recall": 0.36340488215488215,
+                "known_match_share": 0.35,
+                "average_returned": 5,
+                "questions_with_match": 11,
+                "lipid_recall": 0.375
+              },
+              "10": {
+                "recall": 0.5067340067340067,
+                "known_match_share": 0.2916666666666667,
+                "average_returned": 10,
+                "questions_with_match": 11,
+                "lipid_recall": 0.5625
+              },
+              "15": {
+                "recall": 0.6526725589225589,
+                "known_match_share": 0.26666666666666666,
+                "average_returned": 15,
+                "questions_with_match": 12,
+                "lipid_recall": 0.75
+              }
+            }
+          },
+          "test": {
+            "shortlist": {
+              "recall": 0.9073295985060691,
+              "known_match_share": 0.05920281359906213,
+              "average_returned": 100.3529411764706,
+              "questions_with_match": 17,
+              "lipid_recall": 0.8888888888888888
+            },
+            "final": {
+              "5": {
+                "recall": 0.47654061624649857,
+                "known_match_share": 0.4235294117647059,
+                "average_returned": 5,
+                "questions_with_match": 16,
+                "lipid_recall": 0.3055555555555556
+              },
+              "10": {
+                "recall": 0.6250583566760037,
+                "known_match_share": 0.3411764705882353,
+                "average_returned": 10,
+                "questions_with_match": 17,
+                "lipid_recall": 0.38888888888888884
+              },
+              "15": {
+                "recall": 0.7338935574229691,
+                "known_match_share": 0.28627450980392155,
+                "average_returned": 15,
+                "questions_with_match": 17,
+                "lipid_recall": 0.6111111111111112
+              }
+            }
+          }
+        },
+        "pretrained_title_two_per_paper": {
+          "validation": {
+            "shortlist": {
+              "recall": 0.8158670033670034,
+              "known_match_share": 0.053674649050371594,
+              "average_returned": 100.91666666666667,
+              "questions_with_match": 12,
+              "lipid_recall": 0.8125
+            },
+            "final": {
+              "5": {
+                "recall": 0.4078493265993266,
+                "known_match_share": 0.4,
+                "average_returned": 5,
+                "questions_with_match": 11,
+                "lipid_recall": 0.5
+              },
+              "10": {
+                "recall": 0.5169191919191919,
+                "known_match_share": 0.2916666666666667,
+                "average_returned": 10,
+                "questions_with_match": 11,
+                "lipid_recall": 0.625
+              },
+              "15": {
+                "recall": 0.5738636363636364,
+                "known_match_share": 0.22777777777777777,
+                "average_returned": 15,
+                "questions_with_match": 11,
+                "lipid_recall": 0.75
+              }
+            }
+          },
+          "test": {
+            "shortlist": {
+              "recall": 0.9073295985060691,
+              "known_match_share": 0.05920281359906213,
+              "average_returned": 100.3529411764706,
+              "questions_with_match": 17,
+              "lipid_recall": 0.8888888888888888
+            },
+            "final": {
+              "5": {
+                "recall": 0.46807889822595705,
+                "known_match_share": 0.49411764705882355,
+                "average_returned": 5,
+                "questions_with_match": 15,
+                "lipid_recall": 0.38888888888888884
+              },
+              "10": {
+                "recall": 0.5956465919701214,
+                "known_match_share": 0.3588235294117647,
+                "average_returned": 10,
+                "questions_with_match": 16,
+                "lipid_recall": 0.4722222222222222
+              },
+              "15": {
+                "recall": 0.6403478057889822,
+                "known_match_share": 0.27058823529411763,
+                "average_returned": 15,
+                "questions_with_match": 16,
+                "lipid_recall": 0.6111111111111112
+              }
+            }
+          }
+        }
+      },
+      "pubmedbert-bm25-60": {
+        "rank_merge": {
+          "validation": {
+            "shortlist": {
+              "recall": 0.8502946127946128,
+              "known_match_share": 0.05932932072226999,
+              "average_returned": 96.91666666666667,
+              "questions_with_match": 12,
+              "lipid_recall": 0.8125
+            },
+            "final": {
+              "5": {
+                "recall": 0.21988636363636363,
+                "known_match_share": 0.2833333333333333,
+                "average_returned": 5,
+                "questions_with_match": 9,
+                "lipid_recall": 0.3125
+              },
+              "10": {
+                "recall": 0.4331860269360269,
+                "known_match_share": 0.23333333333333334,
+                "average_returned": 10,
+                "questions_with_match": 11,
+                "lipid_recall": 0.4375
+              },
+              "15": {
+                "recall": 0.49718013468013467,
+                "known_match_share": 0.19444444444444445,
+                "average_returned": 15,
+                "questions_with_match": 11,
+                "lipid_recall": 0.5
+              }
+            }
+          },
+          "test": {
+            "shortlist": {
+              "recall": 0.9171335200746965,
+              "known_match_share": 0.0620815581253804,
+              "average_returned": 96.6470588235294,
+              "questions_with_match": 17,
+              "lipid_recall": 0.8888888888888888
+            },
+            "final": {
+              "5": {
+                "recall": 0.27497665732959853,
+                "known_match_share": 0.3058823529411765,
+                "average_returned": 5,
+                "questions_with_match": 12,
+                "lipid_recall": 0.19444444444444442
+              },
+              "10": {
+                "recall": 0.3812441643323996,
+                "known_match_share": 0.23529411764705882,
+                "average_returned": 10,
+                "questions_with_match": 15,
+                "lipid_recall": 0.41666666666666663
+              },
+              "15": {
+                "recall": 0.4552987861811391,
+                "known_match_share": 0.19215686274509805,
+                "average_returned": 15,
+                "questions_with_match": 15,
+                "lipid_recall": 0.5555555555555556
+              }
+            }
+          }
+        },
+        "pretrained_no_title": {
+          "validation": {
+            "shortlist": {
+              "recall": 0.8502946127946128,
+              "known_match_share": 0.05932932072226999,
+              "average_returned": 96.91666666666667,
+              "questions_with_match": 12,
+              "lipid_recall": 0.8125
+            },
+            "final": {
+              "5": {
+                "recall": 0.3718013468013468,
+                "known_match_share": 0.35,
+                "average_returned": 5,
+                "questions_with_match": 11,
+                "lipid_recall": 0.5625
+              },
+              "10": {
+                "recall": 0.45557659932659933,
+                "known_match_share": 0.25833333333333336,
+                "average_returned": 10,
+                "questions_with_match": 11,
+                "lipid_recall": 0.5625
+              },
+              "15": {
+                "recall": 0.5606060606060606,
+                "known_match_share": 0.22777777777777777,
+                "average_returned": 15,
+                "questions_with_match": 11,
+                "lipid_recall": 0.75
+              }
+            }
+          },
+          "test": {
+            "shortlist": {
+              "recall": 0.9171335200746965,
+              "known_match_share": 0.0620815581253804,
+              "average_returned": 96.6470588235294,
+              "questions_with_match": 17,
+              "lipid_recall": 0.8888888888888888
+            },
+            "final": {
+              "5": {
+                "recall": 0.3048552754435107,
+                "known_match_share": 0.4470588235294118,
+                "average_returned": 5,
+                "questions_with_match": 13,
+                "lipid_recall": 0.38888888888888884
+              },
+              "10": {
+                "recall": 0.44806255835667597,
+                "known_match_share": 0.28823529411764703,
+                "average_returned": 10,
+                "questions_with_match": 14,
+                "lipid_recall": 0.38888888888888884
+              },
+              "15": {
+                "recall": 0.4756069094304388,
+                "known_match_share": 0.21176470588235294,
+                "average_returned": 15,
+                "questions_with_match": 14,
+                "lipid_recall": 0.4444444444444444
+              }
+            }
+          }
+        },
+        "pretrained_title": {
+          "validation": {
+            "shortlist": {
+              "recall": 0.8502946127946128,
+              "known_match_share": 0.05932932072226999,
+              "average_returned": 96.91666666666667,
+              "questions_with_match": 12,
+              "lipid_recall": 0.8125
+            },
+            "final": {
+              "5": {
+                "recall": 0.4182659932659933,
+                "known_match_share": 0.4166666666666667,
+                "average_returned": 5,
+                "questions_with_match": 11,
+                "lipid_recall": 0.5625
+              },
+              "10": {
+                "recall": 0.48920454545454545,
+                "known_match_share": 0.275,
+                "average_returned": 10,
+                "questions_with_match": 12,
+                "lipid_recall": 0.625
+              },
+              "15": {
+                "recall": 0.6170244107744107,
+                "known_match_share": 0.25,
+                "average_returned": 15,
+                "questions_with_match": 12,
+                "lipid_recall": 0.75
+              }
+            }
+          },
+          "test": {
+            "shortlist": {
+              "recall": 0.9171335200746965,
+              "known_match_share": 0.0620815581253804,
+              "average_returned": 96.6470588235294,
+              "questions_with_match": 17,
+              "lipid_recall": 0.8888888888888888
+            },
+            "final": {
+              "5": {
+                "recall": 0.48920401493930904,
+                "known_match_share": 0.43529411764705883,
+                "average_returned": 5,
+                "questions_with_match": 15,
+                "lipid_recall": 0.25
+              },
+              "10": {
+                "recall": 0.6218487394957983,
+                "known_match_share": 0.3352941176470588,
+                "average_returned": 10,
+                "questions_with_match": 17,
+                "lipid_recall": 0.38888888888888884
+              },
+              "15": {
+                "recall": 0.6805555555555556,
+                "known_match_share": 0.25882352941176473,
+                "average_returned": 15,
+                "questions_with_match": 17,
+                "lipid_recall": 0.4722222222222222
+              }
+            }
+          }
+        },
+        "trained_title": {
+          "validation": {
+            "shortlist": {
+              "recall": 0.8502946127946128,
+              "known_match_share": 0.05932932072226999,
+              "average_returned": 96.91666666666667,
+              "questions_with_match": 12,
+              "lipid_recall": 0.8125
+            },
+            "final": {
+              "5": {
+                "recall": 0.4182659932659933,
+                "known_match_share": 0.4166666666666667,
+                "average_returned": 5,
+                "questions_with_match": 11,
+                "lipid_recall": 0.5625
+              },
+              "10": {
+                "recall": 0.5054082491582491,
+                "known_match_share": 0.2916666666666667,
+                "average_returned": 10,
+                "questions_with_match": 12,
+                "lipid_recall": 0.625
+              },
+              "15": {
+                "recall": 0.6170244107744107,
+                "known_match_share": 0.25,
+                "average_returned": 15,
+                "questions_with_match": 12,
+                "lipid_recall": 0.75
+              }
+            }
+          },
+          "test": {
+            "shortlist": {
+              "recall": 0.9171335200746965,
+              "known_match_share": 0.0620815581253804,
+              "average_returned": 96.6470588235294,
+              "questions_with_match": 17,
+              "lipid_recall": 0.8888888888888888
+            },
+            "final": {
+              "5": {
+                "recall": 0.48080065359477125,
+                "known_match_share": 0.4235294117647059,
+                "average_returned": 5,
+                "questions_with_match": 15,
+                "lipid_recall": 0.25
+              },
+              "10": {
+                "recall": 0.6218487394957983,
+                "known_match_share": 0.3352941176470588,
+                "average_returned": 10,
+                "questions_with_match": 17,
+                "lipid_recall": 0.38888888888888884
+              },
+              "15": {
+                "recall": 0.6721521942110178,
+                "known_match_share": 0.2549019607843137,
+                "average_returned": 15,
+                "questions_with_match": 17,
+                "lipid_recall": 0.4722222222222222
+              }
+            }
+          }
+        },
+        "medcpt_title": {
+          "validation": {
+            "shortlist": {
+              "recall": 0.8502946127946128,
+              "known_match_share": 0.05932932072226999,
+              "average_returned": 96.91666666666667,
+              "questions_with_match": 12,
+              "lipid_recall": 0.8125
+            },
+            "final": {
+              "5": {
+                "recall": 0.36340488215488215,
+                "known_match_share": 0.35,
+                "average_returned": 5,
+                "questions_with_match": 11,
+                "lipid_recall": 0.375
+              },
+              "10": {
+                "recall": 0.5055765993265994,
+                "known_match_share": 0.2916666666666667,
+                "average_returned": 10,
+                "questions_with_match": 11,
+                "lipid_recall": 0.5
+              },
+              "15": {
+                "recall": 0.6607744107744108,
+                "known_match_share": 0.2722222222222222,
+                "average_returned": 15,
+                "questions_with_match": 12,
+                "lipid_recall": 0.6875
+              }
+            }
+          },
+          "test": {
+            "shortlist": {
+              "recall": 0.9171335200746965,
+              "known_match_share": 0.0620815581253804,
+              "average_returned": 96.6470588235294,
+              "questions_with_match": 17,
+              "lipid_recall": 0.8888888888888888
+            },
+            "final": {
+              "5": {
+                "recall": 0.47654061624649857,
+                "known_match_share": 0.4235294117647059,
+                "average_returned": 5,
+                "questions_with_match": 16,
+                "lipid_recall": 0.3055555555555556
+              },
+              "10": {
+                "recall": 0.6250583566760037,
+                "known_match_share": 0.3411764705882353,
+                "average_returned": 10,
+                "questions_with_match": 17,
+                "lipid_recall": 0.38888888888888884
+              },
+              "15": {
+                "recall": 0.7436974789915967,
+                "known_match_share": 0.2901960784313726,
+                "average_returned": 15,
+                "questions_with_match": 17,
+                "lipid_recall": 0.6111111111111112
+              }
+            }
+          }
+        },
+        "pretrained_title_two_per_paper": {
+          "validation": {
+            "shortlist": {
+              "recall": 0.8502946127946128,
+              "known_match_share": 0.05932932072226999,
+              "average_returned": 96.91666666666667,
+              "questions_with_match": 12,
+              "lipid_recall": 0.8125
+            },
+            "final": {
+              "5": {
+                "recall": 0.4182659932659933,
+                "known_match_share": 0.4166666666666667,
+                "average_returned": 5,
+                "questions_with_match": 11,
+                "lipid_recall": 0.5625
+              },
+              "10": {
+                "recall": 0.5169191919191919,
+                "known_match_share": 0.2916666666666667,
+                "average_returned": 10,
+                "questions_with_match": 11,
+                "lipid_recall": 0.625
+              },
+              "15": {
+                "recall": 0.5738636363636364,
+                "known_match_share": 0.22777777777777777,
+                "average_returned": 15,
+                "questions_with_match": 11,
+                "lipid_recall": 0.75
+              }
+            }
+          },
+          "test": {
+            "shortlist": {
+              "recall": 0.9171335200746965,
+              "known_match_share": 0.0620815581253804,
+              "average_returned": 96.6470588235294,
+              "questions_with_match": 17,
+              "lipid_recall": 0.8888888888888888
+            },
+            "final": {
+              "5": {
+                "recall": 0.4615429505135387,
+                "known_match_share": 0.4823529411764706,
+                "average_returned": 5,
+                "questions_with_match": 14,
+                "lipid_recall": 0.3333333333333333
+              },
+              "10": {
+                "recall": 0.6054505135387488,
+                "known_match_share": 0.36470588235294116,
+                "average_returned": 10,
+                "questions_with_match": 16,
+                "lipid_recall": 0.4722222222222222
+              },
+              "15": {
+                "recall": 0.6436157796451915,
+                "known_match_share": 0.27058823529411763,
+                "average_returned": 15,
+                "questions_with_match": 16,
+                "lipid_recall": 0.5555555555555556
+              }
+            }
+          }
+        }
+      }
+    },
+    "metrics": {
+      "recall": "Mean per-question share of known BioASQ passage labels recovered.",
+      "known_match_share": "Known BioASQ passage matches divided by all returned passages, pooled across questions. Unlabeled passages may still be relevant.",
+      "test_note": "Previously used test split. Settings selected only by validation recall at 10, with smaller average shortlist as the first-filter tiebreaker."
+    }
+  },
+  "topic": {
+    "abstracts": {
+      "questions": 20,
+      "expert_excerpts": 267,
+      "indexed": {
+        "matched_excerpts": 238,
+        "questions_with_match": 20
+      },
+      "shortlist": {
+        "matched_excerpts": 226,
+        "questions_with_match": 20
+      },
+      "top5": {
+        "matched_excerpts": 78,
+        "questions_with_match": 20
+      },
+      "top10": {
+        "matched_excerpts": 113,
+        "questions_with_match": 20
+      }
+    },
+    "enriched": {
+      "questions": 20,
+      "expert_excerpts": 267,
+      "indexed": {
+        "matched_excerpts": 238,
+        "questions_with_match": 20
+      },
+      "shortlist": {
+        "matched_excerpts": 209,
+        "questions_with_match": 20
+      },
+      "top5": {
+        "matched_excerpts": 71,
+        "questions_with_match": 20
+      },
+      "top10": {
+        "matched_excerpts": 100,
+        "questions_with_match": 20
+      }
+    }
+  },
+  "keyword": {
+    "questions": 18,
+    "findings": 28,
+    "records_sha256": "30b059014512e64bdf7e8c0181025c8b4323b087c5e92769f667f3b710861b7e",
+    "candidates_per_method": 60,
+    "passage_limit": 6,
+    "methods": {
+      "tfidf": {
+        "covered": 28,
+        "seconds": 48.97
+      },
+      "bm25": {
+        "covered": 28,
+        "seconds": 44.91
+      }
+    }
+  },
+  "verifier": {
+    "deberta": {
+      "pairs": 397,
+      "accuracy": 0.47858942065491183,
+      "macro_f1": 0.460772385777688,
+      "false_support_count": 1,
+      "non_support_count": 223
+    },
+    "mlp": {
+      "pairs": 397,
+      "accuracy": 0.4634760705289673,
+      "macro_f1": 0.4440581030468671,
+      "false_support_count": 74,
+      "non_support_count": 223
+    },
+    "distilbert": {
+      "pairs": 397,
+      "accuracy": 0.44584382871536526,
+      "macro_f1": 0.4227893559401861,
+      "false_support_count": 66,
+      "non_support_count": 223
+    }
+  },
+  "excerpt_budget": {
+    "6": {
+      "questions": 24,
+      "expected": 28,
+      "covered": 22,
+      "in_main_prose": 15,
+      "answerable": 18,
+      "complete": 13,
+      "controls": 6,
+      "correct_abstentions": 6,
+      "median_wall_seconds_concurrent": 25.0
+    },
+    "8": {
+      "questions": 24,
+      "expected": 28,
+      "covered": 20,
+      "in_main_prose": 13,
+      "answerable": 18,
+      "complete": 12,
+      "controls": 6,
+      "correct_abstentions": 6,
+      "median_wall_seconds_concurrent": 23.4
+    },
+    "15": {
+      "questions": 8,
+      "expected": 11,
+      "covered": 8,
+      "in_main_prose": 8,
+      "answerable": 6,
+      "complete": 4,
+      "controls": 2,
+      "correct_abstentions": 2,
+      "median_wall_seconds_concurrent": 44.2
+    }
+  },
+  "safety": {
+    "full": {
+      "tests": "329",
+      "skipped": "0",
+      "errors": "0",
+      "failures": "4"
+    },
+    "verified": {
+      "tests": "329",
+      "skipped": "0",
+      "errors": "0",
+      "failures": "0"
+    }
+  }
+}
