@@ -1,10 +1,14 @@
 # Health Evidence
 
-Ask a general health question, read a short answer and open the exact excerpt behind it. Health Evidence searches PubMed, checks the selected study against the question and can draw on MedlinePlus for general guidance. If a comparison cannot be verified, the app says so.
+Ask a general health question, read a short answer and open the excerpt behind it. This local retrieval-augmented generation (RAG) app searches PubMed, ranks studies, checks the result against the question and can use MedlinePlus for background.
 
 [Run locally](#run-locally) · [Architecture](docs/architecture.md) · [Experiment log](docs/experiments.md) · [48 paired answers](docs/answers.md)
 
 **Research prototype.** The app can cite a real study and still misinterpret it. Check the study before relying on a finding. This project has no clinical validation and should not guide diagnosis or treatment.
+
+![A local answer with a numbered PubMed citation, expandable Sources and response time](docs/health-evidence.png)
+
+This [walking example](https://pubmed.ncbi.nlm.nih.gov/11493045/) came from a live search with the default local reader. The time includes search, model loading and review. Answers can take several minutes.
 
 ## One question, two very different studies
 
@@ -76,27 +80,19 @@ In [two earlier 24-question tests](docs/experiments.md#7-hosted-models-and-the-l
 
 ## Run locally
 
-The tested setup used Python 3.12 on Apple silicon, [uv](https://docs.astral.sh/uv/getting-started/installation/) and [Ollama](https://ollama.com/). Start Ollama and run the following commands from the repository root. Allow room for the model downloads. The local path requires no paid language-model API.
+I tested on an Apple M2 Pro with 16 GB of memory, Python 3.12 and Ollama 0.34.4. Use macOS or Linux because the index uses Unix file locks. Allow roughly **20 GB free** for models, Python packages and caches on a Mac. The default setup needs internet access and a contact email for PubMed. No paid API key is required.
+
+1. Install [uv](https://docs.astral.sh/uv/getting-started/installation/) and [Ollama](https://ollama.com/).
+2. Open Ollama or run `ollama serve` in a separate terminal.
+3. From the repository root, use the same command for the first run and every restart.
 
 ```bash
-uv sync --locked
-cp -n .env.example .env
-ollama pull qwen3:4b
-ollama pull qwen3.5:4b-q4_K_M
-ollama pull gemma4:12b
+uv run --locked start.py
 ```
 
-Set `NCBI_EMAIL` in `.env` to your contact email for live searches. `NCBI_API_KEY` is optional. Download the pinned citation checker for the passage workflow, then start Streamlit.
+The [launcher](start.py) asks for a missing `NCBI_EMAIL` and saves it in the ignored `.env`. It reuses installed models and downloads missing ones. The three default Ollama models totaled 13.8 GB on the test machine. The pinned citation checker adds about 550 MB. Retrieval models download on first use. If a download stops, rerun the command. See [manual setup](docs/architecture.md#manual-setup) for the individual steps.
 
-```bash
-uv run --locked hf download cross-encoder/nli-deberta-v3-small \
-  config.json model.safetensors tokenizer.json tokenizer_config.json spm.model special_tokens_map.json \
-  --revision fa2804872c3b4bd748f38c0185cc85775361e735 \
-  --local-dir artifacts/models/nli-deberta-v3-small
-uv run --locked streamlit run app.py
-```
-
-Open [Health Evidence](http://127.0.0.1:8501) and try the tablet question above. **Ask** searches PubMed and can use MedlinePlus for background. Open **Sources** to check the study, population and actual outcome. The time in brackets includes search and review. **Settings → Research settings** contains the optional collections, paper limit and study quote mode. Retrieval models can download on first use. Live searches send terms to external services. Use general questions and leave personal details out.
+Open [Health Evidence](http://127.0.0.1:8501), try a starter question and expand **Sources** to check the study, population and measured outcome. Live search sends terms to external services. Leave personal details out. **Settings → Research settings** contains the paper limit and study quote mode. Optional collections appear after indexing. Press **Ctrl+C** in the terminal to stop Streamlit.
 
 Completed conversations are saved in this browser profile. **History** reopens one with its original answers and citations. **New chat** starts a separate conversation. To remove a conversation, open it and choose **History → Delete this chat → Permanently delete**. Anyone with access to that browser profile can read the chats. Clearing site data removes them.
 

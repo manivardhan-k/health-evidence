@@ -142,7 +142,9 @@ def test_cli_does_not_publish_unsafe_rejected_draft_in_json(monkeypatch, capsys)
 
 
 @pytest.mark.parametrize("mode", ["Saved collection", "PubMed + MedlinePlus"])
-def test_streamlit_shows_scope_refusal_without_sources(monkeypatch, mode):
+def test_streamlit_shows_scope_refusal_without_sources(monkeypatch, mode, tmp_path):
+    monkeypatch.setattr(workflow, "PUBLIC_INDEX", tmp_path)
+    (tmp_path / "index.json").write_text("{}")
     monkeypatch.setattr(live_pubmed, "run_live_workflow", never)
     monkeypatch.setattr(workflow, "run_workflow", never)
     app = AppTest.from_file(Path(__file__).resolve().parents[1] / "app.py").run()

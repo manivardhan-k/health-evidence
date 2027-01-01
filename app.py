@@ -24,7 +24,7 @@ from evidence_agent.report import ReportError, format_report_text, main_findings
 from evidence_agent.retrieval import RetrievalError
 from evidence_agent.verifier import VerificationError
 from evidence_agent.verifier_training import DEFAULT_THREADS
-from evidence_agent.workflow import EXTRA_SEARCH_LIMIT, run_workflow
+from evidence_agent.workflow import EXTRA_SEARCH_LIMIT, PUBLIC_INDEX, run_workflow
 from evidence_agent.wiki_terms import topic_links
 
 LIVE = "PubMed + MedlinePlus"
@@ -377,9 +377,13 @@ def finish_search(turn: Turn, history: list[Turn], job: Future[dict]) -> None:
 
 
 def search_settings() -> None:
-    scopes = [LIVE, SAVED]
+    scopes = [LIVE]
+    if (PUBLIC_INDEX / "index.json").is_file():
+        scopes.append(SAVED)
     if (LIBRARY_INDEX / "library.json").is_file() and (LIBRARY_INDEX / "index.json").is_file():
         scopes.append(PMC_LIBRARY)
+    if st.session_state.get("search_scope", LIVE) not in scopes:
+        st.session_state.pop("search_scope", None)
     with st.popover("Settings", key="search_settings", icon=":material/tune:", type="tertiary"):
         if gemini_configured():
             st.checkbox("Use Gemini 3.5 Flash-Lite", key="public_research",
@@ -388,7 +392,7 @@ def search_settings() -> None:
             st.caption("For public questions only. Google receives the search question and selected abstracts. "
                        "Follow-ups include relevant context from this chat.")
         with st.expander("Research settings"):
-            source = st.radio("Search scope", scopes, key="search_scope")
+            source = st.radio("Search scope", scopes, key="search_scope") if len(scopes) > 1 else LIVE
             st.selectbox("PubMed paper limit", (DEFAULT_PAPERS, 200), key="pubmed_limit",
                          format_func=lambda papers: f"Up to {papers} papers", disabled=source != LIVE)
             if source in (LIVE, SAVED):

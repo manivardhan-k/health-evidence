@@ -32,6 +32,7 @@ from .verifier import CitationVerifier
 from .workflow import EXTRA_SEARCH_LIMIT, run_workflow
 
 DEFAULT_PAPERS = 100
+DEFAULT_EVERYDAY_MODEL = "gemma4:12b"
 DEFAULT_CACHE = Path("data/cache/live_pubmed")
 CACHE_SECONDS = 24 * 60 * 60
 
@@ -727,7 +728,7 @@ def run_live_workflow(
     everyday_model = None
     if (everyday and human_question and not (study or reference_arm or evidence_only or evidence_first
                                             or prevalence_question(question) or adjustment_terms(question))):
-        everyday_model = model or os.getenv("EVERYDAY_MODEL", "").strip() or "gemma4:12b"
+        everyday_model = model or os.getenv("EVERYDAY_MODEL", "").strip() or DEFAULT_EVERYDAY_MODEL
 
     def add_guidance(report: dict) -> dict:
         if not include_guidance or evidence_first or not human_question or study or reference_arm:

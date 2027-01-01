@@ -417,6 +417,8 @@ def test_empty_phrase_search_retries_once_with_all_concepts_and_the_age_group(mo
 
 @pytest.mark.parametrize("topic", ["walking", "caffeine before bed"])
 def test_unmatched_search_stops_after_distinct_formulations_and_keeps_the_trace(monkeypatch, topic):
+    # Exercise deterministic variants with no extra suggestion from a running Ollama.
+    monkeypatch.setattr(live_pubmed, "_retry_terms", lambda *_: "")
     plan = live_pubmed.PubMedQuery(topic=[topic], outcome=["sleep duration"])
     monkeypatch.setattr(live_pubmed, "plan_search", lambda *_: plan)
     calls = []

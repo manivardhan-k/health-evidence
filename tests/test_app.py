@@ -6,7 +6,7 @@ import pytest
 from streamlit.testing.v1 import AppTest
 from streamlit.testing.v1.errors import AppTestError
 
-from evidence_agent import conversation, live_pubmed, safety, workflow
+from evidence_agent import conversation, live_pubmed, pmc_library, safety, workflow
 from evidence_agent.expanded_chat_eval import wait_for_answer
 
 APP = Path(__file__).resolve().parents[1] / "app.py"
@@ -18,7 +18,10 @@ def chat_app():
 
 
 @pytest.fixture(autouse=True)
-def offline_classifier(monkeypatch):
+def offline_classifier(monkeypatch, tmp_path):
+    # The mocked saved search has a collection, even in a clean checkout.
+    monkeypatch.setattr(workflow, "PUBLIC_INDEX", tmp_path)
+    (tmp_path / "index.json").write_text("{}")
     monkeypatch.setenv("ENABLE_GEMINI_RESEARCH", "0")
     monkeypatch.setenv("GEMINI_API_KEY", "offline-test-key")
     # These renderer and conversation tests supply their own evidence backends.
@@ -36,6 +39,18 @@ def start_search(app, question, *, wait=True):
 def follow_up(app, question):
     app.chat_input[0].set_value(question).run()
     wait_for_answer(app)
+
+
+def test_clean_install_only_offers_live_search_until_a_collection_exists(monkeypatch, tmp_path):
+    monkeypatch.setattr(workflow, "PUBLIC_INDEX", tmp_path / "empty")
+    monkeypatch.setattr(pmc_library, "LIBRARY_INDEX", tmp_path / "empty-pmc")
+    app = chat_app().run()
+    assert not app.exception and not app.radio
+    assert not app.toggle(key="live_evidence_first").value
+    assert not app.selectbox(key="pubmed_limit").disabled
+    monkeypatch.setattr(workflow, "PUBLIC_INDEX", tmp_path)
+    app.run()
+    assert app.radio(key="search_scope").options == ["PubMed + MedlinePlus", "Saved collection"]
 
 
 def test_saved_evidence_first_does_not_enable_it_in_live_chat(monkeypatch):

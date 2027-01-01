@@ -42,6 +42,24 @@ Use the [setup instructions](../README.md#run-locally). The local model service 
 
 [Browser storage](../evidence_agent/browser_chats.py) keeps completed conversations in local storage under the app's origin. Session storage tracks the active conversation for that tab. Reopening a chat sends its saved turns to the local Streamlit session for display and follow-up context. It does not run the search again. The app saves the original timing, answer and supporting citations. Jobs, internal drafts and Gemini consent are excluded. Deleting a chat leaves the independent search caches intact.
 
+## Manual setup
+
+The [launcher](../start.py) handles these steps for a typical installation. For manual control, start Ollama and run the following from the repository root.
+
+```bash
+uv sync --locked
+cp -n .env.example .env
+ollama pull qwen3:4b
+ollama pull qwen3.5:4b-q4_K_M
+ollama pull gemma4:12b
+uv run --locked hf download cross-encoder/nli-deberta-v3-small \
+  config.json model.safetensors tokenizer.json tokenizer_config.json spm.model special_tokens_map.json \
+  --revision fa2804872c3b4bd748f38c0185cc85775361e735 \
+  --local-dir artifacts/models/nli-deberta-v3-small
+```
+
+Set `NCBI_EMAIL` in `.env`, then run `uv run --locked streamlit run app.py`. If the safety check is unavailable, confirm that `ollama list` can reach the local server and shows `qwen3:4b`. The model IDs on the test Mac were `359d7dd4bcda` for Qwen3, `d8b0f5e9760c` for Qwen3.5 and `6114515d63c1` for Gemma. Ollama tags can change over time.
+
 ## Verification and local collections
 
 Run from the project root after setup. The default suite runs without paper caches, downloaded model weights or API keys. Live checks require their models and local artifacts.
