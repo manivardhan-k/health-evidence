@@ -80,19 +80,38 @@ In [two earlier 24-question tests](docs/experiments.md#7-hosted-models-and-the-l
 
 ## Run locally
 
-I tested on an Apple M2 Pro with 16 GB of memory, Python 3.12 and Ollama 0.34.4. Use macOS or Linux because the index uses Unix file locks. Allow roughly **20 GB free** for models, Python packages and caches on a Mac. The default setup needs internet access and a contact email for PubMed. No paid API key is required.
+I verified a clean installation on an Apple M2 Pro with 16 GB of RAM, Python 3.12 and Ollama 0.34.4. Allow about **20 GB of free disk space** on a comparable Mac. The pinned Mac packages target Apple silicon. The default PubMed + MedlinePlus chatbot needs internet access and a contact email. API keys are optional. On Windows, start with [Windows with WSL2](#windows-with-wsl2).
 
-1. Install [uv](https://docs.astral.sh/uv/getting-started/installation/) and [Ollama](https://ollama.com/).
-2. Open Ollama or run `ollama serve` in a separate terminal.
-3. From the repository root, use the same command for the first run and every restart.
+### Start the chatbot from a fresh clone
 
-```bash
-uv run --locked start.py
-```
+1. Install Git, uv and Ollama. [Git](https://git-scm.com/downloads) · [uv](https://docs.astral.sh/uv/getting-started/installation/) · [Ollama](https://ollama.com/download)
+2. Open Ollama on macOS and keep it running. On Linux, check `ollama list`. If it cannot connect, start `ollama serve` in a separate terminal and leave it running.
+3. Authenticate Git with an account that has access to the private repository, then clone and launch it. [GitHub authentication](https://docs.github.com/en/get-started/git-basics/caching-your-github-credentials-in-git)
 
-The [launcher](start.py) asks for a missing `NCBI_EMAIL` and saves it in the ignored `.env`. It reuses installed models and downloads missing ones. The three default Ollama models totaled 13.8 GB on the test machine. The pinned citation checker adds about 550 MB. Retrieval models download on first use. If a download stops, rerun the command. See [manual setup](docs/architecture.md#manual-setup) for the individual steps.
+   ```bash
+   git clone https://github.com/manivardhan-k/health-evidence.git
+   cd health-evidence
+   uv run --locked start.py
+   ```
 
-Open [Health Evidence](http://127.0.0.1:8501), try a starter question and expand **Sources** to check the study, population and measured outcome. Live search sends terms to external services. Leave personal details out. **Settings → Research settings** contains the paper limit and study quote mode. Optional collections appear after indexing. Press **Ctrl+C** in the terminal to stop Streamlit.
+4. Enter your contact email when prompted. The launcher saves it as `NCBI_EMAIL` in the ignored `.env` file. uv prepares Python 3.12 and the locked dependencies. The launcher downloads missing models. The three default Ollama models total about 14 GB, and retrieval models can download on the first question. [Manual setup](docs/architecture.md#manual-setup)
+5. Open the local app at [127.0.0.1:8501](http://127.0.0.1:8501). Try **Can regular walking help lower blood pressure in adults?**, then expand **Sources**. A reply can take a few minutes depending on the laptop.
+
+For later launches, start Ollama and rerun `uv run --locked start.py` from `health-evidence`. It reuses the installed models and saved settings. Press **Ctrl+C** in the app terminal to stop Streamlit.
+
+### Windows with WSL2
+
+Use WSL2 because the app relies on Unix file locking. Install and run both the app and Ollama inside the same Ubuntu distribution so the chatbot can reach Ollama on `127.0.0.1:11434`. The end-to-end test was on macOS. The Windows steps follow Microsoft's WSL2 setup.
+
+1. Run `wsl --install -d Ubuntu` in an administrator PowerShell window if you need to install Ubuntu. Restart Windows, open Ubuntu and finish creating your Linux user. For an existing installation, check that Ubuntu shows version **2** in `wsl --list --verbose`. [Install or upgrade WSL](https://learn.microsoft.com/en-us/windows/wsl/install)
+2. In the **Ubuntu terminal**, run `sudo apt update` and `sudo apt install git curl`. Install uv and Ollama in Ubuntu using their Linux instructions. Reopen the terminal so `uv` is on your `PATH`. [uv installation](https://docs.astral.sh/uv/getting-started/installation/) · [Ollama for Linux](https://docs.ollama.com/linux)
+3. In Ubuntu, run `cd ~`, then follow the [clone and chatbot launch steps above](#start-the-chatbot-from-a-fresh-clone). If Ollama needs to be started manually, run `ollama serve` in a separate Ubuntu terminal. Once Streamlit starts, open [127.0.0.1:8501](http://127.0.0.1:8501) in your Windows browser. [WSL browser access](https://learn.microsoft.com/en-us/windows/wsl/networking#accessing-linux-networking-apps-from-windows-localhost)
+
+Allow extra space for Ubuntu and its packages. WSL2 defaults to half of the laptop's RAM, which can leave the default Gemma 12B model short of memory even on a 16 GB laptop. If Ollama reports insufficient memory, check the [WSL2 memory setting](https://learn.microsoft.com/en-us/windows/wsl/wsl-config#configuration-settings-for-wslconfig).
+
+### Chat history and research settings
+
+Live search sends terms to external services. Leave personal details out. **Settings → Research settings** contains the paper limit and study quote mode. Optional collections appear after indexing. [Build a local collection](docs/architecture.md#verification-and-local-collections)
 
 Completed conversations are saved in this browser profile. **History** reopens one with its original answers and citations. **New chat** starts a separate conversation. To remove a conversation, open it and choose **History → Delete this chat → Permanently delete**. Anyone with access to that browser profile can read the chats. Clearing site data removes them.
 
